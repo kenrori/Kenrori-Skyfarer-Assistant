@@ -1,0 +1,8873 @@
+// ==UserScript==
+// @name         Kenrori GBF Ultimate
+// @version      3.5.0
+// @icon         data:image/png;base64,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
+// @description  Kenrori Skyfarer 3.5.0: refined responsive Assistant, 3 HUD modes, pinned loot goal and unified Farm workspace.
+// @author       Kenrori
+// @match        *://steam.granbluefantasy.com/*
+// @match        *://game.granbluefantasy.jp/*
+// @match        *://gbf.game.mbga.jp/*
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_registerMenuCommand
+// @grant        GM_xmlhttpRequest
+// @grant        GM_setClipboard
+// @connect      discord.com
+// @connect      discordapp.com
+// @connect      api.telegram.org
+// @inject-into  page
+// @grant        unsafeWindow
+// @run-at       document-start
+// @namespace    https://greasyfork.org/users/1449836
+// (Đã bỏ @downloadURL/@updateURL để Greasyfork không ghi đè bản đã sửa)
+// ==/UserScript==
+
+/* ===================== CHẠY NỀN: PHẦN CHẠY SỚM (document-start) =====================
+   Phải chạy TRƯỚC script của game để: (1) game không thấy tab bị ẩn, (2) requestAnimationFrame vẫn chạy khi tab ẩn,
+   (3) timer của script không bị trình duyệt làm chậm (1 lần/giây, rồi 1 lần/phút sau 5 phút ẩn). */
+const __bmW = (typeof unsafeWindow!=="undefined" && unsafeWindow) || window
+const __bmKeepBg = GM_getValue("keepBackground") !== false
+const __bmAccessStopKey = "accessVerificationStopped"
+const __bmErrorStopKey = "errorPopupStopped"
+const __bmLegacyRaidStopKey = "raidUnavailableStopCode"
+const __bmStoredStopReason = ()=>{
+  if(GM_getValue(__bmErrorStopKey)===true || GM_getValue(__bmLegacyRaidStopKey)){return "error-popup"}
+  return GM_getValue(__bmAccessStopKey)===true ? "captcha" : ""
+}
+let __bmHardStopReason = __bmStoredStopReason()
+const __bmOrigHiddenGetter = (()=>{ try{ return Object.getOwnPropertyDescriptor(__bmW.Document.prototype, "hidden")?.get }catch(e){ return undefined } })()
+const __bmReallyHidden = ()=>{ try{ return __bmOrigHiddenGetter ? __bmOrigHiddenGetter.call(__bmW.document) : __bmW.document.hidden }catch(e){ return false } }
+const __bm = {keepBg:__bmKeepBg, override:false, worker:false, rafPatched:false, timersPatched:false, rafTicks:0, timerTicks:0}
+const __bmTickers = []
+let __bmWorker = null
+const __bmStartWorker = ()=>{
+  if(__bmWorker){return}
+  try{
+    const url = __bmW.URL.createObjectURL(new __bmW.Blob(["setInterval(()=>postMessage(0),50)"], {type:"text/javascript"}))
+    __bmWorker = new __bmW.Worker(url)
+    __bmWorker.onmessage = ()=>{ for(const f of __bmTickers){ try{ f() }catch(e){} } }
+    __bm.worker = true
+  }catch(e){ __bm.worker = false; __bm.workerError = String(e).slice(0,120) }
+}
+// Bộ hẹn giờ kép: timer thường + nhịp từ Worker (Worker không bị làm chậm khi tab ẩn). Dùng cho timer CỦA SCRIPT.
+const __bmMakeTimers = (nSet, nClear, now, onTick)=>{
+  const items = new Map(); let seq = 0
+  const schedule = (id, it)=>{ nClear(it.nid); it.nid = nSet(()=>run(id), Math.max(0, it.due-now())) }
+  const run = id=>{
+    const it = items.get(id); if(!it){return}
+    if(now() < it.due-2){ schedule(id, it); return }
+    if(it.every!=null){ it.due = now()+it.every; schedule(id, it) }else{ items.delete(id); nClear(it.nid) }
+    try{ it.fn(...it.args) }catch(e){ console.error(e) }
+  }
+  const add = (fn, ms, args, every)=>{
+    const id = ++seq; const d = Math.max(0, +ms||0)
+    const it = {fn, args, due: now()+d, every: every ? Math.max(d, 4) : null, nid:0}
+    items.set(id, it); schedule(id, it); return id
+  }
+  onTick(()=>{ const t = now(); for(const [id, it] of [...items]){ if(it.due<=t){ run(id) } } })
+  return {
+    setTimeout:(fn, ms, ...args)=>add(fn, ms, args, false),
+    setInterval:(fn, ms, ...args)=>add(fn, ms, args, true),
+    clear:id=>{ const it = items.get(id); if(it){ nClear(it.nid); items.delete(id) }else{ nClear(id) } },
+  }
+}
+let __bmTimers = null
+if(__bmKeepBg){
+  try{
+    const W = __bmW
+    // 1) Game không thấy tab bị ẩn / mất focus
+    const def = (obj, prop, val)=>{
+      try{
+        const original = Object.getOwnPropertyDescriptor(obj, prop)?.get
+        Object.defineProperty(obj, prop, {get(){return __bmHardStopReason ? original?.call(this) : val}, configurable:true})
+        return true
+      }catch(e){return false}
+    }
+    __bm.override = def(W.Document.prototype, "hidden", false)
+    def(W.Document.prototype, "visibilityState", "visible")
+    def(W.Document.prototype, "webkitHidden", false)
+    def(W.Document.prototype, "webkitVisibilityState", "visible")
+    try{
+      const hasFocus = W.document.hasFocus.bind(W.document)
+      W.document.hasFocus = ()=>__bmHardStopReason ? hasFocus() : true
+    }catch(e){}
+    const block = e=>{ if(!__bmHardStopReason && (e.target===W || e.target===W.document)){ e.stopImmediatePropagation() } }
+    for(const t of ["visibilitychange", "webkitvisibilitychange", "blur", "pagehide"]){
+      W.addEventListener(t, block, true); W.document.addEventListener(t, block, true)
+    }
+    // 2) Worker nhịp 50ms
+    __bmStartWorker()
+    __bmTickers.push(()=>{ __bm.timerTicks++ })
+    // 3) requestAnimationFrame: tab ẩn thì trình duyệt không gọi rAF → để Worker gọi thay (khoảng 20 lần/giây)
+    const nativeRaf = W.requestAnimationFrame.bind(W)
+    const nativeCaf = W.cancelAnimationFrame.bind(W)
+    const pending = new Map(); let rafSeq = 0
+    W.requestAnimationFrame = cb=>{
+      const id = ++rafSeq
+      const e = {cb, nid:0, t:W.performance.now()}
+      e.nid = nativeRaf(t=>{ if(pending.delete(id)){ cb(t) } })
+      pending.set(id, e)
+      return id
+    }
+    W.cancelAnimationFrame = id=>{ const e = pending.get(id); if(e){ pending.delete(id); nativeCaf(e.nid) }else{ nativeCaf(id) } }
+    __bmTickers.push(()=>{
+      if(__bmHardStopReason || !pending.size){return}
+      const now = W.performance.now()
+      // Tab ẩn, HOẶC rAF bị treo > 150ms (cửa sổ bị game toàn màn hình che, trình duyệt ngừng vẽ) → gọi thay
+      if(!__bmReallyHidden() && ![...pending.values()].some(e=>now-e.t > 150)){return}
+      const batch = [...pending.entries()]
+      pending.clear()
+      for(const [id, e] of batch){ nativeCaf(e.nid); try{ e.cb(now) }catch(err){ console.error(err) } }
+      __bm.rafTicks++
+    })
+    __bm.rafPatched = true
+    // 4) Timer của script
+    if(__bm.worker){
+      const nSet = W.setTimeout.bind(W), nClear = W.clearTimeout.bind(W)
+      __bmTimers = __bmMakeTimers(nSet, nClear, ()=>Date.now(), f=>__bmTickers.push(f))
+      __bm.timersPatched = true
+      // 5) Timer của GAME cũng chạy theo nhịp Worker. Lý do: sau mỗi lần reload (Reload sau Attack), âm thanh giữ tab
+      //    bị trình duyệt chặn tới khi bạn bấm vào trang → khi đang chơi game khác, Chrome bóp timer của trang còn
+      //    1 lần/phút sau 5 phút ẩn → game đứng. Bộ hẹn giờ kép vẫn dùng timer thường khi tab đang hiện.
+      try{
+        const g = __bmMakeTimers(nSet, nClear, ()=>Date.now(), f=>__bmTickers.push(()=>{ if(!__bmHardStopReason){f()} }))
+        const wrapFn = (fn, args)=>typeof fn==="function" ? fn : ()=>{ try{ (0, W.eval)(String(fn)) }catch(e){ console.error(e) } }
+        W.setTimeout = function(fn, ms, ...args){ return g.setTimeout(wrapFn(fn), ms, ...args) }
+        W.setInterval = function(fn, ms, ...args){ return g.setInterval(wrapFn(fn), ms, ...args) }
+        W.clearTimeout = function(id){ g.clear(id) }
+        W.clearInterval = function(id){ g.clear(id) }
+        __bm.gameTimers = true
+      }catch(e){ __bm.gameTimers = false }
+    }
+  }catch(e){ __bm.error = String(e).slice(0,160) }
+}
+
+/* v3.3.3: Shared Assistant/Core branding state. Must be outside __bmMain.
+   The Assistant is a separate closure and needs the same lexical scope. */
+// v3.1.2: self-contained Bahamut brand assets; no external image fetch.
+const KENRORI_BAHAMUT_ICON = "data:image/webp;base64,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";
+const KENRORI_BAHAMUT_LOGO = "data:image/webp;base64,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";
+
+/* v3.1.3: UI-only preference, separate from Battle Macro state and Assistant backup. */
+const KENRORI_VISUAL_KEY = 'kenrori.gbf.visual-theme.v1';
+const kenroriVisualTheme = () => GM_getValue(KENRORI_VISUAL_KEY, 'bahamut') === 'minimal' ? 'minimal' : 'bahamut';
+const syncKenroriVisualTheme = () => {
+  const theme = kenroriVisualTheme();
+  if(document.body) document.body.dataset.kenroriUi = theme;
+  document.dispatchEvent(new CustomEvent('kenrori:visual-theme', {detail:{theme}}));
+  return theme;
+};
+const setKenroriVisualTheme = theme => {
+  if(theme !== 'minimal' && theme !== 'bahamut') return false;
+  GM_setValue(KENRORI_VISUAL_KEY, theme);
+  syncKenroriVisualTheme();
+  return true;
+};
+
+
+const __bmMain = ()=>{
+// Timer của script đi qua bộ hẹn giờ kép (nếu có), còn lại dùng timer thường
+const setTimeout = __bmTimers ? __bmTimers.setTimeout : window.setTimeout.bind(window)
+const setInterval = __bmTimers ? __bmTimers.setInterval : window.setInterval.bind(window)
+const clearTimeout = __bmTimers ? __bmTimers.clear : window.clearTimeout.bind(window)
+const clearInterval = __bmTimers ? __bmTimers.clear : window.clearInterval.bind(window)
+
+/* ===================== CẤU HÌNH ===================== */
+const CFG = {
+  debug: true,
+  // Sandbox có trang bản đồ, chọn party và kho đồ dưới cùng tiền tố với trang trận.
+  battleHashRe: /^#(?:(?:replicard|sandbox|arcarum)\/)?(?:battle|raid|raid_multi)(?:\/|$)/i,
+  resultHashRe: /result/,
+  supporterRe: /^#quest\/supporter\/(\d+)\//,
+  // Trang chọn summon nói chung (Sandbox có thể dùng hash khác với quest thường)
+  anySupporterHashRe: /supporter/,
+  // Các tab thuộc tính (Fire/Water/.../Misc) ở trang chọn summon; chỉnh lại nếu game đổi class
+  supporterTabSelectors: "#prt-type .btn-type",
+  supporterAutoPickSelector: ".btn-autoselect-supporter",
+  resultDelay: 4000,
+  // Tốc độ vòng lặp: true = nhanh (mặc định), false = chậm như bản cũ nếu bản nhanh gây lỗi
+  fastLoop: true,
+  playAgainTexts: ["play again", "replay", "repeat", "もう一度", "再戦", "再挑戦", "retry"],
+  reloadDelay: 250,            // chờ (ms) sau khi server trả kết quả attack rồi mới reload (trước: 500)
+  multiBattleAction: "back",   // quest nhiều battle liên tiếp (Horde...): "back" hoặc "reload"
+  backFallbackWait: 2500,      // sau khi back, nếu không quay lại trận thì tự vào lại hash cũ
+  // --- Giám sát an toàn (chỉ chạy khi đang auto farm) ---
+  guardIntervalMs: 2000,
+  stuckMs: 90000,              // quá lâu không có tiến triển → kiểm tra popup / tự reload
+  maxAutoRecover: 2,           // số lần tự reload khi treo trước khi dừng hẳn
+  errorPopupMs: 15000,         // popup lỗi/kết nối tồn tại quá lâu → dừng
+  popupSelectors: ".pop-usual, .common-pop-error, .pop-error",
+  errorTextRe: /エラー|error|通信|connection|timeout|接続/i,
+  maintenanceTextRe: /メンテナンス|maintenance/i,
+  maxErrorRetries: 5,          // lỗi kết nối/bảo trì: số lần tự thử lại (reload) trước khi dừng hẳn
+  errorRetryBaseMs: 30000,     // chờ 30s, 60s, 120s... (gấp đôi mỗi lần; bảo trì ×5; tối đa 10 phút)
+}
+
+const SANDBOX_AREA_RE = /^#(?:replicard|sandbox|arcarum)(?:\/|$)/i
+const SANDBOX_SUPPORTER_RE = /^#(replicard|sandbox|arcarum)\/supporter\/\d+\/\d+\/\d+\/(\d+)(?:\/\d+)*\/?$/i
+const SANDBOX_RESULT_RE = /^#(?:(?:replicard|sandbox|arcarum)\/)?result\/(\d+)(?:\/|$)/i
+const sandboxSupporter = hash=>{
+  const match = String(hash || "").match(SANDBOX_SUPPORTER_RE)
+  return match ? {hash, key:match[2], kind:match[1].toLowerCase()==="arcarum" ? "ARCARUM" : "SANDBOX"} : null
+}
+const sandboxRoutes = ()=>GM_getValue("sandboxSupporterRoutes") || {}
+const sandboxRouteFor = (key, settings)=>{
+  const id = String(key)
+  const remembered = sandboxSupporter(sandboxRoutes()[id])
+  if(remembered?.key===id){return remembered}
+  const saved = sandboxSupporter(settings?.returnHash)
+  return saved?.key===id ? saved : null
+}
+const sandboxKind = (key, settings)=>{
+  const route = sandboxRouteFor(key, settings)
+  if(route){return route.kind}
+  if(settings?.kind==="SANDBOX" || settings?.kind==="ARCARUM"){return settings.kind}
+  return String(key).startsWith("enemy:") ? "SANDBOX" : ""
+}
+const isSandboxLanding = hash=>SANDBOX_AREA_RE.test(hash) && !CFG.battleHashRe.test(hash) &&
+  !SANDBOX_RESULT_RE.test(hash) && !CFG.anySupporterHashRe.test(hash)
+const rememberSandboxSupporter = route=>{
+  const routes = sandboxRoutes()
+  if(routes[route.key]===route.hash){return}
+  routes[route.key] = route.hash
+  GM_setValue("sandboxSupporterRoutes", routes)
+}
+
+/* ===================== CÀI ĐẶT NGƯỜI DÙNG (từ bảng ⚙) ===================== */
+// Các giá trị chỉnh trong bảng cài đặt được lưu ở "userCfg" và đè lên CFG mặc định ở trên.
+const USER_CFG_KEYS = ["fastLoop", "debug", "stuckMs", "maxErrorRetries"]
+try{
+  const u = GM_getValue("userCfg") || {}
+  for(const k of USER_CFG_KEYS){ if(u[k]!==undefined && u[k]!==null && u[k]!==""){ CFG[k] = u[k] } }
+}catch(e){}
+if(GM_getValue("finderTabSig")!==undefined){ GM_setValue("finderTabSig", null) }   // dữ liệu "dạy tab Finder" cũ, không còn dùng
+// Nút Tốc độ trong menu macro: hiện sẵn (trước đây phải bấm 3 lần mới mở khóa)
+if(GM_getValue("unlockedExtra")===undefined){ GM_setValue("unlockedExtra", true) }
+
+/* ===================== THỜI GIAN VÒNG LẶP ===================== */
+// Mọi khoảng chờ giữa các bước farm nằm ở đây. Bản nhanh chờ theo trạng thái trang (thấy nút là bấm),
+// bản an toàn giữ đúng thời gian của bản cũ.
+const T = CFG.fastLoop ? {
+  poll: 120,            // chu kỳ dò trạng thái trang
+  resultMin: 650,       // màn kết quả: chờ tối thiểu (trước: 1000)
+  resultQuiet: 300,     // ...và không có popup mới trong chừng này thì đi tiếp (trước: 400)
+  resultMax: 4000,      // ...nhưng không quá chừng này
+  afterPopupOk: 250,    // sau khi đóng 1 popup kết quả
+  supporterMinWait: 0,  // trang chọn summon: chọn ngay khi danh sách hiện
+  okWaitMax: 3000,      // chờ nút OK hiện sau khi chọn summon (thấy là bấm)
+  afterStartOk: 3000,   // sau khi bấm OK: chờ tối đa chừng này để game chuyển trang
+  confirmThrottle: 1500,
+  partyTabWait: 600,
+  elixirWait: 1500,
+  battleStartMax: 3000, // vào trận: chờ nút Attack sẵn sàng (thấy là chạy)
+  battleStartExtra: 250,
+  watcher: 300,
+  onPageRetry: 700,
+} : {
+  poll: 500, resultMin: 4000, resultQuiet: 0, resultMax: 4000, afterPopupOk: 800,
+  supporterMinWait: 1500, okWaitMax: 1200, afterStartOk: 2000, confirmThrottle: 3000,
+  partyTabWait: 900, elixirWait: 2500, battleStartMax: 0, battleStartExtra: 2000,
+  watcher: 1000, onPageRetry: 1500,
+}
+// Lệch ngẫu nhiên nhỏ để thao tác không đều tăm tắp như máy
+const jitter = (ms, spread = 0.25)=>Math.max(0, Math.round(ms*(1 + (Math.random()*2-1)*spread)))
+
+/* ===================== HELPERS ===================== */
+let logBuf = (()=>{ try{ return GM_getValue("logBuf") || [] }catch(e){ return [] } })()
+// Bản cũ chỉ lưu trang summon của quest. Dùng lại địa chỉ Sandbox từng mở và được ghi trong log cục bộ.
+if(!GM_getValue("migratedSandboxSupporterRoutes")){
+  const configs = GM_getValue("autoQuests") || {}
+  const routes = sandboxRoutes()
+  let changed = false
+  for(const line of [...logBuf].reverse()){
+    const entry = typeof line==="string" && line.match(/ Trang chọn summon: (#[^\s]+) farm: (\d+)$/)
+    const route = entry && sandboxSupporter(entry[1])
+    if(!route || route.key!==entry[2] || !configs[route.key] || routes[route.key]){continue}
+    routes[route.key] = route.hash
+    changed = true
+  }
+  if(changed){GM_setValue("sandboxSupporterRoutes", routes)}
+  GM_setValue("migratedSandboxSupporterRoutes", true)
+}
+const fmtArg = x=>{ if(typeof x==="string"){return x} try{ return JSON.stringify(x) }catch(e){ return String(x) } }
+const saveLogBuf = ()=>{ try{ GM_setValue("logBuf", logBuf.slice(-400)) }catch(e){} }
+const log = (...a)=>{
+  logBuf.push(new Date().toLocaleTimeString()+" "+a.map(fmtArg).join(" "))
+  if(logBuf.length>600){logBuf = logBuf.slice(-400)}
+  if(CFG.debug){ console.log("[Battle macros]", ...a) }
+}
+setInterval(saveLogBuf, 3000)
+const sleep = ms=>new Promise(ok=>setTimeout(ok, ms))
+const isVisible = e=>!!(e && e.getClientRects().length)
+// Chờ fn() trả về giá trị truthy. abort() trả true thì dừng. timeout=0 là chờ mãi.
+const waitFor = async (fn, {interval=100, timeout=0, abort=()=>false}={})=>{
+  const t0 = Date.now()
+  while(true){
+    if(abort()){return null}
+    let v; try{ v = fn() }catch(e){}
+    if(v){return v}
+    if(timeout && Date.now()-t0>timeout){return null}
+    await sleep(interval)
+  }
+}
+const pick = (...selectors)=>{
+  for(const s of selectors){
+    const e = document.querySelector(s)
+    if(e){return e}
+  }
+  return null
+}
+const getCommandEnd = ()=>pick(".prt-command-end", ".prt-command-end-btn", "[class*='command-end']", ".btn-command-end", ".prt-end-phase")
+const getAttackBtn = ()=>pick(".btn-attack-start.display-on", ".btn-attack-start", "[class*='attack-start']")
+const getAutoBtn = ()=>pick(".btn-auto", "[class*='btn-auto']")
+const findByText = (selector, texts)=>[...document.querySelectorAll(selector)].find(b=>{
+  const t = (b.innerText || b.textContent || "").trim().toLowerCase()
+  return texts.some(x=>t.includes(x))
+})
+
+let click = (e, crect)=>{
+  if(!e || checkHardStop(true)){return}
+  let rect = e.getBoundingClientRect()
+  if(!["x","y","width","height"].find(k=>rect[k])){rect = crect}
+  return $(e).trigger($.Event("tap",{
+    target:e, currentTarget:e,
+    x:rect && Math.floor(rect.x+rect.width*(0.5+(Math.random()*Math.random()*Math.sign(Math.random()-0.5)/2))),
+    y:rect && Math.floor(rect.y+rect.height*(0.5+(Math.random()*Math.random()*Math.sign(Math.random()-0.5)/2))),
+  }))
+}
+
+/* ===================== STATE TOÀN CỤC ===================== */
+let recordFunction; let recordable
+let cancel = 0
+// key của auto farm đang chạy (quest_id hoặc "enemy:<hash>").
+// Lưu vào GM storage để không mất khi trang bị reload (Reload on attack, game tự chuyển sang trang kết quả...).
+// Công tắc tổng: script CHỈ tự thao tác khi bạn đã bấm ▶ Bắt đầu. Bấm ■ Dừng là tắt hẳn (vào trận cũng không tự đánh).
+let armed = !__bmHardStopReason && GM_getValue("armed")===true
+const setArmed = v=>{ armed = !!v; GM_setValue("armed", armed) }
+let farmingQuest = (()=>{
+  if(!armed){return undefined}
+  const a = GM_getValue("activeFarm")
+  return a && Date.now()-a.t < 15*60*1000 ? a.key : undefined   // quá 15 phút không hoạt động thì bỏ
+})()
+// "Cửa sổ farm": chỉ được tự bấm OK / chọn summon / xử lý kết quả khi script VỪA điều khiển luồng farm
+// (bắt đầu trận auto farm, xử lý trang kết quả, reload do script). Hết hạn thì mọi thao tác thủ công của bạn
+// ở raid/quest khác sẽ không bị script can thiệp, kể cả khi farmingQuest cũ còn sót lại.
+const touchFlow = (ms = 5*60*1000)=>{
+  if(__bmHardStopReason){return}
+  try{ GM_setValue("flowUntil", Date.now()+ms) }catch(e){}
+}
+const flowActive = ()=>(GM_getValue("flowUntil") || 0) > Date.now()
+const farmPageOk = ()=>{
+  if(!armed || !farmingQuest || paused || !flowActive() || __bmHardStopReason){return false}
+  if(!(GM_getValue("autoQuests") || {})[farmingQuest]){return false}   // quest này chưa bật auto farm
+  const hash = document.location.hash || ""
+  const sandbox = sandboxSupporter(hash)
+  if(sandbox){return sandbox.key===String(farmingQuest)}
+  const m = hash.match(CFG.supporterRe)
+  if(m){return m[1]===String(farmingQuest) || (finderActive() && Date.now()-getFinder().lastJoinAt < 60000)}   // trang chọn summon của quest KHÁC → không đụng vào (trừ khi vừa chọn raid từ Finder)
+  return true
+}
+
+// Bước hiện tại của luồng farm (để HUD hiển thị)
+let farmStep = {name:"Rảnh", detail:"", t:Date.now()}
+const setStep = (name, detail = "")=>{
+  if(farmStep.name!==name || farmStep.detail!==detail){ farmStep = {name, detail, t:Date.now()} }
+}
+// Tạm dừng: giữ nguyên quest đang farm, chỉ ngừng tự thao tác
+let paused = !!GM_getValue("farmPaused")
+// Dọn một lần: bản cũ từng ép Sandbox/Arcarum sang trang Friend Summon nên có thể đã lưu returnHash sai
+if(!GM_getValue("migratedNoSupporterV1")){
+  GM_setValue("lastSupporterHash", null)
+  const _aq = GM_getValue("autoQuests") || {}
+  for(const k in _aq){
+    if(_aq[k] && sandboxSupporter(_aq[k].returnHash)?.key!==k){delete _aq[k].returnHash}
+  }
+  GM_setValue("autoQuests", _aq)
+  GM_setValue("migratedNoSupporterV1", true)
+}
+let lastSupporterHash = GM_getValue("lastSupporterHash") || null   // trang chọn summon gần nhất (quest + host raid)
+let lastHandledPage; let stageObserver
+let waitingForSkillEnd = []
+waitingForSkillEnd[0] = new Promise((ok, err)=>{
+  waitingForSkillEnd[1] = ok
+  waitingForSkillEnd[2] = err
+})
+let originalUnloader; let reloadables = {}
+
+const currentHash = ()=>document.location.hash || ""
+const baseUrl = ()=>{
+  const h = document.location.href
+  const i = h.indexOf("#")
+  return i<0 ? h : h.slice(0, i)
+}
+const goHash = h=>{
+  if(checkHardStop(true)){return}
+  document.location.href = baseUrl() + h
+}
+// Mọi lần reload đều đi qua đây: ghi lý do vào GM storage, trang sau khi tải xong sẽ in ra Console
+const reloadPage = reason=>{
+  if(checkHardStop(true)){return}
+  try{ GM_setValue("lastReloadReason", {reason, hash:currentHash(), t:Date.now()}) }catch(e){}
+  log("RELOAD vì:", reason, "| hash:", currentHash())
+  if(farmingQuest){touchFlow(2*60*1000)}
+  saveLogBuf()
+  location.reload()
+}
+try{
+  const lr = GM_getValue("lastReloadReason")
+  if(lr && Date.now()-lr.t < 60000){ log("Trang vừa reload vì:", lr.reason, "| hash lúc đó:", lr.hash) }
+  if(lr){ GM_setValue("lastReloadReason", null) }   // chỉ in 1 lần (trước đây lần F5 sau cũng in lại lý do cũ)
+}catch(e){}
+const isBattlePage = ()=>{
+  const hash = currentHash()
+  if(CFG.battleHashRe.test(hash)){return true}
+  if(SANDBOX_AREA_RE.test(hash) || CFG.resultHashRe.test(hash) || CFG.anySupporterHashRe.test(hash)){return false}
+  // Fallback: hash lạ (vd Sandbox) nhưng DOM trận đấu đã có
+  return typeof stage!=="undefined" && !!stage?.pJsnData?.boss && !!document.querySelector(".cnt-raid")
+}
+
+/* ===================== RELOAD SAU KHI ATTACK ===================== */
+let reloadOnAttack = !!GM_getValue("reloadOnAttack")
+let attackHooked = false
+let reloadingAfterAttack = false
+// Quest nhiều battle liên tiếp (Horde, United and Fight...). Kiểm tra bằng Console: stage.pJsnData.battle
+const isMultiBattle = ()=>{
+  const b = stage?.pJsnData?.battle
+  return !!b && (+b.total>1 || +b.count>1)
+}
+// ===== Reload sau ougi: chờ hoạt cảnh ougi của nhân vật chính (đoán bằng thời gian) rồi mới reload =====
+// Ý tưởng của người dùng: reload ngay sau ougi hay bị lockout ở turn kế; chờ ougi MC xong mới reload có thể né được.
+// Chưa chắc đúng → script TỰ HỌC: lockout sau reload thì chờ lâu hơn 0.5s, 5 lần liền không lockout thì thử ngắn bớt 0.25s.
+const getOugiReload = ()=>Object.assign({mode:"auto", wait:2.5, ok:0}, GM_getValue("ougiReload") || {})
+const ougiInTurn = data=>{
+  const sc = Array.isArray(data?.scenario) ? data.scenario : []
+  let mc = false, any = false
+  for(const c of sc){
+    const cmd = String(c?.cmd || "")
+    if(/^special(_npc)?$|chain_burst|^fc$|fated_chain/.test(cmd)){ any = true }
+    // ougi của nhân vật chính: cmd "special" ở vị trí 0 (nhân vật chính luôn đứng ô đầu)
+    if(cmd==="special" && (c.pos===undefined || +c.pos===0)){ mc = true }
+  }
+  return {mc, any}
+}
+const ougiProbeCheck = ()=>{
+  const pr = GM_getValue("ougiProbe"); if(!pr){return}
+  const age = Date.now()-pr.at
+  if(age > 20000){
+    // 20 giây sau reload không thấy lockout → tính là ổn
+    GM_setValue("ougiProbe", null)
+    if(!pr.mc){return}
+    const c = getOugiReload(); c.ok = (c.ok||0)+1
+    if(c.ok >= 5 && c.wait > 0.5){ c.wait = +(c.wait-0.25).toFixed(2); c.ok = 0; log("Reload sau ougi: 5 lần không lockout → thử chờ ngắn hơn:", c.wait+"s") }
+    GM_setValue("ougiReload", c); return
+  }
+  if(age > 1500 && lockoutVisible()){
+    GM_setValue("ougiProbe", null)
+    const c = getOugiReload(); c.ok = 0
+    c.wait = Math.min(8, +((pr.mc ? c.wait : Math.max(c.wait, 0.5))+0.5).toFixed(2))
+    GM_setValue("ougiReload", c)
+    log("Reload sau ougi: vẫn bị lockout → lần sau chờ", c.wait+"s")
+  }
+}
+const reloadAfterAttack = async (extraMs = 0)=>{
+  if(reloadingAfterAttack){return}
+  reloadingAfterAttack = true
+  const hash = currentHash()
+  const stopGeneration = hardStopGeneration
+  try{
+    await sleep(CFG.reloadDelay + extraMs + Math.random()*150)
+    if(currentHash()!==hash || stopGeneration!==hardStopGeneration || !armed || checkHardStop(true)){return}
+    if(isMultiBattle() && CFG.multiBattleAction==="back"){
+      log("Multi battle → back")
+      history.back()
+      await sleep(CFG.backFallbackWait)
+      if(stopGeneration===hardStopGeneration && armed && !CFG.battleHashRe.test(currentHash())){goHash(hash)}   // back lạc sang trang khác → vào lại trận
+    }else{
+      reloadPage("sau attack")
+    }
+  }finally{
+    setTimeout(()=>{reloadingAfterAttack = false}, 5000)
+  }
+}
+// Bắt response của lệnh attack (normal_attack_result.json / multiraid) để chắc chắn server đã xử lý rồi mới reload
+const hookAttackReload = ()=>{
+  if(attackHooked || typeof $==="undefined"){return}
+  attackHooked = true
+  $(document).ajaxSuccess((ev, xhr, opts)=>{
+    if(checkHardStop()){return}
+    markProgress()
+    try{
+      const u = opts?.url || ""
+      if(/(attack|ability|summon|special_skill)_result|\/start\.json|guard_setting|temporary_item_result/.test(u)){
+        const txt = xhr.responseText || ""
+        lastTurnResp = {url:u, t:Date.now(), txt: txt.length>400000 ? txt.slice(0, 400000) : txt}
+      }
+    }catch(e){}   // mọi response từ server = game vẫn đang chạy bình thường
+    // JSON màn kết quả (không lấy nhầm response trong trận như ability_result)
+    if(/result/i.test(opts?.url || "") && !/(attack|ability|summon|special_skill|temporary_item|chat)_result/.test(opts?.url || "")){
+      try{ lastResultJson = {url:opts.url, t:Date.now(), data: xhr.responseJSON || JSON.parse(xhr.responseText)} }catch(e){}
+    }
+    if(!armed || halted || !reloadOnAttack || !/attack_result/.test(opts?.url || "")){return}
+    if(!isBattlePage()){return}
+    let extra = 0
+    try{
+      const og = ougiInTurn(xhr.responseJSON || JSON.parse(xhr.responseText || "{}"))
+      const cfg = getOugiReload()
+      if(cfg.mode==="auto" && og.mc){ extra = Math.round(cfg.wait*1000); log("Ougi của nhân vật chính trong turn → chờ", cfg.wait+"s rồi mới reload (thử né lockout)") }
+      if(cfg.mode==="auto" && og.any){ GM_setValue("ougiProbe", {at:Date.now(), wait:og.mc ? cfg.wait : 0, mc:og.mc}) }
+    }catch(e){}
+    reloadAfterAttack(extra)
+  })
+}
+
+/* ===================== THỐNG KÊ ===================== */
+const freshStats = ()=>({since:Date.now(), battles:0, cycleMs:0, cycles:0, elixirs:0, halts:0, lastCycle:0, ap:0})
+const loadStats = ()=>GM_getValue("farmStats") || freshStats()
+const saveStats = s=>GM_setValue("farmStats", s)
+// Gọi mỗi khi một trận kết thúc (ở trang kết quả khi đang auto farm)
+// ===== Bỏ qua màn kết quả: xử lý ở handleResult (trang kết quả tải xong → đếm trận / đồ rơi → về trang chọn summon) =====
+// Trước đây chuyển trang ngay lúc thắng (khi game còn ở trang trận) → chồng lệnh chuyển trang với game → kẹt "Now Loading".
+const recordBattle = ()=>{
+  const s = loadStats(); const now = Date.now()
+  s.battles++
+  if(s.lastCycle && now-s.lastCycle < 30*60*1000){   // chu kỳ = thời gian giữa 2 lần kết thúc trận
+    s.cycleMs += now-s.lastCycle
+    s.cycles++
+  }
+  s.lastCycle = now
+  saveStats(s)
+  GM_setValue("errorRetry", {n:0})   // trận xong = mạng đã ổn, reset bộ đếm thử lại
+}
+const recordElixir = ()=>{ const s = loadStats(); s.elixirs++; saveStats(s) }
+const recordAp = n=>{ if(n>0){ const s = loadStats(); s.ap = (s.ap||0)+n; saveStats(s) } }
+const fmtDur = ms=>{ const m = Math.floor(ms/60000); return Math.floor(m/60)+"h"+String(m%60).padStart(2,"0") }
+const formatStats = ()=>{
+  const s = loadStats()
+  const avg = s.cycles ? s.cycleMs/s.cycles : 0
+  return `Trận: ${s.battles}` + (avg ? ` | TB ${Math.round(avg/1000)}s/trận (~${Math.round(3600000/avg)}/giờ)` : "")
+    + ` | AP đã dùng: ${s.ap||0} | Elixir: ${s.elixirs} | Bắt đầu ${fmtDur(Date.now()-s.since)} trước | Lần dừng: ${s.halts}`
+}
+const renderStatsEls = ()=>{
+  const t = formatStats()
+  document.querySelectorAll("#farm-stats").forEach(e=>{e.innerText = GM_getValue("oldUi") ? t : ""})
+}
+
+/* ===================== GIÁM SÁT AN TOÀN (captcha / popup lạ / treo) ===================== */
+let halted = !!__bmHardStopReason
+let lastProgress = Date.now()
+let recoverCount = GM_getValue("recoverCount") || 0
+let errSince = 0
+let retryAt = 0
+let hardStopGeneration = 0
+// Gọi khi có tiến triển thật (đổi trang, có response từ server...)
+const markProgress = ()=>{
+  lastProgress = Date.now()
+  errSince = 0
+  if(recoverCount){recoverCount = 0; GM_setValue("recoverCount", 0)}
+}
+window.addEventListener("hashchange", markProgress)
+// 3.2.0: Chi đo độ trễ timer của thực tế, KHÔNG coi tab trở lại là đã farm thành công.
+// Không hứa chống được browser freeze; không chạm CAPTCHA hay hard stop.
+const bgHealth320 = {lastGuardAt: Date.now(), delayedTicks:0, lastDelayMs:0, lastLongDelayAt:0, graceUntil:0, lastReason:''};
+const noteBackgroundDelay320 = (now, hidden) => {
+  const gap = Math.max(0, now-bgHealth320.lastGuardAt);
+  bgHealth320.lastGuardAt = now;
+  if(gap>Math.max(12000, CFG.guardIntervalMs*5)){
+    bgHealth320.delayedTicks++;
+    bgHealth320.lastDelayMs=Math.round(gap);
+    bgHealth320.lastLongDelayAt=now;
+    bgHealth320.lastReason=(hidden ? 'Tab nền bị hoãn nhịp' : 'Máy/trình duyệt bị hoãn nhịp');
+    bgHealth320.graceUntil=Math.max(bgHealth320.graceUntil, now+60000);
+    if(bgHealth320.delayedTicks<=3 || bgHealth320.delayedTicks%10===0) log('Background monitor:', bgHealth320.lastReason, Math.round(gap/1000)+'s', '— kiểm tra lại trạng thái, chưa reload');
+  }
+  return gap;
+};
+const backgroundDiagnostics320 = ()=>({
+  actualHidden:isReallyHidden(), workerAvailable:!!__bm.worker,
+  delayedTicks:bgHealth320.delayedTicks,lastDelayMs:bgHealth320.lastDelayMs,
+  graceSeconds:Math.max(0,Math.ceil((bgHealth320.graceUntil-Date.now())/1000)),
+  reason:bgHealth320.lastReason, lastRealProgressAgeSeconds:Math.max(0,Math.floor((Date.now()-lastProgress)/1000))
+});
+
+// Trạng thái ẩn THẬT của tab (lấy getter gốc trước khi phần "chạy nền" ghi đè document.hidden)
+const _hiddenGetter = __bmOrigHiddenGetter
+const isReallyHidden = ()=>_hiddenGetter ? _hiddenGetter.call(document) : document.hidden
+// Đăng ký ở window + capture, TRƯỚC khi phần chạy nền chặn sự kiện này
+window.addEventListener("visibilitychange", ()=>{ if(!isReallyHidden()){bgHealth320.graceUntil=Math.max(bgHealth320.graceUntil,Date.now()+45000);bgHealth320.lastReason="Vừa quay lại tab; chờ trạng thái thật";} }, true)
+
+const visiblePopupTexts = ()=>[...document.querySelectorAll(CFG.popupSelectors)]
+  .filter(isVisible).map(e=>(e.innerText || "").replace(/\s+/g," ").trim()).filter(Boolean)
+const ACCESS_VERIFICATION_RE = /\b(?:access verification|enter the verification below|captcha|not a robot)\b|アクセス認証|アクセスの?確認|画像認証|ロボットではありません/i
+const CAPTCHA_ELEMENT = ".pop-captcha, [id*='captcha' i], [class*='captcha' i], iframe[src*='captcha' i]"
+const HARD_STOP_DIALOG = CFG.popupSelectors+", dialog, [role='dialog'], [class*='access-verification' i]"
+const ERROR_POPUP_TITLE = "エラー"
+const GAME_POPUP_TITLE = ".txt-popup-title, .txt-popup-header, .prt-popup-header"
+const hardStopVisible = el=>{
+  if(!isVisible(el) || el.closest("#bm-hud, #bm-set-wrap, #guard-banner, #captcha-banner, #bm-check, [hidden], [aria-hidden='true']")){return false}
+  if(typeof el.checkVisibility==="function"){return el.checkVisibility({opacityProperty:true, visibilityProperty:true})}
+  const style = getComputedStyle(el)
+  return style.visibility==="visible" && style.opacity!=="0"
+}
+const hasErrorPopupTitle = popup=>{
+  // Một số màn dùng .common-pop-error cho phần nội dung bên trong .pop-usual.
+  if(popup.matches(".common-pop-error") && popup.parentElement?.closest(HARD_STOP_DIALOG)){return false}
+  const ownTitle = selector=>[...popup.querySelectorAll(selector)].find(el=>el.closest(HARD_STOP_DIALOG)===popup)
+  const title = ownTitle(GAME_POPUP_TITLE) || ownTitle("header, h1, h2, h3, h4, [role='heading']")
+  if(title && !hardStopVisible(title)){return false}
+  // Khi game không gắn class cho tiêu đề, đọc dòng đầu của hộp thoại.
+  const firstLine = ((title || popup).innerText || "").trimStart().split(/\r?\n/, 1)[0]
+  return firstLine.normalize("NFKC").replace(/\s+/g, "")===ERROR_POPUP_TITLE
+}
+const findHardStopPopupNow = ()=>{
+  for(const el of document.querySelectorAll(CAPTCHA_ELEMENT+", "+HARD_STOP_DIALOG)){
+    const dialog = el.closest(HARD_STOP_DIALOG)
+    if(!hardStopVisible(el) || (dialog && dialog!==el && !hardStopVisible(dialog))){continue}
+    const text = (el.innerText || "").replace(/\s+/g, " ")
+    if(el.matches(CAPTCHA_ELEMENT) || ACCESS_VERIFICATION_RE.test(text)){return "captcha"}
+    if(dialog===el && hasErrorPopupTitle(el)){return "error-popup"}
+  }
+  return ""
+}
+let hardStopCache = {t:0, reason:""}
+const findHardStopPopup = (fresh = false)=>{
+  const now = Date.now()
+  if(fresh || now-hardStopCache.t>=250){hardStopCache = {t:now, reason:findHardStopPopupNow()}}
+  return hardStopCache.reason
+}
+const hardStopTitle = ()=>"Đã dừng vì "+(__bmHardStopReason==="error-popup" ? "hộp lỗi "+ERROR_POPUP_TITLE : "Access Verification")
+const hardStopHint = ()=>__bmHardStopReason==="error-popup" ? "Xử lý lỗi trong game rồi bấm ▶ để bắt đầu lại." :
+  "Xác minh thủ công trong game rồi bấm ▶ để bắt đầu lại."
+// Khóa qua lần tải trang, hủy các thao tác đang chờ và giữ cấu hình.
+const checkHardStop = (fresh = false)=>{
+  if(__bmHardStopReason){return true}
+  const reason = __bmStoredStopReason() || findHardStopPopup(fresh)
+  if(!reason){return false}
+  __bmHardStopReason = reason
+  setArmed(false)
+  GM_setValue(reason==="error-popup" ? __bmErrorStopKey : __bmAccessStopKey, true)
+  hardStopGeneration++
+  cancel++
+  halted = true
+  paused = false
+  farmingQuest = undefined
+  retryAt = 0
+  errSince = 0
+  gameAutoRun = -1
+  waitingForSkillEnd[0].catch(()=>{})
+  waitingForSkillEnd[2]()
+  resetPendingClaim()
+  const finder = getFinder()
+  if(finder.active || finder.revisit){ finder.active = false; finder.revisit = null; saveFinder(finder) }
+  GM_setValue("activeFarm", null)
+  GM_setValue("farmPaused", false)
+  GM_setValue("flowUntil", 0)
+  GM_setValue("skipNext", null)
+  document.querySelector("#guard-banner")?.remove()
+  if(keepAliveCtx?.state==="running"){keepAliveCtx.suspend().catch(()=>{})}
+  setStep(hardStopTitle(), hardStopHint())
+  const stats = loadStats(); stats.halts++; saveStats(stats)
+  log("HALT:", hardStopTitle())
+  saveLogBuf()
+  return true
+}
+const armForExplicitStart = ()=>{
+  if(findHardStopPopup(true)){checkHardStop(); return false}
+  if(__bmHardStopReason || __bmStoredStopReason()){
+    GM_setValue(__bmAccessStopKey, false)
+    GM_setValue(__bmErrorStopKey, false)
+    GM_setValue(__bmLegacyRaidStopKey, "")
+    __bmHardStopReason = ""
+    halted = false
+    cancel++
+    if(keepBackground){startKeepAlive()}
+  }
+  clearTerminal31()
+  setArmed(true)
+  return true
+}
+const beep = ()=>{
+  if(GM_getValue("beepOn")===false){return}
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)()
+    for(let i=0; i<3; i++){
+      const o = ctx.createOscillator(); const g = ctx.createGain()
+      o.connect(g); g.connect(ctx.destination)
+      o.frequency.value = 880; g.gain.value = 0.2
+      o.start(ctx.currentTime+i*0.4); o.stop(ctx.currentTime+i*0.4+0.2)
+    }
+  }catch(e){}
+}
+/* ===================== THÔNG BÁO TỪ XA + XUẤT LOG ===================== */
+const notifyCfg = ()=>GM_getValue("notifyCfg") || {}
+const sendRemote = text=>{
+  if(checkHardStop(true)){return}
+  const c = notifyCfg()
+  if(!c.discord && !(c.tgToken && c.tgChat)){return}
+  if(typeof GM_xmlhttpRequest==="undefined"){log("Không có GM_xmlhttpRequest, không gửi được thông báo từ xa"); return}
+  const msg = `[GBF ${new Date().toLocaleTimeString()}] ${text}\n${formatStats()}`
+  const post = (url, body)=>GM_xmlhttpRequest({
+    method:"POST", url, headers:{"Content-Type":"application/json"}, data:JSON.stringify(body),
+    onload:r=>{ if(r.status>=300){log("Thông báo từ xa lỗi HTTP", r.status)} },
+    onerror:()=>log("Thông báo từ xa lỗi mạng"),
+  })
+  try{
+    if(c.discord){post(c.discord, {content: msg.slice(0, 1900)})}
+    if(c.tgToken && c.tgChat){post(`https://api.telegram.org/bot${c.tgToken}/sendMessage`, {chat_id:c.tgChat, text:msg})}
+  }catch(e){log("sendRemote lỗi", String(e).replace(c.tgToken||"@@", "***"))}
+}
+const notifyDone = reason=>{
+  if(checkHardStop()){return}
+  recordTerminal31("completed", reason)
+  log("XONG:", reason); beep(); sendRemote("✅ "+reason)
+}
+const toast = text=>{
+  try{document.dispatchEvent(new CustomEvent("kenrori:notice",{detail:String(text).slice(0,1000)}))}catch{}
+  const el = document.createElement("div")
+  el.textContent = text
+  el.style.cssText = "position:fixed;left:50%;bottom:40px;transform:translateX(-50%);z-index:100000;background:#000d;color:#fff;padding:6px 12px;border-radius:6px;font-size:13px"
+  ;(document.body || document.documentElement).appendChild(el)
+  setTimeout(()=>el.remove(), 2500)
+}
+// Báo cáo để gửi cho người hỗ trợ (KHÔNG chứa webhook/token)
+const buildReport = ()=>{
+  saveLogBuf()
+  const aq = GM_getValue("autoQuests") || {}
+  const head = [
+    "Battle macros "+(typeof GM_info!=="undefined" ? GM_info.script.version : "?"),
+    "UA: "+navigator.userAgent,
+    "Hash: "+currentHash(),
+    "farmingQuest: "+farmingQuest+" | halted: "+halted+" | recoverCount: "+recoverCount,
+    "Cài đặt farm: "+JSON.stringify(aq[farmingQuest] ?? null),
+    "Thống kê: "+formatStats(),
+    "Finder: "+JSON.stringify(getFinder()),
+    "Reload gần nhất: "+JSON.stringify(GM_getValue("lastReloadReason") ?? null),
+    "Giao diện & phiên: "+JSON.stringify(diagnosticContext311()),
+    "Trận gần nhất: "+bossTrackSummary(),
+    "Chạy nền: "+JSON.stringify(Object.assign({}, __bm, {hiddenNow: __bmReallyHidden(), audio: keepAliveCtx?.state ?? null})),
+    "Background 3.2: "+JSON.stringify(backgroundDiagnostics320()),
+  ].join("\n")
+  return head+"\n--- LOG ("+logBuf.length+" dòng, hiện 150 dòng cuối) ---\n"+logBuf.slice(-150).join("\n")
+}
+const copyReport = async ()=>{
+  const t = buildReport(); let ok = false
+  try{ if(typeof GM_setClipboard!=="undefined"){GM_setClipboard(t, "text"); ok = true} }catch(e){}
+  if(!ok){ try{ await navigator.clipboard.writeText(t); ok = true }catch(e){} }
+  toast(ok ? "Đã copy log + trạng thái" : "Không copy được, xem Console")
+  if(!ok){console.log(t)}
+}
+
+const showBanner = reason=>{
+  const el = document.createElement("div")
+  el.id = "guard-banner"
+  el.style.cssText = "position:fixed;top:8px;right:8px;max-width:300px;z-index:100001;background:#a11e;color:#fff;padding:8px 10px;font-size:13px;border-radius:8px;box-shadow:0 2px 10px #0008;line-height:1.5"
+  el.innerHTML = `⚠ Auto farm đã dừng: <b></b><br><button data-a="resume">Tiếp tục (tải lại trang)</button> <button data-a="stop">Dừng hẳn</button> <button data-a="log">Copy log</button> <button data-a="hide">Ẩn</button>`
+  el.querySelector("b").textContent = reason   // textContent: không chèn HTML từ popup của game
+  el.addEventListener("click", ev=>{
+    const a = ev.target.dataset?.a
+    if(a==="resume"){reloadPage("resume")}
+    else if(a==="stop"){stopFarm(); el.remove()}
+    else if(a==="hide"){el.remove()}
+    else if(a==="log"){copyReport()}
+    else if(a==="snap"){takeSnapshot()}
+  })
+  document.body.appendChild(el)
+}
+const notify = reason=>{
+  beep()
+  sendRemote("⚠ "+reason)
+  try{
+    if(typeof Notification!=="undefined" && Notification.permission==="granted"){new Notification("Battle macros", {body:reason})}
+  }catch(e){}
+  const t0 = document.title; let on = false
+  const id = setInterval(()=>{
+    if(__bmHardStopReason){ clearInterval(id); document.title = t0; return }
+    document.title = (on = !on) ? "⚠ "+reason : t0
+  }, 1000)
+}
+// Dừng toàn bộ vòng lặp của script (macro, auto farm, reload). Cấu hình auto farm được giữ nguyên.
+const halt = reason=>{
+  if(checkHardStop() || halted){return}
+  halted = true
+  cancel++
+  log("HALT:", reason)
+  setStep("Đã dừng", reason)
+  const s = loadStats(); s.halts++; saveStats(s)
+  notify(reason)
+  showBanner(reason)
+}
+setInterval(()=>{
+  const guardNow320=Date.now();
+  noteBackgroundDelay320(guardNow320, isReallyHidden());
+  if(checkHardStop(true) || halted || !farmingQuest || paused){return}
+  const panel = document.querySelector("#macro-speed")
+  if(panel && isVisible(panel)){markProgress(); return}   // đang mở bảng cài đặt → coi như tạm dừng
+  const pops = visiblePopupTexts()
+  const err = pops.find(t=>CFG.errorTextRe.test(t))
+  if(err){
+    if(!errSince){errSince = Date.now()}
+    if(retryAt){   // đang chờ để thử lại: không để watchdog khác can thiệp
+      lastProgress = Date.now()
+      if(Date.now() >= retryAt){retryAt = 0; return reloadPage("thử lại sau lỗi kết nối: "+err.slice(0,50))}
+      return
+    }
+    if(Date.now()-errSince > CFG.errorPopupMs){
+      const r = GM_getValue("errorRetry") || {n:0}
+      if(r.n >= CFG.maxErrorRetries){return halt("Popup lỗi (đã thử lại "+r.n+" lần): "+err.slice(0,80))}
+      const maint = CFG.maintenanceTextRe.test(err)
+      const wait = Math.min(CFG.errorRetryBaseMs * Math.pow(2, r.n) * (maint ? 5 : 1), 600000)
+      GM_setValue("errorRetry", {n:r.n+1})
+      retryAt = Date.now() + wait
+      setStep(maint ? "Bảo trì – chờ thử lại" : "Lỗi mạng – chờ thử lại", Math.round(wait/1000)+"s")
+      log((maint ? "Bảo trì" : "Lỗi kết nối")+" → thử lại sau", Math.round(wait/1000)+"s (lần "+(r.n+1)+"/"+CFG.maxErrorRetries+"):", err.slice(0,80))
+      return
+    }
+  }else{
+    errSince = 0
+    retryAt = 0
+  }
+  // Nếu timer vừa bị trì hoãn vì game fullscreen/OS, dành thời gian kiểm tra lại.
+  // KHÔNG gọi markProgress(): chỉ tiến triển thật mới xóa bộ đếm phục hồi.
+  // Bảo vệ hard-stop vẫn được thực hiện phía trên.
+  if(guardNow320 < bgHealth320.graceUntil && !pops.length){return}
+  // Nới ngưỡng khi tab thực sự ẩn; không cố ép timer chạy nếu browser đã freeze.
+  if(Date.now()-lastProgress > (isReallyHidden() ? CFG.stuckMs*3 : CFG.stuckMs)){
+    if(pops.length){return halt("Popup lạ: "+pops[0].slice(0,80))}
+    if(recoverCount < CFG.maxAutoRecover){
+      recoverCount++
+      GM_setValue("recoverCount", recoverCount)
+      const idleSec = Math.round((Date.now()-lastProgress)/1000)
+      lastProgress = Date.now()
+      reloadPage("watchdog: treo quá "+idleSec+"s (lần "+recoverCount+")")
+      return
+    }
+    halt("Treo quá lâu, đã thử reload "+recoverCount+" lần")
+  }
+}, CFG.guardIntervalMs)
+
+/* ===================== CHẠY NỀN (tab ẩn / màn hình không hiện game) ===================== */
+let keepBackground = GM_getValue("keepBackground") !== false   // mặc định BẬT
+// 2) Phát âm thanh gần như im lặng: Chrome không làm chậm timer của tab đang phát âm thanh.
+let keepAliveCtx
+const startKeepAlive = ()=>{
+  if(__bmHardStopReason || findHardStopPopup(true)){return}
+  try{
+    if(!keepAliveCtx){
+      const Ctx = window.AudioContext || window.webkitAudioContext
+      keepAliveCtx = new Ctx()
+      const osc = keepAliveCtx.createOscillator()
+      const gain = keepAliveCtx.createGain()
+      gain.gain.value = 0.001
+      osc.frequency.value = 20
+      osc.connect(gain)
+      gain.connect(keepAliveCtx.destination)
+      osc.start()
+    }
+    if(keepAliveCtx.state==="suspended"){keepAliveCtx.resume()}
+  }catch(e){}
+}
+if(keepBackground){
+  log("Chạy nền:", JSON.stringify(Object.assign({}, __bm, {hiddenNow: __bmReallyHidden()})))
+  // 3) Web Lock: ngăn trình duyệt đóng băng (freeze) tab nền
+  if(!__bmHardStopReason){
+    try{ navigator.locks?.request("battle-macros-keepalive", ()=>new Promise(()=>{})) }catch(e){}
+  }
+  startKeepAlive()   // có thể bị chặn nếu chưa tương tác với trang; sẽ thử lại ở lần bấm đầu tiên
+  for(const t of ["pointerdown", "keydown", "touchstart"]){
+    window.addEventListener(t, ()=>{
+      if(keepBackground && keepAliveCtx?.state!=="running"){startKeepAlive()}
+    }, true)
+  }
+}
+
+/* ===== Chuyển "Macro theo turn" kiểu cũ sang "Kế hoạch theo turn" (chạy 1 lần cho mỗi boss) ===== */
+// Cú pháp cũ: "1:0, 2:1, 3+:2, *:3" hoặc danh sách {turn:"3+", macro:2}. "*" = turn không khớp → thành "turn 1 trở đi".
+const migrateOldTurnRules = s=>{
+  if(!s){return false}
+  let rules = Array.isArray(s.turnRules) ? s.turnRules : []
+  if(!rules.length && s.turnPlan){
+    for(const part of String(s.turnPlan).split(/[,;\n]+/)){
+      const m = part.trim().match(/^(\*|\d+\+?)\s*[:=]\s*(\d+|-)$/)
+      if(m){ rules.push({turn:m[1], macro:m[2]==="-" ? null : +m[2]}) }
+    }
+  }
+  const had = "turnRules" in s || "turnPlan" in s || "turnEnabled" in s
+  const use = (s.turnEnabled || s.turnPlan) && rules.length && !(Array.isArray(s.plan2) && s.plan2.length)
+  if(use){
+    s.plan2 = rules.map(r=>({turn: r.turn==="*" ? 1 : Math.max(1, parseInt(r.turn) || 1), from: r.turn==="*" || String(r.turn).endsWith("+"),
+      actions: r.macro!=null ? [{type:"macro", macro:+r.macro}] : []}))
+    log("Đã chuyển 'Macro theo turn' kiểu cũ sang 'Kế hoạch theo turn':", s.plan2.length, "dòng")
+  }
+  delete s.turnRules; delete s.turnPlan; delete s.turnEnabled
+  return had
+}
+
+/* ===================== ĐIỀU HƯỚNG TRANG ===================== */
+const onPage = async ()=>{
+  try{
+    if(checkHardStop()){return}
+    const h = currentHash()
+    const sandbox = sandboxSupporter(h)
+    if(sandbox){rememberSandboxSupporter(sandbox)}
+    const assistId = h.match(ASSIST_SUPPORTER_RE)?.[1]
+    if(assistId){ GM_setValue("lastAssistRaidId", assistId) }
+    if(CFG.supporterRe.test(h) && !finderActive()){
+      lastSupporterHash = h
+      GM_setValue("lastSupporterHash", h)
+    }
+    if(!isBattlePage()){ battleCtx = null }
+    await onPageInner()
+  }catch(e){
+    console.error("[Battle macros] onPage lỗi:", e)
+  }
+}
+
+/* ===================== TRẬN ĐẤU: SKILL / SUMMON / TỰ TỐI ƯU ===================== */
+// Đọc danh sách skill của party từ trang trận (dùng chung cho trình soạn kế hoạch và chế độ Tự tối ưu)
+const listAbilities = ()=>{
+  const seen = new Set(); const out = []
+  for(const e of document.querySelectorAll("div[ability-id]")){
+    const id = e.getAttribute("ability-id")
+    if(!id || seen.has(id)){continue}
+    seen.add(id)
+    const ch = +e.getAttribute("ability-character-num")
+    let charName = ""
+    try{ charName = stage?.pJsnData?.player?.param?.[ch]?.name || "" }catch(err){}
+    out.push({id, name:e.getAttribute("ability-name") || ("Skill "+id), ch, charName: charName || ("Nhân vật "+(ch+1)), el:e})
+  }
+  return out
+}
+// Skill đang dùng được? (không trong thời gian hồi)
+// Skill có điều kiện chưa đạt (vd "Sariel needs to be buffed by Harbinger's Mask") → game ghi requirement_result_flag = false
+const abilityReqFailed = id=>{
+  try{
+    const ab = stage?.pJsnData?.ability || {}
+    for(const k in ab){ const L = ab[k]?.list || {}; for(const n in L){ for(const a of (L[n] || [])){ if(a && String(a["ability-id"])===String(id)){ return a.requirement_result_flag===false } } } }
+  }catch(e){}
+  return false
+}
+// Skill không cho script dùng (cài ở ⚙): khớp 1 phần tên skill, hoặc "Tên nhân vật: tên skill"
+const skillBanList = ()=>String(GM_getValue("skillBan") || "").split(/[,;\n]/).map(x=>x.trim().toLowerCase()).filter(Boolean)
+const isSkillBanned = el=>{
+  const list = skillBanList(); if(!list.length || !el?.getAttribute){return false}
+  const nm = String(el.getAttribute("ability-name") || "").toLowerCase()
+  let ch = ""; try{ ch = String(stage?.pJsnData?.player?.param?.[+el.getAttribute("ability-character-num")]?.name || "").toLowerCase() }catch(e){}
+  return !!nm && list.some(b=>{
+    const i = b.indexOf(":")
+    if(i>0){ const c = b.slice(0, i).trim(), k = b.slice(i+1).trim(); return ch.includes(c) && (!k || nm.includes(k)) }
+    return nm.includes(b)
+  })
+}
+const abilityAvailable = el=>{
+  if(abilityReqFailed(el?.getAttribute?.("ability-id"))){return false}
+  if(isSkillBanned(el)){return false}
+  for(let n = el, i = 0; n && i<3; n = n.parentElement, i++){
+    const c = String(n.className || "")
+    if(/unavailable|disable|ability-off|is-recast|recast-on|btn-ability-unavailable/i.test(c)){return false}
+    if(/btn-ability-available|ability-available/i.test(c)){return true}
+  }
+  const host = el.closest("[ability-recast], [recast]")
+  const r = el.getAttribute("ability-recast") ?? el.getAttribute("recast") ?? host?.getAttribute("ability-recast") ?? host?.getAttribute("recast")
+  if(r!==null && r!==undefined && r!==""){ return +r===0 }
+  const rt = el.parentElement?.querySelector("[class*='recast']")?.textContent?.trim()
+  if(rt && /^\d+$/.test(rt)){ return +rt===0 }
+  return true
+}
+// Loại skill theo màu icon của game: đỏ = sát thương, xanh lá = hồi máu, vàng = buff, xanh dương = debuff
+const abilityKind = el=>{
+  const nodes = [el, el.parentElement, el.parentElement?.parentElement, ...el.querySelectorAll("*")].filter(Boolean)
+  const blob = nodes.map(n=>String(n.className || "")+" "+[...(n.attributes || [])].map(a=>a.name+"="+a.value).join(" ")).join(" ")
+  // Class icon của game: "ico-ability1416_3" → số sau dấu _ là loại icon (dữ liệu game: icon_type)
+  const ic = String(el.className || "").match(/ico-ability\d+_(\d)/) || blob.match(/ico-ability\d+_(\d)/)
+  if(ic){ return ({1:"damage", 2:"heal", 3:"buff", 4:"debuff"})[ic[1]] || "other" }
+  const m = blob.match(/(?:icon|ability)[-_]?type[-_]?(\d)/i)
+  if(m){ return ({1:"damage", 2:"heal", 3:"buff", 4:"debuff"})[m[1]] || "other" }
+  const t = (el.getAttribute("text-data") || el.getAttribute("ability-text") || el.getAttribute("title") || "").toLowerCase()
+  if(/heal|回復|restore|recover/.test(t)){return "heal"}
+  if(/lower|down|低下|debuff|弱体/.test(t)){return "debuff"}
+  if(/boost|up\b|上昇|強化|buff/.test(t)){return "buff"}
+  if(/damage|dmg|ダメージ/.test(t)){return "damage"}
+  return "other"
+}
+// Party có ai dưới 50% HP không (khi đó mới dùng skill hồi máu)
+const partyLowHp = ()=>{
+  try{
+    return (stage.pJsnData.player.param || []).some(p=>p && +p.hp>0 && +p.hpmax>0 && +p.hp/+p.hpmax < 0.5)
+  }catch(e){ return false }
+}
+/* ===================== TRẠNG THÁI BOSS + LUẬT THEO ĐIỀU KIỆN ===================== */
+// Đọc trạng thái boss từ dữ liệu game (gGameStatus = số liệu sống, pJsnData = lúc vào trận) + dự phòng từ thanh HP trên màn hình.
+const bmPct = (a, b)=>(+b>0 && !isNaN(+a) ? +a/+b*100 : null)
+const bmNum = v=>(v===undefined || v===null || v==="" || isNaN(+v)) ? null : +v
+const bmCondCount = (c, k)=>{
+  if(!c){return null}
+  const v = c[k]
+  if(Array.isArray(v)){return v.length}
+  if(v && typeof v==="object"){return Object.keys(v).length}
+  return null
+}
+const readBossState = ()=>{
+  let live = [], init = []
+  try{ live = stage?.gGameStatus?.boss?.param || [] }catch(e){}
+  try{ init = stage?.pJsnData?.boss?.param || [] }catch(e){}
+  const src = live.length ? live : init
+  const bosses = src.map((p, i)=>{
+    const q = Object.assign({}, init[i] || {}, p || {})
+    const hp = bmNum(q.hp), hpmax = bmNum(q.hpmax)
+    return {
+      i, name: (q.name && typeof q.name==="object" ? (q.name.en || q.name.ja) : q.name) || q.monster || ("Boss "+(i+1)),
+      alive: !(q.alive===0 || q.alive==="0") && (hp===null || hp>0),
+      hp, hpmax, hpPct: bmPct(hp, hpmax),
+      // recast của boss đếm ngược số diamond còn trống (đầu trận recast = recastmax) → đã đầy = recastmax - recast
+      dia: (bmNum(q.recast)!==null && bmNum(q.recastmax)!==null) ? Math.max(0, bmNum(q.recastmax)-bmNum(q.recast)) : null, diaMax: bmNum(q.recastmax),
+      buffs: bmCondCount(q.condition, "buff"), debuffs: bmCondCount(q.condition, "debuff"),
+      statuses: (Array.isArray(q.condition?.buff) ? q.condition.buff : []).map(b=>String(b?.status || "")).filter(Boolean),
+      mode: q.mode ?? null,
+    }
+  })
+  // Dự phòng HP%: thanh HP boss trên màn hình (style="width: 63%")
+  const gauge = document.querySelector(".prt-gauge-hp-inner, [class*='gauge-hp'] [style*='width']")
+  const domPct = gauge ? +(((gauge.getAttribute("style") || "").match(/width\s*:\s*([\d.]+)%/) || [])[1]) : NaN
+  const main = bosses.find(b=>b.alive) || bosses[0] || null
+  if(main && main.hpPct===null && !isNaN(domPct)){ main.hpPct = domPct }
+  const totalHp = bosses.reduce((s, b)=>s + (b.hp || 0), 0)
+  return {bosses, main, totalHp, omen: readOmenText(), party: readPartyState()}
+}
+// Thanh Fated Chain (FC): div#prt-cb-gauge.btn-cb-gauge, chữ % ở .txt-cb-value
+const readFC = ()=>{
+  const g = document.querySelector("#prt-cb-gauge, .btn-cb-gauge")
+  if(!g){return null}
+  const t = g.querySelector(".txt-cb-value")?.textContent || ""
+  const n = parseInt(t, 10)
+  return isNaN(n) ? null : n
+}
+// Response gần nhất của game (attack/ability/start.json): dò tên omen trong đó
+let lastTurnResp = null
+const OMEN_NAME_RE = /(Lemegeton|Goetia|Asmodeus|レメゲトン|ゲーティア|アスモデウス)[^"\\<]{0,40}/g
+let omenDiagAt = 0
+// Chữ của omen / đòn đang chuẩn bị (lấy từ khung chữ trên màn hình + các trường "special/trigger" của dữ liệu boss)
+let omenKeysLoggedFor = ""
+const scanOmenInData = ()=>{
+  let txt = ""
+  try{ txt = JSON.stringify(stage?.pJsnData || {}) }catch(e){ return "" }
+  const hits = [...new Set((txt.match(OMEN_NAME_RE) || []).map(x=>x.trim()))]
+  const key = (typeof currentHash==="function" ? currentHash() : "")+"|"+(stage?.pJsnData?.turn ?? "")
+  if(omenKeysLoggedFor!==key){
+    omenKeysLoggedFor = key
+    const paths = []
+    const walk = (o, p, d)=>{
+      if(!o || typeof o!=="object" || d>6 || paths.length>15){return}
+      for(const k of Object.keys(o)){
+        const v = o[k]
+        if(/omen|indicat|special_skill|deadly|charge_|ability_name|comment/i.test(k)){ paths.push(p+k+"="+(typeof v==="object" ? JSON.stringify(v) : String(v)).slice(0, 90)) }
+        if(typeof v==="object"){ walk(v, p+k+".", d+1) }
+      }
+    }
+    walk(stage?.pJsnData, "", 0)
+    let where = ""
+    if(hits.length){
+      const found = []
+      const walk2 = (o, p, d)=>{
+        if(!o || typeof o!=="object" || d>8 || found.length>4){return}
+        for(const k of Object.keys(o)){
+          const v = o[k]
+          if(typeof v==="string" && /Lemegeton|Goetia|Asmodeus|レメゲトン|ゲーティア|アスモデウス/.test(v)){ found.push(p+k+"="+v.slice(0, 120)) }
+          else if(typeof v==="object"){ walk2(v, p+k+".", d+1) }
+        }
+      }
+      walk2(stage?.pJsnData, "", 0)
+      where = " | nằm ở: "+found.join(" ; ")
+    }
+    log("Dò omen trong dữ liệu trận:", hits.length ? "THẤY "+hits.join(" / ")+where : "không thấy tên Goetia/Lemegeton/Asmodeus", "| khóa liên quan:", paths.join(" ; ").slice(0, 900) || "(không có)")
+  }
+  return hits.length ? "data: "+hits.slice(0, 3).join(" / ") : ""
+}
+const readOmenText = ()=>{
+  const parts = []
+  try{ const d = scanOmenInData(); if(d){ parts.push(d) } }catch(e){}
+  try{
+    if(lastTurnResp && Date.now()-lastTurnResp.t < 120000){
+      let txt = lastTurnResp.txt
+      try{ txt = JSON.stringify(JSON.parse(txt)) }catch(e){}
+      const hits = [...new Set((txt.match(OMEN_NAME_RE) || []).map(x=>x.trim()))]
+      if(hits.length){
+        parts.push("resp: "+hits.slice(0, 4).join(" / "))
+        if(Date.now()-omenDiagAt > 30000){
+          omenDiagAt = Date.now()
+          const i = txt.search(/Lemegeton|Goetia|Asmodeus|レメゲトン|ゲーティア|アスモデウス/)
+          log("Dò omen: thấy tên đòn trong", lastTurnResp.url.split("?")[0].split("/").slice(-2).join("/"), "→", txt.slice(Math.max(0, i-160), i+80))
+        }
+      }
+    }
+  }catch(e){}
+  try{
+    for(const e of document.querySelectorAll(".cnt-raid [class*='induction'], .cnt-raid [class*='omen'], .cnt-raid [class*='special-skill'], .cnt-raid [class*='trigger'], .cnt-raid [class*='special-text']")){
+      if(isVisible(e) && !e.closest("#macros-list, #bm-hud, .prt-raid-log")){ const t = (e.innerText || "").trim(); if(t){parts.push(t)} }
+    }
+  }catch(e){}
+  try{
+    const ps = stage?.gGameStatus?.boss?.param || stage?.pJsnData?.boss?.param || []
+    for(const p of ps){
+      for(const [k, v] of Object.entries(p || {})){
+        if(/special|induction|trigger|omen|comment/i.test(k) && v!==null && v!=="" && v!==0 && v!=="0" && typeof v!=="boolean"){
+          parts.push(k+"="+(typeof v==="object" ? JSON.stringify(v) : String(v)))
+        }
+      }
+    }
+  }catch(e){}
+  return [...new Set(parts)].join(" | ").replace(/\s+/g, " ").slice(0, 800)
+}
+const readPartyState = ()=>{
+  let ps = []
+  try{ ps = stage?.gGameStatus?.player?.param || stage?.pJsnData?.player?.param || [] }catch(e){}
+  return ps.slice(0, 4).filter(Boolean).map((p, i)=>{
+    let hpPct = bmPct(p.hp, p.hpmax)
+    // dự phòng: đọc thanh máu trên màn hình (.lis-characterN .prt-gauge-hp-inner)
+    if(hpPct===null){
+      const g = document.querySelector(`.lis-character${i} .prt-gauge-hp-inner`), o = g?.parentElement
+      if(g && o && o.offsetWidth){ hpPct = g.offsetWidth/o.offsetWidth*100 }
+    }
+    return {name: p.name || "", hpPct, alive: +p.hp>0 || (p.hp===undefined && hpPct>0),
+      debuffs: bmCondCount(p.condition, "debuff"), ca: bmNum(p.recast)}
+  })
+}
+// Vai trò của skill, đọc từ mô tả skill trong trận (không cần wiki)
+const ROLE_RE = {
+  delay: /\bdelay|ディレイ|遅延/i,
+  // "Dispel Cancel" (chống bị xóa buff) KHÔNG phải Dispel
+  dispel: /remove[s]?\s+(\d+|a|one|all)\s+buffs?(?![^.。]{0,15}(all(y|ies)|party))|(?<!\w)dispel(?!\s*cancel)|強化効果を?\s*\d*\s*つ?消去|強化効果消去|ディスペル(?!ガード|キャンセル)/i,
+  cleanse: /(remove|cure|clear)[^.。]{0,30}(debuff|ailment)[^.。]{0,25}(all|ally|allies|party)|\bclarity|\bdispel debuff|弱体効果を?\s*\d*\s*つ?回復|弱体効果回復|クリアオール|クリア/i,
+}
+let abilityTextCache = {}
+const abilityText = a=>{
+  if(abilityTextCache[a.id]){return abilityTextCache[a.id]}
+  let t = ""
+  try{
+    for(const at of ["text-data", "ability-text", "title", "data-text", "ability-name"]){ const v = a.el?.getAttribute?.(at); if(v){ t += " "+v } }
+    const walk = (o, d)=>{
+      if(!o || typeof o!=="object" || d>6){return}
+      if(String(o["ability-id"] ?? o.ability_id ?? "")===String(a.id)){ for(const v of Object.values(o)){ if(typeof v==="string"){ t += " "+v } } }
+      for(const v of Object.values(o)){ walk(v, d+1) }
+    }
+    walk(stage?.pJsnData?.ability, 0)
+  }catch(e){}
+  t = t.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
+  abilityTextCache[a.id] = t
+  return t
+}
+const abilityRoles = a=>{
+  const t = abilityText(a)
+  const roles = Object.keys(ROLE_RE).filter(r=>ROLE_RE[r].test(t))
+  if(a.kind==="heal" || (a.el && abilityKind(a.el)==="heal")){ roles.push("heal") }
+  return roles
+}
+// Summon có Delay / Dispel khi gọi (gbf.wiki): Michael = Delay + xóa 1 buff
+const SUMMON_ROLES = {"2040306000":["delay","dispel"]}
+// Nhãn điều kiện / hành động (dùng cho bảng cài đặt và log)
+const COND_OPTS = [
+  ["always", "Luôn luôn"], ["hpBelow", "HP boss ≤ (%)"], ["hpAbove", "HP boss > (%)"],
+  ["diaAtLeast", "Diamond boss ≥"], ["diaFull", "Boss đầy diamond"],
+  ["turnIs", "Turn ="], ["turnEvery", "Mỗi N turn (N, 2N, 3N…)"],
+  ["omen", "Omen / đòn chuẩn bị có chữ"], ["bossBuffs", "Boss có ≥ N buff"],
+  ["partyLow", "Có người HP < (%)"], ["partyDebuff", "1 người bị ≥ N debuff"],
+  ["bossStatus", "Boss có trạng thái id ≥ lv (vd 7162:1)"],
+  ["hpRange", "HP boss trong khoảng (vd 50-62)"],
+  ["fcAtLeast", "Thanh FC ≥ (%)"],
+  ["turnSeq", "Turn theo chu kỳ (vd 3+6 = turn 3, 9, 15…)"],
+]
+const COND_NOVAL = new Set(["always", "diaFull"])
+const ROLE_LABEL = {delay:"Delay", dispel:"Dispel (xóa buff boss)", cleanse:"Gỡ debuff party", heal:"Hồi máu", fc:"Fated Chain đầy 100%"}
+const SPECIAL_ACTS = [
+  ["burst", "💥 Dồn sát thương (buff, debuff, summon, skill, ougi)"],
+  ["smart", "🧠 Tự tối ưu turn này"],
+  ["ca:on", "Bật ougi"], ["ca:off", "Giữ ougi (khóa)"],
+  ["attack", "Chỉ Attack"],
+  ["hold", "✋ Giữ máu boss: khóa ougi, không dùng skill sát thương"],
+  ["fc", "⛓ Bấm Fated Chain (FC phải đầy 100%)"],
+  ["pause", "⏸ Tạm dừng auto + báo"],
+]
+const condLabel = c=>{
+  if(!c || !c.t){return ""}
+  const o = COND_OPTS.find(x=>x[0]===c.t)
+  return (o ? o[1] : c.t) + (COND_NOVAL.has(c.t) ? "" : " "+(c.v ?? ""))
+}
+// Kiểm tra 1 điều kiện. Trả về true / false; dữ liệu không đọc được thì false.
+const evalCond = (c, st, turn)=>{
+  if(!c || !c.t){return true}
+  const b = st.main; const v = c.v
+  switch(c.t){
+    case "always": return true
+    case "hpBelow": return b?.hpPct!=null && b.hpPct <= +v
+    case "hpAbove": return b?.hpPct!=null && b.hpPct > +v
+    case "diaAtLeast": return b?.dia!=null && b.dia >= +v
+    case "diaFull": return b?.dia!=null && b?.diaMax>0 && b.dia >= b.diaMax
+    case "turnIs": return +turn === +v
+    case "turnEvery": return +v>0 && +turn>0 && +turn % +v === 0
+    case "turnSeq": {
+      const [a, b] = String(v || "").split("+").map(Number)
+      if(!(a>0) || +turn < a){return false}
+      return b>0 ? (+turn - a) % b === 0 : +turn === a
+    }
+    case "omen": {
+      if(!v){return false}
+      let re; try{ re = new RegExp(v, "i") }catch(e){ re = new RegExp(String(v).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i") }
+      return re.test(st.omen || "")
+    }
+    case "bossBuffs": return b?.buffs!=null && b.buffs >= +v
+    case "partyLow": return st.party.some(p=>p.alive && p.hpPct!=null && p.hpPct < +v)
+    case "partyDebuff": return st.party.some(p=>p.alive && p.debuffs!=null && p.debuffs >= (+v || 1))
+    case "fcAtLeast": { const fc = readFC(); return fc!=null && fc >= (+v || 100) }
+    case "hpRange": {
+      const [lo, hi] = String(v || "").split("-").map(Number)
+      return b?.hpPct!=null && b.hpPct > (lo || 0) && b.hpPct <= (hi || 100)
+    }
+    case "bossStatus": {
+      const [id, lv] = String(v || "").split(":")
+      if(!id){return false}
+      return (b?.statuses || []).some(x=>{ const [sid, sl] = x.split("_"); return sid===id.trim() && (+sl || 0) >= (+lv || 1) })
+    }
+  }
+  return false
+}
+// Ghi trạng thái boss mỗi turn (để phân tích: sát thương mỗi turn, diamond, omen)
+let bossTrack = (()=>{ try{ return GM_getValue("bossTrack") || null }catch(e){ return null } })()
+let bossKeysLogged = ""
+const trackTurn = turn=>{
+  const st = readBossState(); const b = st.main
+  const key = (typeof currentRaidId==="function" && currentRaidId()) || currentHash()
+  if(!bossTrack || bossTrack.key!==key){ bossTrack = {key, boss:b?.name || "", turns:[], maxDmg:0, maxDmgTurn:0} }
+  const prev = bossTrack.turns[bossTrack.turns.length-1]
+  const dmg = prev && prev.hp!=null && st.totalHp ? Math.max(0, prev.hp - st.totalHp) : null
+  if(prev && dmg!=null){ prev.dmg = dmg; if(dmg > bossTrack.maxDmg){ bossTrack.maxDmg = dmg; bossTrack.maxDmgTurn = prev.turn } }
+  if(!prev || prev.turn!==turn){
+    bossTrack.turns.push({turn, hp: st.totalHp || null, pct: b?.hpPct!=null ? +b.hpPct.toFixed(2) : null, dia: b?.dia ?? null, omen: st.omen ? st.omen.slice(0, 80) : ""})
+    if(bossTrack.turns.length > 60){ bossTrack.turns = bossTrack.turns.slice(-60) }
+  }
+  try{ GM_setValue("bossTrack", bossTrack) }catch(e){}
+  try{ log("Máu party:", st.party.map(p=>(p.name || "?")+" "+(p.hpPct!=null ? Math.round(p.hpPct)+"%" : "?")+(p.alive ? "" : "(chết)")).join(", ")) }catch(e){}
+  log("Turn", turn, "| boss", b ? `${b.name} HP ${b.hpPct!=null ? b.hpPct.toFixed(1)+"%" : "?"} (${fmtNum(b.hp)})` : "?",
+    "| diamond", b ? (b.dia ?? "?")+"/"+(b.diaMax ?? "?") : "?", "| buff boss", b?.buffs ?? "?", b?.statuses?.length ? "("+b.statuses.join(",")+")" : "", "| FC", (readFC() ?? "?")+"%",
+    dmg!=null ? "| sát thương turn trước "+fmtNum(dmg) : "", st.omen ? "| omen: "+st.omen.slice(0, 160) : "")
+  // Lần đầu gặp boss: ghi danh sách trường dữ liệu để dò omen nằm ở đâu
+  if(bossKeysLogged!==key){
+    bossKeysLogged = key
+    try{
+      const p = (stage?.gGameStatus?.boss?.param || stage?.pJsnData?.boss?.param || [])[0] || {}
+      log("Dữ liệu boss (để dò omen):", Object.entries(p).map(([k, v])=>k+"="+(typeof v==="object" ? JSON.stringify(v).slice(0, 60) : String(v).slice(0, 40))).join(", ").slice(0, 900))
+      log("Tên mọi trường dữ liệu boss:", Object.keys(p).join(","))
+      log("Trạng thái boss:", JSON.stringify(p.condition || {}).slice(0, 600))
+    }catch(e){}
+  }
+  return st
+}
+const bossTrackSummary = ()=>{
+  const t = bossTrack
+  if(!t || !t.turns.length){return "(chưa có)"}
+  return `${t.boss} | ${t.turns.length} turn | sát thương 1 turn cao nhất ${fmtNum(t.maxDmg)} (turn ${t.maxDmgTurn}) | `
+    + t.turns.slice(-12).map(x=>`T${x.turn}:${x.pct ?? "?"}%/◆${x.dia ?? "?"}${x.dmg!=null ? "/"+fmtNum(x.dmg) : ""}`).join(" ")
+}
+// Bộ luật mẫu cho Belial (Fallen Paradise). Số liệu theo gbf.wiki:
+// HP 166.666.666, 6 diamond; Goetia turn 3 rồi mỗi 6 turn (trên 50%: 12M để hủy, dưới 50%: Fated Chain);
+// Lemegeton turn 6 rồi mỗi 6 turn (trên 50%: 35 hit, dưới 50%: Dispel); dưới 50% đầy diamond = cả đội bị hạ;
+// HP khóa ở 40% tới khi gây 15M sát thương một hệ trong 1 turn.
+const BELIAL_RULES = ()=>[
+  // Mốc 50% gây 30.000 sát thương thường lên cả đội cho MỖI cấp Dark Motives còn lại → phải hủy omen cho hết cấp rồi mới đẩy qua 50%.
+  // (Giả định trạng thái 7162 = Dark Motives: log cho thấy 7162_2 → 7162_1 sau khi hủy omen.)
+  {name:"50–80% còn Dark Motives → giữ máu boss, chờ hủy omen", c1:{t:"hpRange", v:"50-80"}, c2:{t:"bossStatus", v:"7162:1"}, act:"hold", replace:true},
+  {name:"Dưới 50%: có người < 50% máu → hồi (skill, rồi tới thuốc)", c1:{t:"hpBelow", v:50}, c2:{t:"partyLow", v:50}, act:"role:heal", replace:false},
+  {name:"Dưới 50%: sắp đầy diamond → Delay (không có thì dừng)", c1:{t:"hpBelow", v:50}, c2:{t:"diaAtLeast", v:5}, act:"role:delay", orPause:true, replace:false},
+  {name:"Dưới 50%: Lemegeton → Dispel (không có thì dừng)", c1:{t:"hpBelow", v:50}, c2:{t:"omen", v:"Lemegeton|レメゲトン"}, act:"role:dispel", orPause:true, replace:false},
+  {name:"Dưới 50%: Goetia → bấm Fated Chain (chưa đầy thì dừng)", c1:{t:"hpBelow", v:50}, c2:{t:"omen", v:"Goetia|ゲーティア"}, act:"fc", replace:false, orPause:true},
+  // Lịch omen của Belial (wiki): Goetia turn 3 rồi mỗi 6 turn, Lemegeton turn 6 rồi mỗi 6 turn.
+  // Đặt SAU luật "giữ máu" để turn có omen vẫn dồn sát thương (mở lại ougi) mà hủy omen.
+  {name:"Turn 3/9/15 trên 50% (Goetia) → dồn sát thương", c1:{t:"turnSeq", v:"3+6"}, c2:{t:"hpAbove", v:50}, act:"burst", replace:true},
+  // Lemegeton cần 35 HIT chứ không cần sát thương: máu boss còn thấp (< 75%) thì chỉ mở ougi + Attack, không dùng skill sát thương, để không lọt xuống 50% khi Dark Motives chưa hết
+  {name:"Turn 6/12/18, boss > 75% (Lemegeton) → dồn đòn", c1:{t:"turnSeq", v:"6+6"}, c2:{t:"hpAbove", v:75}, act:"burst", replace:true},
+  {name:"Turn 6/12/18, boss 50–75% (Lemegeton) → chỉ mở ougi lấy hit", c1:{t:"turnSeq", v:"6+6"}, c2:{t:"hpRange", v:"50-75"}, act:"ca:on", replace:true},
+  {name:"Turn 3/9/15 dưới 50% (Goetia) → bấm Fated Chain", c1:{t:"turnSeq", v:"3+6"}, c2:{t:"hpBelow", v:50}, act:"fc", replace:false, orPause:true},
+  {name:"Turn 6/12/18 dưới 50% (Lemegeton) → Dispel", c1:{t:"turnSeq", v:"6+6"}, c2:{t:"hpBelow", v:50}, act:"role:dispel", replace:false, orPause:true},
+  {name:"Trên 50%: Goetia → dồn sát thương (cần 12M)", c1:{t:"hpAbove", v:50}, c2:{t:"omen", v:"Goetia|ゲーティア"}, act:"burst", replace:true},
+  {name:"Trên 50%: Lemegeton → mở ougi lấy hit (cần 35 hit)", c1:{t:"hpAbove", v:50}, c2:{t:"omen", v:"Lemegeton|レメゲトン"}, act:"ca:on", replace:true},
+  {name:"Khóa 40%: HP ≤ 42% → dồn 15M trong 1 turn", c1:{t:"hpBelow", v:42}, c2:{t:"hpAbove", v:39.5}, act:"burst", replace:true},
+  {name:"Party bị ≥2 debuff (DA/TA Down…) → gỡ debuff", c1:{t:"partyDebuff", v:2}, c2:null, act:"role:cleanse", replace:false, cd:2},
+  {name:"Có người dưới 40% HP → hồi máu", c1:{t:"partyLow", v:40}, c2:null, act:"role:heal", replace:false, cd:1},
+].map((r, i)=>Object.assign({id:"b"+i+"_"+Date.now().toString(36), on:true, once:false, cd:0, orPause:false}, r))
+// Summon đang sẵn sàng: trả về danh sách {summon: id | "support", name}
+// Summon KHÔNG được call (cài ở tab Finder / Farm): so khớp 1 phần tên, không phân biệt hoa thường
+const summonBanList = ()=>String(GM_getValue("summonBan") || "").split(/[,;\n]/).map(x=>x.trim().toLowerCase()).filter(Boolean)
+const isSummonBanned = name=>{ const n = String(name || "").toLowerCase(); return !!n && summonBanList().some(b=>n.includes(b)) }
+const summonNameOf = sm=>{ const nm = sm?.name; return typeof nm==="object" && nm ? (nm.en || nm.ja || "") : String(nm || "") }
+const summonBanInParty = ()=>{
+  if(!summonBanList().length){return false}
+  try{
+    // Full Auto của game chỉ call summon được đặt làm Quick Summon → chỉ cần đổi chế độ khi summon đó bị cấm
+    const quick = (stage.pJsnData.summon || []).filter(sm=>sm && (sm.is_full_auto_quick_summon || sm.is_quick_summon))
+    if(stage.pJsnData.supporter?.is_full_auto_quick_summon || stage.pJsnData.supporter?.is_quick_summon){ quick.push(stage.pJsnData.supporter) }
+    return quick.map(summonNameOf).some(isSummonBanned)
+  }catch(e){ return false }
+}
+const listSummonsReady = ()=>{
+  const out = []
+  if(!document.querySelector(".btn-command-summon.summon-on")){return out}
+  for(const b of document.querySelectorAll(".btn-summon-available.on[summon-id]")){
+    const sid = b.getAttribute("summon-id")
+    if(sid==="supporter"){ let nm = "Summon bạn bè"; try{ nm = summonNameOf(stage.pJsnData.supporter) || nm }catch(e){}; out.push({summon:"support", name:nm}) }
+    else{ const sm = stage?.pJsnData?.summon?.[+sid-1]; if(sm){ out.push({summon:sm.id, name:summonNameOf(sm) || ("Summon "+sid)}) } }
+  }
+  const banned = out.filter(x=>isSummonBanned(x.name))
+  if(banned.length){ log("Summon cấm, không call:", banned.map(x=>x.name).join(", ")) }
+  return out.filter(x=>!isSummonBanned(x.name))
+}
+// Toàn bộ summon của party (cho trình soạn kế hoạch)
+const listAllSummons = ()=>{
+  const out = []
+  try{
+    (stage.pJsnData.summon || []).forEach((sm, i)=>{ if(sm && sm.id){ out.push({summon:sm.id, name:sm.name || ("Summon "+(i+1))}) } })
+    out.push({summon:"support", name:(stage.pJsnData.supporter?.name || "Summon bạn bè")+" (bạn bè)"})
+  }catch(e){}
+  return out
+}
+// Lockout của máy chủ sau ougi / Chain Burst: popup "Processing / Waiting for last turn to be processed"
+const LOCKOUT_RE = /waiting for last turn|processing|処理中|前のターン/i
+const lockoutVisible = ()=>[...document.querySelectorAll("[class*='waiting'], [class*='lock-out'], [class*='lockout']")].some(e=>isVisible(e) && /wait/i.test(e.innerText || e.className))
+const waitLockoutEnd = async (minMs = 1000)=>{
+  await sleep(minMs)
+  await waitFor(()=>!lockoutVisible(), {interval:150, timeout:8000})
+}
+// Trận đang mở: các hàm của trận được gắn vào đây để bảng cài đặt dùng
+let battleCtx = null
+let smartDiagDone = false
+
+/* ===================== FARM RAID TỪ DANH SÁCH (FINDER) ===================== */
+// Vào trang danh sách raid (mặc định #quest/assist/event), chọn 1 raid đang có, đánh xong thì quay lại chọn raid khác,
+// cho tới khi đủ số raid / honor / điểm đã đặt.
+const FINDER_DEFAULT = {fullSlots:"wait", revisitSec:20, 
+  active:false, url:"#quest/assist", nameFilter:"", minHp:20, maxHp:100, prefer:"hp", refreshSec:8,
+  targetRaids:0, targetHonor:0, targetPoints:0, maxMinutes:0, perRaidHonor:0, myName:"",
+  honorLabels:"honor,honors,貢献度", pointLabels:"event point,points,pts,ポイント,獲得pt",
+  joined:0, honor:0, points:0, startedAt:0, lastJoinAt:0, lastRaidId:"", finderSlot:0, claimEvery:3,
+}
+const ASSIST_HASH_RE = /^#quest\/assist(?:\/|$)/
+const ASSIST_SUPPORTER_RE = /^#quest\/supporter_raid\/(\d+)(?:\/|$)/
+const isUnclaimedPage = h=>/^#quest\/assist\/(?:unclaimed|pending)(?:\/|$)/i.test(h || currentHash())
+const normalizeFinderHash = raw=>{
+  const value = String(raw || "").trim()
+  const hash = value.includes("#") ? value.slice(value.indexOf("#")) : "#"+value
+  return ASSIST_HASH_RE.test(hash) && !isUnclaimedPage(hash) && !/^#quest\/assist\/event(?:\/|$)/.test(hash) ? hash : FINDER_DEFAULT.url
+}
+const normalizeFinder = f=>{
+  f.url = normalizeFinderHash(f.url)
+  f.finderSlot = Math.min(4, Math.max(0, Math.trunc(+f.finderSlot || 0)))
+  f.claimEvery = Math.min(4, Math.max(1, Math.trunc(+f.claimEvery || FINDER_DEFAULT.claimEvery)))
+  return f
+}
+const getFinder = ()=>normalizeFinder(Object.assign({}, FINDER_DEFAULT, GM_getValue("finderFarm") || {}))
+// Chuyển đổi một lần: ô "Honor" cũ được hiểu là honor MỖI RAID (đủ thì sang raid khác)
+{
+  const f0 = GM_getValue("finderFarm")
+  if(f0 && f0.perRaidHonor===undefined){
+    if(f0.targetHonor>0){ f0.perRaidHonor = f0.targetHonor; f0.targetHonor = 0 }
+    else{ f0.perRaidHonor = 0 }
+    GM_setValue("finderFarm", f0)
+  }
+}
+// Raid đã được tính (đã rời hoặc đã xem kết quả): không tính lại, không vào lại
+const doneRaids = ()=>GM_getValue("finderDoneRaids") || {}
+const markRaidDone = id=>{
+  if(!id){return}
+  const d = doneRaids(); const now = Date.now()
+  for(const k in d){ if(now-d[k] > 3*3600*1000){ delete d[k] } }
+  d[String(id)] = now; GM_setValue("finderDoneRaids", d)
+}
+const raidDone = id=>!!(id && doneRaids()[String(id)])
+const saveFinder = f=>GM_setValue("finderFarm", normalizeFinder(f))
+const finderActive = ()=>armed && !!(GM_getValue("finderFarm") || {}).active
+const isFinderPage = h=>ASSIST_HASH_RE.test(h || currentHash()) && !isUnclaimedPage(h)
+const PENDING_LIST_HASH = "#quest/assist/unclaimed"
+const MULTI_RESULT_RE = /^#result_multi\/(\d+)(?:\/|$)/
+// Dùng ID raid để tránh đếm lại nếu game thêm tham số vào hash kết quả.
+const RESULT_SEEN_MS = 15*60*1000
+const resultSeenRecently = h=>{
+  const seen = GM_getValue("resultSeen") || {}
+  const id = h.match(MULTI_RESULT_RE)?.[1]
+  const since = Date.now()-RESULT_SEEN_MS
+  return seen[h] > since || (!!id && Object.keys(seen).some(key=>seen[key] > since && key.match(MULTI_RESULT_RE)?.[1]===id))
+}
+const markResultSeen = h=>{
+  const seen = GM_getValue("resultSeen") || {}
+  const now = Date.now()
+  for(const key in seen){ if(now-seen[key] > RESULT_SEEN_MS){ delete seen[key] } }
+  const id = h.match(MULTI_RESULT_RE)?.[1]
+  seen[id ? "#result_multi/"+id : h] = now
+  GM_setValue("resultSeen", seen)
+}
+const PENDING_MAX_TRIES = 3
+const PENDING_LOAD_MS = 6000
+const PENDING_CLICK_MS = 3000
+const pendingClaim = ()=>GM_getValue("pendingClaim") || {raidId:"", attempts:{}, listOpens:0, routeOpens:0, required:false}
+let pendingRun = 0
+let pendingBusy = false
+const resetPendingClaim = ()=>{
+  pendingRun++
+  GM_setValue("pendingClaim", null)
+  GM_setValue("finderClaiming", false)
+  GM_setValue("pendingReturn", null)
+}
+if(!GM_getValue("migratedFinderStartupV2")){
+  const saved = GM_getValue("finderFarm")
+  if(saved){
+    saveFinder(getFinder())
+    GM_setValue("finderPendingLeft", 0)
+    GM_setValue("finderPendingRetryAt", 0)
+    if(saved.active || !GM_getValue("pendingReturn")){ resetPendingClaim() }
+  }
+  GM_setValue("migratedFinderStartupV2", true)
+}
+if(!GM_getValue("migratedFinderPendingReady")){
+  GM_setValue("finderPendingLeft", 0)
+  GM_setValue("finderPendingRetryAt", 0)
+  if(GM_getValue("finderClaiming") && !pendingClaim().required){ resetPendingClaim() }
+  GM_setValue("migratedFinderPendingReady", true)
+}
+const fmtNum = n=>{ n = +n || 0; return n>=1e6 ? (n/1e6).toFixed(n>=1e7 ? 1 : 2).replace(/\.?0+$/,"")+"M" : n>=1e4 ? Math.round(n/1e3)+"K" : n.toLocaleString() }
+
+// Lỗi thoáng qua chỉ trì hoãn thẻ vài giây. Chỉ lỗi được game xác nhận mới chờ lâu.
+const failedRaids = new Map()
+const FINDER_RETRY_MS = 8000
+const RAID_UNAVAILABLE_RE = /(?:raid(?: battle)?|battle) (?:is |has )?(?:now full|full|already ended|ended|over)|(?:raid|battle) is no longer available|maximum (?:number of )?participants|all slots are full|討伐済|終了したバトル|満員/i
+const markRaidFailed = (id, confirmed = false)=>{
+  if(id){ failedRaids.set(String(id), Date.now()+(confirmed ? 10*60*1000 : FINDER_RETRY_MS)) }
+}
+const raidFailedRecently = id=>{
+  const key = String(id)
+  if((failedRaids.get(key) || 0)>Date.now()){return true}
+  failedRaids.delete(key)
+  return false
+}
+const raidIneligible = (card, fz, names)=>{
+  if(card.id && raidDone(card.id)){return "đã đánh/rời"}
+  if(card.id && raidFailedRecently(card.id)){return "đang chờ thử lại"}
+  if(card.players!==null && card.maxPlayers && card.players>=card.maxPlayers){return "đầy người"}
+  if(card.hp!==null && (card.hp < fz.minHp || card.hp > fz.maxHp)){return "HP ngoài khoảng "+fz.minHp+"–"+fz.maxHp+"%"}
+  if(names.length && !names.some(n=>card.txt.toLowerCase().includes(n))){return "không khớp tên lọc"}
+  return ""
+}
+const finderNameFilters = fz=>String(fz.nameFilter || "").split(/[;,]/).map(s=>s.trim().toLowerCase()).filter(Boolean)
+
+// Đọc 1 thẻ raid trong danh sách
+const parseRaidCard = el=>{
+  const txt = (el.innerText || "").replace(/\s+/g, " ").trim()
+  const child = el.querySelector("[data-raid-id], .btn-multi-raid[data-id]")
+  const id = el.dataset.raidId || child?.dataset.raidId || el.dataset.id || child?.dataset.id || ""
+  const pm = txt.match(/(\d+)\s*\/\s*(\d+)/)
+  let hp = null
+  // Thanh HP của thẻ raid: .prt-raid-gauge-inner style="width: 71%"
+  const gauges = [el.querySelector(".prt-raid-gauge-inner"), ...el.querySelectorAll("[class*='gauge'] [style*='%'], [style*='%']")].filter(Boolean)
+  for(const g of gauges){ const m = (g.getAttribute("style") || "").match(/width\s*:\s*([\d.]+)%/); if(m){ hp = +m[1]; break } }
+  const name = (el.querySelector(".txt-raid-name")?.innerText || el.dataset.chapterName || el.querySelector("[class*='name'], [class*='title']")?.innerText || txt.split(/HP|\d+\s*\//)[0] || "").trim()
+  return {el, id, name, players: pm ? +pm[1] : null, maxPlayers: pm ? +pm[2] : null, hp, txt}
+}
+const findRaidCards = ()=>{
+  let cards = [...document.querySelectorAll(".btn-multi-raid, .lis-raid, [data-raid-id]")].filter(isVisible)
+  // bỏ phần tử lồng nhau (giữ phần tử ngoài cùng)
+  cards = cards.filter(c=>!cards.some(o=>o!==c && o.contains(c)))
+  return cards.map(parseRaidCard)
+}
+// BP hiện có (ô BP trên đầu trang Backup Requests) và BP raid cần (data-bp của thẻ raid)
+const readBP = ()=>{ const e = document.querySelector(".prt-user-bp-value[data-current-bp]"); return e ? +e.getAttribute("data-current-bp") : null }
+const pickRaid = (cards, fz)=>{
+  const names = finderNameFilters(fz)
+  const ok = cards.filter(c=>!raidIneligible(c, fz, names))
+  if(fz.prefer==="hp"){ ok.sort((a,b)=>(b.hp ?? 0)-(a.hp ?? 0)) }
+  else if(fz.prefer==="few"){ ok.sort((a,b)=>(a.players ?? 99)-(b.players ?? 99)) }
+  return ok[0] || null
+}
+
+// Các nút ▶ đều bắt đầu từ Finder. Bộ đếm Pending chỉ tính từ lượt farm này.
+const startFinderFarm = (resetCounters, slot)=>{
+  if(!armForExplicitStart()){return}
+  cancel++
+  const fz = getFinder()
+  fz.active = true
+  if(isFinderPage() && finderContentShown()){ fz.url = currentHash() }
+  if(slot!==undefined){
+    fz.finderSlot = slot
+    fz.nameFilter = ""
+  }
+  if(resetCounters || !fz.startedAt){ fz.joined = 0; fz.honor = 0; fz.points = 0; fz.startedAt = Date.now() }
+  fz.revisit = null
+  fz.lastJoinAt = 0
+  fz.lastRaidId = ""
+  saveFinder(fz)
+  const previousPending = GM_getValue("finderPendingLeft") || 0
+  resetPendingClaim()
+  GM_setValue("finderPendingLeft", 0)
+  GM_setValue("finderPendingRetryAt", 0)
+  finderRecentRetryAt = 0
+  const aq = GM_getValue("autoQuests") || {}
+  if(!aq.finder){ aq.finder = {finder:true}; GM_setValue("autoQuests", aq) }
+  farmingQuest = "finder"
+  GM_setValue("activeFarm", {key:"finder", t:Date.now()})
+  paused = false; GM_setValue("farmPaused", false)
+  halted = false
+  document.querySelector("#guard-banner")?.remove()
+  touchFlow(); markProgress()
+  setStep("Về danh sách raid")
+  if(previousPending){ log("Finder: bỏ bộ đếm Pending của lượt trước", previousPending, "→ tìm raid trước") }
+  log("Bắt đầu farm Finder:", JSON.stringify(fz))
+  return goFinderPage()
+}
+const stopFinderFarm = reason=>{
+  recordTerminal31(reason ? "completed" : "stopped", reason || "Bạn đã dừng Finder.")
+  const fz = getFinder()
+  if(fz.active){ resetPendingClaim() }
+  fz.active = false; saveFinder(fz)
+  if(reason){ farmingQuest = undefined; notifyDone(reason) }
+}
+
+// Popup thật sự (có nút OK / Close / Cancel) đang hiện
+// Popup có nút OK. Chọn khung NGOÀI CÙNG (khung trong như phần chân popup chỉ chứa nút, không có chữ)
+const visiblePopupWithBtn = ()=>{
+  const all = [...document.querySelectorAll("[class*='pop']")]
+    .filter(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") && !/btn-head-pop/.test(e.className) && e.querySelector(".btn-usual-ok, .btn-usual-close, .btn-usual-cancel, [class*='btn-ok']"))
+  if(!all.length){return undefined}
+  const inner = all[all.length-1]
+  let best = inner
+  for(let e = inner; e && e!==document.body; e = e.parentElement){
+    if(all.includes(e) && (e.textContent || "").trim().length > (best.textContent || "").trim().length){ best = e }
+  }
+  return best
+}
+const popText = p=>((p?.innerText || "").trim() || (p?.textContent || "")).replace(/\s+/g, " ").trim()
+
+// Phần tử có đúng dòng chữ cho trước (tab "Finder", nút "Pending Battles"...), trả về phần tử bấm được
+const ownText = e=>[...e.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join("").trim()
+const findTextBtn = re=>{
+  const leaf = [...document.querySelectorAll("div, span, a, li, p, button")].find(e=>
+    isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") &&
+    (re.test(ownText(e)) || (e.childElementCount===0 && re.test((e.textContent || "").trim()))))
+  return leaf ? (leaf.closest("[class*='btn'], [class*='tab'], a, button") || leaf) : null
+}
+// Tab Finder: 1) #tab-search  2) chữ "Finder"  3) class / hình / ảnh nền có chữ finder|search
+const findFinderTab = ()=>{
+  const known = document.querySelector("#tab-search")   // tab Finder của trang Backup Requests
+  if(known && isVisible(known)){return known}
+  const byText = findTextBtn(/^(Finder|ファインダー|救援検索|検索)$/i)
+  if(byText){return byText}
+  const looks = e=>{
+    const c = String(e.className || "")+" "+(e.id || "")+" "+(e.getAttribute("alt") || "")+" "+(e.getAttribute("src") || "")
+    let bg = ""; try{ bg = getComputedStyle(e).backgroundImage || "" }catch(err){}
+    return /finder|search/i.test(c+" "+bg)
+  }
+  const cand = [...document.querySelectorAll(".contents [class*='tab'], .contents [class*='btn'], .contents img")].filter(e=>isVisible(e) && !e.closest("#bm-hud") && looks(e))
+  const el = cand.sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0]
+  return el ? (el.tagName==="IMG" ? (el.closest("[class*='btn'], [class*='tab'], a") || el) : el) : null
+}
+let finderTabDiag = 0
+const logFinderTabDiag = ()=>{
+  if(Date.now()-finderTabDiag < 60000){return}
+  finderTabDiag = Date.now()
+  log("Finder: không tìm được tab Finder. Các tab trên trang:",
+    [...document.querySelectorAll(".contents [class*='tab'], .contents [class*='btn-']")].filter(e=>isVisible(e) && !e.closest("#bm-hud")).slice(0,15)
+      .map(e=>`${e.tagName}.${String(e.className).replace(/\s+/g,".")} | "${ownText(e) || (e.innerText||"").trim().slice(0,15)}"`))
+}
+// Chỉ xét class của CHÍNH tab (khung ngoài "prt-assist-list active" luôn có chữ active nên không được tính)
+const isSelectedTab = e=>!!e && /(^|\s)(active|selected|on|current)(\s|$)/.test(e.className || "")
+// Chờ đúng ô boss và danh sách mới trước khi bấm raid.
+const finderContentShown = ()=>[...document.querySelectorAll(".btn-search-switch")].some(isVisible)
+let finderSlotLoad = null
+const ensureFinderTab = async (abort, slotNo)=>{
+  const tab = await waitFor(()=>typeof $!=="undefined" && (finderContentShown() || findFinderTab()),
+    {abort, interval:100, timeout:5000})
+  if(abort()){return false}
+  if(!tab){ logFinderTabDiag(); return false }
+  if(tab!==true && !isSelectedTab(tab)){
+    const from = currentHash()
+    log("Finder: mở tab Finder")
+    click(tab)
+    await waitFor(()=>currentHash()!==from || finderContentShown(), {abort, interval:100, timeout:4500})
+    if(currentHash()!==from && isFinderPage(currentHash()) && finderActive() && !paused && !halted){
+      const f = getFinder()
+      f.url = currentHash()
+      saveFinder(f)
+    }
+  }
+  if(abort()){return false}
+  const shown = await waitFor(finderContentShown, {abort, interval:100, timeout:3500})
+  if(!shown){ if(!abort()){logFinderTabDiag()} return false }
+  if(!slotNo){return true}
+  const slot = findSlotBtn(slotNo)
+  if(!slot){ log("Finder: không thấy ô boss", slotNo); return false }
+  if(slotEmpty(slotNo)){
+    halt("Ô boss "+slotNo+" trong Finder chưa được cài trong game.")
+    return false
+  }
+  if(!isSelectedTab(slot)){
+    finderSlotLoad = {slot, oldCards:new Map(findRaidCards().map(c=>[c.el,c.id]))}
+    log("Finder: chọn tab boss", slotNo)
+    click(slot)
+  }
+  const load = finderSlotLoad
+  if(load?.slot!==slot){return true}
+  const fresh = await waitFor(()=>{
+    if(!isSelectedTab(findSlotBtn(slotNo))){return false}
+    const cards = findRaidCards()
+    return !load.oldCards.size || !cards.length || cards.some(c=>load.oldCards.get(c.el)!==c.id)
+  }, {abort, interval:100, timeout:6000})
+  if(fresh && finderSlotLoad===load){finderSlotLoad = null}
+  return !!fresh
+}
+// ===== 4 ô boss của Finder: tự học tên raid + nút ▶ farm ngay trên ô =====
+// Mỗi ô (div.btn-search-switch.slotN) là bộ lọc boss của game → farm theo ô thì KHÔNG cần gõ tên raid.
+// Tên chỉ để hiển thị: học khi ô đó đang mở VÀ game đã tải xong danh sách mới (sau khi có response mới).
+let ajaxCount = 0, ajaxCountHooked = false
+const hookAjaxCount = ()=>{
+  if(ajaxCountHooked || typeof $==="undefined" || !$?.fn){return}
+  ajaxCountHooked = true
+  $(document).ajaxComplete(()=>{ ajaxCount++ })
+}
+const slotNames = ()=>GM_getValue("finderSlotNames2") || {}
+const slotLearn = {slot:0, oldEls:[], ajax0:0, t:0, learned:false}
+const activeSlotNo = ()=>{ for(let i=1; i<=4; i++){ const e = document.querySelector(`.btn-search-switch.slot${i}`); if(e && isSelectedTab(e)){return i} } return 0 }
+const slotEmpty = i=>{ const d = document.querySelector(`.prt-search-switch-display.slot${i} .txt-empty-slot`); return !!(d && isVisible(d) && /not set|未設定/i.test(d.textContent || "")) }
+const learnSlotName = ()=>{
+  if(!/^#quest\/assist/.test(currentHash())){ slotLearn.slot = 0; return }
+  const cur = activeSlotNo()
+  if(!cur){return}
+  if(slotEmpty(cur)){ const m = slotNames(); if(m[cur]?.name){ delete m[cur]; GM_setValue("finderSlotNames2", m) } return }
+  const els = findRaidCards()
+  if(cur!==slotLearn.slot){
+    // lần đầu thấy trang: danh sách đang hiện là của ô đang mở → học được ngay
+    const first = slotLearn.slot===0
+    Object.assign(slotLearn, {slot:cur, oldEls: first ? [] : els.map(c=>c.el), ajax0:ajaxCount, t:Date.now(), learned:false})
+    if(!first){return}
+  }
+  if(slotLearn.learned){return}
+  const fresh = slotLearn.oldEls.length===0 || els.some(c=>!slotLearn.oldEls.includes(c.el)) || slotLearn.oldEls.every(e=>!e.isConnected)
+  const gotResp = ajaxCount > slotLearn.ajax0 || !ajaxCountHooked
+  const waited = Date.now()-slotLearn.t
+  if(!(gotResp && waited>250 && fresh) && waited < 4000){return}
+  const cnt = {}
+  for(const c of els){ if(c.name){ cnt[c.name] = (cnt[c.name] || 0) + 1 } }
+  const top = Object.entries(cnt).sort((a, b)=>b[1]-a[1])[0]
+  slotLearn.learned = true
+  const m = slotNames()
+  if(top && (fresh || slotLearn.oldEls.length===0)){
+    if(m[cur]?.name!==top[0]){ log("Finder: ô", ["1st","2nd","3rd","4th"][cur-1], "=", top[0]) }
+    m[cur] = {name:top[0], t:Date.now()}
+  }else if(!els.length){
+    m[cur] = Object.assign({}, m[cur] || {}, {empty:Date.now()})
+  }
+  GM_setValue("finderSlotNames2", m)
+  // giữ danh sách cũ cho ô chọn trong cài đặt
+  GM_setValue("finderSlotNames", [1, 2, 3, 4].map(i=>({slot:i, name:m[i]?.name || ""})))
+}
+const startFarmSlot = i=>{
+  if(!isFinderPage() || slotEmpty(i)){return}
+  const nm = slotNames()[i]?.name || ("ô "+["1st","2nd","3rd","4th"][i-1])
+  log("Finder: bắt đầu farm theo ô", i, nm)
+  toast("▶ Farm "+nm)
+  return startFinderFarm(false, i)
+}
+// Gắn nút ▶ và tên (hiện khi rê chuột) lên 4 ô
+const decorateFinderSlots = ()=>{
+  if(!/^#quest\/assist/.test(currentHash())){return}
+  const m = slotNames()
+  const fz = getFinder()
+  for(let i=1; i<=4; i++){
+    const slot = document.querySelector(`.btn-search-switch.slot${i}`)
+    if(!slot || !isVisible(slot)){continue}
+    const empty = slotEmpty(i)
+    if(empty && m[i]?.name){ delete m[i]; GM_setValue("finderSlotNames2", m) }
+    const nm = empty ? "" : (m[i]?.name || "")
+    const farming = armed && fz.active && !halted && !paused && fz.finderSlot===i
+    const tip = empty ? "Ô trống (Not Set) — cài boss cho ô này trong Settings của game" : (nm || "Chưa biết tên — bấm ô này 1 lần để script đọc tên") + (farming ? " · ĐANG FARM" : " · bấm ▶ để farm")
+    if(slot.title!==tip){ slot.title = tip }
+    let b = slot.querySelector(":scope > .bm-slot-play")
+    if(!b){
+      if(getComputedStyle(slot).position==="static"){ slot.style.position = "relative" }
+      b = document.createElement("div")
+      b.className = "bm-slot-play"
+      b.style.cssText = "position:absolute;right:1px;bottom:1px;z-index:50;min-width:18px;height:18px;line-height:18px;padding:0 3px;border-radius:9px;font:bold 11px sans-serif;text-align:center;cursor:pointer;box-shadow:0 0 0 1px #000a;"
+      const go = ev=>{ ev.stopPropagation(); ev.preventDefault(); startFarmSlot(i) }
+      b.addEventListener("click", go, true)
+      for(const t of ["pointerdown", "pointerup", "mousedown", "mouseup"]){ b.addEventListener(t, ev=>{ ev.stopPropagation() }, true) }
+      for(const t of ["touchstart", "touchend"]){ b.addEventListener(t, ev=>{ ev.stopPropagation() }, {capture:true, passive:true}) }
+      slot.appendChild(b)
+    }
+    b.style.display = empty ? "none" : ""
+    const want = farming ? "●" : "▶"
+    if(b.textContent!==want){ b.textContent = want }
+    b.style.background = farming ? "#2e7d32" : "#d4a017"
+    b.style.color = farming ? "#fff" : "#2a1a00"
+    b.title = tip
+    // nhãn tên nhỏ dưới ô
+    let lab = slot.querySelector(":scope > .bm-slot-name")
+    if(!lab){
+      lab = document.createElement("div")
+      lab.className = "bm-slot-name"
+      lab.style.cssText = "position:absolute;left:0;right:0;top:100%;z-index:50;font:9px/1.1 sans-serif;color:#ffe9a8;text-shadow:0 0 2px #000,0 0 2px #000;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;display:none"
+      slot.appendChild(lab)
+      slot.addEventListener("mouseenter", ()=>{ lab.style.display = "block" })
+      slot.addEventListener("mouseleave", ()=>{ lab.style.display = "none" })
+    }
+    const short = nm.replace(/\s*\((Impossible|Nightmare|Extreme|Hard|Normal)\)/i, m2=>" "+m2.trim().slice(1, 4)+".")
+    if(lab.textContent!==short){ lab.textContent = short || "?" }
+  }
+}
+// Chống đứng im ở trang Finder / Pending: không có bước nào chạy và không có tiến triển 8 giây → chạy lại bước của trang
+let fwIdleSince = 0
+const finderWatchdog = ()=>{
+  const h = currentHash()
+  const onList = /^#quest\/assist/.test(h) || MULTI_RESULT_RE.test(h)
+  if(!finderActive() || paused || halted || !onList || finderBusy || pendingBusy){ fwIdleSince = 0; return }
+  if(!fwIdleSince){ fwIdleSince = Date.now(); return }
+  if(Date.now()-fwIdleSince < 8000 || Date.now()-lastProgress < 8000){return}
+  fwIdleSince = 0
+  log("Finder: đứng im 8 giây ở", h, "→ chạy lại bước của trang")
+  if(!farmingQuest){ farmingQuest = "finder" }
+  touchFlow(); markProgress()
+  lastHandledPage = undefined
+  onPage()
+}
+// Tìm ô boss 1st–4th: theo chữ, nếu không có thì theo phần tử nào chứa chữ đó (kể cả chữ nằm trong thẻ con)
+const findSlotBtn = i=>{
+  // Finder của game: div.btn-search-switch.slot1 … slot4 (ô đang chọn có thêm "active")
+  const known = [...document.querySelectorAll(`.btn-search-switch.slot${i}`)].find(isVisible)
+  if(known){return known}
+  const lab = ["1st","2nd","3rd","4th"][i-1]
+  const byText = findTextBtn(new RegExp("^"+lab+"$", "i"))
+  if(byText){return byText}
+  const re = new RegExp("(^|\\s)"+lab+"(\\s|$)", "i")
+  const cand = [...document.querySelectorAll("div, li, a, span")].filter(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") && re.test((e.textContent || "").trim()) && (e.textContent || "").trim().length < 30)
+  cand.sort((a, b)=>(a.textContent || "").length-(b.textContent || "").length)
+  const el = cand[0]
+  return el ? (el.closest("[class*='btn'], [class*='tab'], [class*='lis'], a") || el) : null
+}
+const PENDING_LABEL_RE = /^(?:Pending\s+Battles?|Unclaimed\s+(?:Battles?|Rewards?)|未確認バトル|未確認)(?:\s*\(\d+\)|\s+\d+)?$/i
+const PENDING_NOTICE_RE = /pending\s+battles?|unclaimed|unviewed\s+(?:battles?|results?)|未確認|結果を確認|(?:view|check|claim)[^.]{0,40}(?:previous|prior)\s+battle/i
+const findPendingButton = ()=>[...document.querySelectorAll("a[href^='#quest/assist/unclaimed'], a[href^='#quest/assist/pending'], .btn-unclaimed")]
+  .find(isVisible) || findTextBtn(PENDING_LABEL_RE)
+const pendingUnavailable = reason=>{
+  const state = pendingClaim()
+  if(!finderActive() || (state.required && !state.claimed)){return halt(reason)}
+  log("Finder:", reason, "→ về Finder; thử vào raid trước khi kiểm tra Pending lại")
+  resetPendingClaim()
+  GM_setValue("finderPendingRetryAt", Date.now()+60000)
+  return goFinderPage()
+}
+const goClaimPending = async ()=>{
+  const state = pendingClaim()
+  if(state.listOpens >= PENDING_MAX_TRIES){
+    return pendingUnavailable("Không mở được danh sách Pending Battles sau 3 lần.")
+  }
+  const h = currentHash()
+  const run = pendingRun
+  const stop = ()=>run!==pendingRun || !armed || paused || halted || !!__bmHardStopReason
+  state.listOpens++
+  if(finderActive()){ GM_setValue("finderClaiming", true) }
+  setStep("Mở Pending Battles", "lần "+state.listOpens+"/"+PENDING_MAX_TRIES)
+  const button = isFinderPage(h) && !state.menuTried && typeof $!=="undefined" ? findPendingButton() : null
+  if(button){
+    state.menuTried = true
+    GM_setValue("pendingClaim", state)
+    log("Pending: bấm nút Pending Battles trong game")
+    click(button)
+    if(await waitFor(()=>currentHash()!==h, {abort:stop, interval:100, timeout:PENDING_CLICK_MS/2}) || stop()){return}
+  }
+  const saved = GM_getValue("pendingListUrl")
+  const routes = [...new Set([saved, PENDING_LIST_HASH, PENDING_LIST_HASH+"/0/0"].filter(url=>url && isUnclaimedPage(url)))]
+  const routeOpens = state.routeOpens || 0
+  const url = routes[routeOpens % routes.length]
+  state.routeOpens = routeOpens+1
+  GM_setValue("pendingClaim", state)
+  log("Pending: mở danh sách", url, "(lần", state.listOpens+")")
+  if(h===url){return reloadPage("danh sách Pending chưa tải")}
+  lastHandledPage = undefined
+  return goHash(url)
+}
+// Về trang Finder; nếu đang ở đúng địa chỉ đó rồi (không có hashchange) thì tự chạy lại bước chọn raid
+const goFinderPage = ()=>{
+  const url = getFinder().url
+  lastHandledPage = undefined
+  if(currentHash()===url){ setTimeout(()=>onPage(), 300) }else{ goHash(url) }
+}
+
+// Popup "không thể tham gia thêm raid" (giới hạn số raid đang tham gia cùng lúc)
+const RAID_LIMIT_RE = /(?:raid|battle|backup|participat).{0,75}(?:at (?:the same|one) time|at once|simultaneous)|(?:maximum number of|too many) (?:concurrent |ongoing |active )?(?:raids?|battles?)|同時|参加中のバトル|つまで/i
+// Thời gian chờ / đánh thêm khi đủ 3 raid (chỉnh ở tab Finder, 5–180 giây, mặc định 20)
+const revisitMs = ()=>Math.min(180, Math.max(5, +getFinder().revisitSec || 20))*1000
+const FINDER_JOIN_WAIT_MS = 2500
+const FINDER_IDLE_CHECK_MS = 5000
+const FINDER_LIST_WAIT_MS = 2500
+let finderRecentRetryAt = 0
+// Raid script đã vào từ Finder (để nhận ra "raid của mình" trong tab Recent)
+const joinedRaids = ()=>{ const m = GM_getValue("finderJoinedIds") || {}; const now = Date.now(); for(const k in m){ if(now-m[k] > 3*3600*1000){ delete m[k] } } return m }
+const rememberJoined = id=>{ if(!id){return}; const m = joinedRaids(); m[String(id)] = Date.now(); GM_setValue("finderJoinedIds", m) }
+const forgetJoined = id=>{
+  const raids = joinedRaids()
+  if(!id || !raids[id]){return}
+  delete raids[id]
+  GM_setValue("finderJoinedIds", raids)
+}
+const finderOngoingCount = ()=>Object.keys(joinedRaids()).length
+const raidCardButton = c=>c.el.matches(".btn-multi-raid") ? c.el :
+  [...c.el.querySelectorAll(".btn-multi-raid, .prt-button-cover")].find(isVisible) || c.el
+const readyPendingCount = ()=>{
+  const button = findPendingButton()
+  const badge = button?.querySelector("[data-count], [class*='count'], [class*='badge']")
+  const label = (button?.innerText || "").trim()
+  const count = badge?.getAttribute("data-count") || (badge?.innerText || "").trim() || label.match(/(?:\(|\s)(\d+)\)?$/)?.[1]
+  return /^\d+$/.test(count || "") ? +count : null
+}
+// Thẻ raid mình đang tham gia: có nhãn "Joined" (chữ hoặc class), hoặc là raid script đã vào
+const isJoinedCard = c=>{
+  if(/\bjoined\b|参加済|参戦中|参加中/i.test(c.txt || "")){return true}
+  // Tab Recent: raid mình đang tham gia có biểu tượng .ico-enter thay cho dãy AP
+  if(c.el.querySelector(".ico-enter, [class*='joined'], [class*='Joined'], [class*='participat'], [class*='ico-join'], img[alt*='oined'], img[src*='joined']")){return true}
+  return !!(c.id && joinedRaids()[String(c.id)])
+}
+// Xác nhận danh sách có thay đổi sau khi đổi tab hoặc làm mới.
+const raidListSnapshot = ()=>{
+  const list = [...document.querySelectorAll(".prt-search-list, .prt-raid-list")].find(isVisible)
+  const cards = findRaidCards()
+  return {list, rows:new Map(cards.map(c=>[c.el,[c.id,c.hp,c.players,c.maxPlayers,c.name].join("|")]))}
+}
+const raidListChanged = previous=>{
+  const current = raidListSnapshot()
+  if(current.list!==previous.list && current.list){return true}
+  if(!current.rows.size){return false}
+  return current.rows.size!==previous.rows.size || [...current.rows].some(([e, data])=>previous.rows.get(e)!==data)
+}
+// Tab "Recent": id tab-multi, hoặc tab không phải Finder trong 2 tab trên cùng
+const findRecentTab = ()=>{
+  const known = document.querySelector("#tab-multi")
+  if(known && isVisible(known)){return known}
+  const tabs = [...document.querySelectorAll(".btn-tabs, [id^='tab-']")].filter(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap"))
+  return tabs.find(e=>/multi|recent/i.test(e.id+" "+e.className)) || findTextBtn(/^(?:Recent|最近のバトル)$/i)
+}
+// Nút con "Raids" / "Event" trong tab Recent
+const findRecentSub = re=>findTextBtn(re) || [...document.querySelectorAll("[class*='btn']")].find(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") && re.test(e.className+" "+(e.getAttribute("alt") || "")))
+const revisitOngoingRaid = async (limitReported = false)=>{
+  const run = pendingRun
+  // Recent có thể dùng địa chỉ khác. Vẫn giữ lượt dò này khi đi giữa các tab Backup Requests.
+  const abort = ()=>run!==pendingRun || !finderActive() || paused || halted || !!__bmHardStopReason || !isFinderPage()
+  if(abort()){return}
+  if(getFinder().fullSlots!=="fight"){
+    setStep("Đủ 3 raid", "thử lại sau "+revisitMs()/1000+" giây theo cài đặt Finder")
+    await waitFor(()=>false, {abort, interval:250, timeout:revisitMs()})
+    if(!abort()){return goFinderPage()}
+    return
+  }
+
+  finderRecentRetryAt = Date.now()+FINDER_RETRY_MS
+  setStep("Kiểm tra Recent", limitReported ? "game báo đủ 3 raid" : "Finder chưa vào được raid mới")
+  const recent = findRecentTab()
+  if(!recent){
+    log("Finder: không thấy tab Recent")
+    return goFinderPage()
+  }
+  if(!isSelectedTab(recent) || finderContentShown()){
+    const previous = raidListSnapshot()
+    log("Finder: mở tab Recent")
+    click(recent)
+    const loaded = await waitFor(()=>!finderContentShown() && raidListChanged(previous),
+      {abort, interval:100, timeout:FINDER_LIST_WAIT_MS})
+    if(abort()){return}
+    if(!loaded){
+      log("Finder: Recent chưa hiện danh sách sau", FINDER_LIST_WAIT_MS/1000, "giây")
+      return goFinderPage()
+    }
+  }
+
+  let cards = []
+  for(const [kind, label] of [["multi","Raids"], ["event","Event"]]){
+    if(abort()){return}
+    const tab = [...document.querySelectorAll(`.btn-switch-list[data-list-type="${kind}"]`)].find(isVisible) ||
+      findRecentSub(new RegExp("^"+label+"$","i"))
+    if(!tab && kind==="event"){break}
+    if(tab && !isSelectedTab(tab)){
+      const previous = raidListSnapshot()
+      log("Finder: mở Recent →", label)
+      click(tab)
+      const ready = await waitFor(()=>isSelectedTab(tab) && raidListChanged(previous), {abort, interval:100, timeout:FINDER_LIST_WAIT_MS})
+      if(!ready){continue}
+    }
+    if(abort()){return}
+    const all = findRaidCards()
+    cards = all.filter(c=>c.id && c.hp!==0 && !PENDING_NOTICE_RE.test(c.txt) && !RAID_UNAVAILABLE_RE.test(c.txt) &&
+      !raidFailedRecently(c.id) && isJoinedCard(c))
+    log("Finder: Recent", label, "có", all.length, "raid; đang tham gia", cards.length)
+    if(cards.length){break}
+  }
+  if(!cards.length){
+    finderRecentRetryAt = Date.now()+revisitMs()
+    log("Finder: Recent chưa có raid đang tham gia để vào lại")
+    return goFinderPage()
+  }
+
+  const f = getFinder()
+  const idx = ((f.revisitIdx || 0)+1) % cards.length
+  const chosen = cards[idx]
+  f.revisitIdx = idx
+  f.lastJoinAt = Date.now()
+  f.lastRaidId = chosen.id
+  f.revisit = {raidId:chosen.id, until:0}
+  saveFinder(f)
+  setStep("Vào lại raid đang dở", (chosen.name || "").slice(0,30)+(chosen.hp!==null ? " · HP "+Math.round(chosen.hp)+"%" : ""))
+  log("Finder: vào lại raid", chosen.id, chosen.name, "đánh", revisitMs()/1000, "giây sau khi tải trận")
+  const page = currentHash()
+  const before = visiblePopupWithBtn()
+  click(raidCardButton(chosen))
+  await waitFor(()=>currentHash()!==page || (visiblePopupWithBtn() && visiblePopupWithBtn()!==before),
+    {abort, interval:100, timeout:FINDER_JOIN_WAIT_MS})
+  if(abort()){return}
+  if(currentHash()!==page){return}
+  const latest = getFinder()
+  if(latest.revisit?.raidId===chosen.id){ latest.revisit = null; saveFinder(latest) }
+  markRaidFailed(chosen.id)
+  log("Finder: game chưa mở raid đang dở", chosen.id, "→ về danh sách")
+  return goFinderPage()
+}
+// Đang ở raid "đánh tiếp" quá thời gian đã đặt → (đợi hết lượt) quay lại Finder
+const checkRevisitTimeout = ()=>{
+  const f = getFinder()
+  if(!armed || !f.active || !f.revisit || paused || halted || !isBattlePage() || currentRaidId()!==f.revisit.raidId){return}
+  if(!f.revisit.until){
+    if(!getAttackBtn()){return}
+    f.revisit.until = Date.now()+revisitMs()
+    saveFinder(f)
+    return
+  }
+  if(Date.now() < f.revisit.until){return}
+  if(!getAttackBtn()?.classList.contains("display-on") && Date.now() < f.revisit.until+8000){return}
+  // cộng phần honor kiếm thêm ở raid này (so với lần đã tính trước đó)
+  const tr = GM_getValue("finderRaidHonor") || {}
+  const counted = (GM_getValue("raidHonorCounted") || {})[f.revisit.raidId] || 0
+  if(tr.raidId===f.revisit.raidId && tr.honor>counted){
+    f.honor += tr.honor-counted
+    const m = GM_getValue("raidHonorCounted") || {}; m[f.revisit.raidId] = tr.honor; GM_setValue("raidHonorCounted", m)
+  }
+  log("Finder: hết", revisitMs()/1000, "giây ở raid đang dở → quay lại Finder thử raid mới")
+  f.revisit = null
+  saveFinder(f)
+  cancel++
+  farmingQuest = "finder"; touchFlow()
+  setStep("Về danh sách raid")
+  goFinderPage()
+}
+
+// ===== Tự dùng item hồi BP (mặc định TẮT) =====
+const BP_DEFAULT = {mode:"off", max:0, used:0}
+const getBpCfg = ()=>Object.assign({}, BP_DEFAULT, GM_getValue("bpItems") || {})
+let bpDiagDone = false
+const useBpItem = async (pop, abort)=>{
+  const c = getBpCfg()
+  if(c.mode==="off"){return "off"}
+  if(!(c.max>0) || c.used>=c.max){return "limit"}
+  const wantRe = c.mode==="balm" ? /soul balm|ソウルバーム/i : /soul berry|ソウルベリー/i
+  if(!bpDiagDone){ bpDiagDone = true; log("BP: HTML popup →", pop.outerHTML.replace(/\s+/g, " ").slice(0, 1200)) }
+  // mỗi dòng item có nút "dùng": tìm dòng có tên item muốn dùng
+  const btns = [...pop.querySelectorAll("[class*='btn-use'], [class*='use-item'], .btn-usual-use")].filter(isVisible)
+  let btn = btns.find(b=>{ let n = b; for(let i=0; i<5 && n && n!==pop; i++, n = n.parentElement){ if(wantRe.test(n.innerText || "")){return true} } return false })
+  if(!btn && btns.length===1 && wantRe.test(pop.innerText || "")){ btn = btns[0] }
+  if(!btn){ log("BP: không thấy nút dùng", c.mode==="balm" ? "Soul Balm" : "Soul Berry", "| các nút:", btns.map(b=>b.className).join(" ; ")); return "notfound" }
+  log("BP: dùng", c.mode==="balm" ? "Soul Balm" : "Soul Berry", "("+(c.used+1)+"/"+c.max+")")
+  click(btn)
+  // popup xác nhận số lượng / OK
+  const ok = await waitFor(()=>abort() ? "x" : [...document.querySelectorAll(".btn-usual-ok, .btn-usual-use")].find(e=>isVisible(e) && e!==btn), {interval:120, timeout:3000})
+  if(ok && ok!=="x"){ click(ok); await sleep(500) }
+  // đóng popup thông báo đã hồi (nếu có)
+  const done = await waitFor(()=>[...document.querySelectorAll(".btn-usual-ok, .btn-usual-close")].find(isVisible), {interval:120, timeout:1500})
+  if(done){ click(done) }
+  c.used++; GM_setValue("bpItems", c)
+  return "used"
+}
+const findFinderRefresh = ()=>[...document.querySelectorAll(
+  ".btn-search-reload, .btn-search-refresh, .btn-search-update, [class*='reload'], [class*='refresh'], [class*='btn-update'], [title='Reload'], [aria-label='Refresh']"
+)].find(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap, #macros-list, .lis-raid, [class*='pop']"))
+const refreshFinderList = async abort=>{
+  const before = raidListSnapshot()
+  const button = findFinderRefresh()
+  setStep("Làm mới danh sách Finder", "chờ game cập nhật thẻ raid")
+  if(button){
+    log("Finder: làm mới danh sách", button.className)
+    click(button)
+    if(await waitFor(()=>raidListChanged(before), {abort, interval:100, timeout:FINDER_LIST_WAIT_MS}) || abort()){return false}
+  }
+  const last = +(sessionStorage.getItem("bmFinderRefreshReload") || 0)
+  if(last && Date.now()-last<30000){
+    log("Finder: danh sách chưa đổi; đợi lần làm mới kế tiếp")
+    return false
+  }
+  sessionStorage.setItem("bmFinderRefreshReload", String(Date.now()))
+  log("Finder: nút làm mới không cập nhật danh sách → tải lại Finder")
+  reloadPage("làm mới danh sách Finder không phản hồi")
+  return true
+}
+
+// Trang danh sách raid
+let finderBusy = false
+const handleFinder = async ()=>{
+  if(finderBusy){ lastHandledPage = undefined; return }   // lượt trước chưa xong: để bộ điều phối thử lại sau
+  finderBusy = true
+  const p = currentHash(); const myCancel = cancel
+  const abort = ()=>currentHash()!==p || cancel!==myCancel || paused || halted || !finderActive() || !!__bmHardStopReason
+  try{
+    const fz = getFinder()
+    log("Trang Finder:", p)
+    let ready = false
+    setStep("Mở Finder", fz.finderSlot ? "ô "+fz.finderSlot : "")
+    let lastRefresh = Date.now()
+    let lastDiag = 0
+    let silentTaps = 0
+    let nextPendingCheck = 0
+    const t0 = Date.now()
+    const refreshMs = Math.max(3, +fz.refreshSec || 8)*1000
+    const names = finderNameFilters(fz)
+    while(!abort()){
+      markProgress()
+      const pop = visiblePopupWithBtn()
+      // Chỉ đếm Pending có dấu hiệu đã xong. Raid rời sớm vẫn có thể đang chạy.
+      if(ready && finderContentShown() && !pop && Date.now()>=nextPendingCheck && Date.now()>=(GM_getValue("finderPendingRetryAt") || 0)){
+        nextPendingCheck = Date.now()+1000
+        const pendingLeft = readyPendingCount() ?? (GM_getValue("finderPendingLeft") || 0)
+        if(pendingLeft >= (unfOn() ? 1 : fz.claimEvery)){
+          log("Finder:", pendingLeft, "kết quả đã sẵn sàng → mở Pending")
+          return await goClaimPending()
+        }
+      }
+      // Popup (raid đầy / đã kết thúc / còn kết quả chưa nhận / hết BP)
+      if(pop){
+        let t = popText(pop)
+        // chữ trong popup có thể hiện chậm hơn khung → chờ thêm chút
+        for(let i=0; !t && i<5 && !abort(); i++){ await sleep(100); t = popText(visiblePopupWithBtn() || pop) }
+        if(abort()){return}
+        if(PENDING_NOTICE_RE.test(t)){
+          log("Finder: game yêu cầu nhận kết quả Pending:", t.slice(0, 140))
+          setStep("Nhận kết quả còn tồn")
+          const claim = pendingClaim()
+          claim.required = true
+          GM_setValue("pendingClaim", claim)
+          GM_setValue("finderClaiming", true)
+          const ok = pop.querySelector(".btn-usual-ok, .btn-usual-close, [class*='btn-ok']")
+          if(isVisible(ok)){
+            click(ok)
+            await waitFor(()=>abort() || !isVisible(pop), {interval:100, timeout:1800})
+          }
+          if(abort()){ if(currentHash()===p){lastHandledPage = undefined} return }
+          return await goClaimPending()
+        }
+        if(RAID_LIMIT_RE.test(t) && !RAID_UNAVAILABLE_RE.test(t)){
+          log("Finder: game báo đã đủ 3 raid:", t.slice(0,120))
+          const ok = pop.querySelector(".btn-usual-ok, .btn-usual-close, [class*='btn-ok'], [class*='close']")
+          if(isVisible(ok)){ click(ok) }
+          await waitFor(()=>!isVisible(pop), {abort, interval:100, timeout:750})
+          if(abort()){return}
+          return await revisitOngoingRaid(true)
+        }
+        if(/\bBP\b|\bEP\b|battle point|ソウル|soul|berry|balm|ベリー|バーム/i.test(t)){
+          log("Finder: hết BP. Popup:", t.replace(/\s+/g," ").slice(0,160))
+          const r = await useBpItem(pop, abort)
+          if(r==="used"){ await sleep(600); continue }
+          return halt(r==="limit" ? "Hết BP: đã dùng đủ số item hồi BP cho phép" : r==="off" ? "Hết BP để vào raid (đang tắt tự dùng item hồi BP)" : "Hết BP: không tìm thấy nút dùng item (đã ghi log để sửa)")
+        }
+        const ok = pop.querySelector(".btn-usual-ok, .btn-usual-close, [class*='btn-ok'], [class*='close']")
+        if(ok){
+          log("Finder: đóng popup:", t.replace(/\s+/g," ").slice(0,100))
+          markRaidFailed(getFinder().lastRaidId, RAID_UNAVAILABLE_RE.test(t))
+          if(t){ silentTaps = 0 }else{ silentTaps++ }
+          click(ok); await sleep(250)
+          continue
+        }
+      }
+      if(!ready || !finderContentShown()){
+        ready = await ensureFinderTab(abort, fz.finderSlot)
+        if(abort()){return}
+        if(!ready){
+          setStep("Chờ ô Finder", fz.finderSlot ? "ô "+fz.finderSlot : "")
+          log("Finder: chưa xác nhận được danh sách của ô boss", fz.finderSlot, "→ thử lại sau 1.5 giây")
+          setTimeout(()=>{ if(currentHash()===p && finderActive() && !paused && !halted){ lastHandledPage = undefined; onPage() } }, 1500)
+          return
+        }
+        setStep("Tìm raid")
+        continue
+      }
+      const cards = findRaidCards()
+      const pick = pickRaid(cards, fz)
+      const now = Date.now()
+      const tryRecent = fz.fullSlots==="fight" && now>=finderRecentRetryAt &&
+        (silentTaps>=2 || (!pick && now-t0>=FINDER_IDLE_CHECK_MS && finderOngoingCount()>=2))
+      if(tryRecent){return await revisitOngoingRaid()}
+      if(!pick || silentTaps){
+        if(now-lastRefresh >= refreshMs || silentTaps>=2){
+          lastRefresh = now
+          silentTaps = 0
+          if(await refreshFinderList(abort)){return}
+          if(abort()){return}
+          continue
+        }
+      }
+      if(pick){
+        await sleep(jitter(150))
+        if(abort()){return}
+        if(!pick.el.isConnected || (fz.finderSlot && !isSelectedTab(findSlotBtn(fz.finderSlot)))){
+          lastHandledPage = undefined
+          return
+        }
+        const f2 = getFinder()
+        f2.lastJoinAt = Date.now()
+        f2.lastRaidId = pick.id
+        f2.revisit = null
+        saveFinder(f2)
+        setStep("Đang vào raid", (pick.name || "").slice(0,40)+" · chờ game phản hồi")
+        log("Finder: chọn raid", pick.id, pick.name, "HP", pick.hp, "người", pick.players+"/"+pick.maxPlayers)
+        click(raidCardButton(pick))
+        const response = await waitFor(visiblePopupWithBtn, {abort, interval:100, timeout:FINDER_JOIN_WAIT_MS})
+        if(abort()){return}
+        if(!response){
+          silentTaps++
+          markRaidFailed(pick.id)
+          log("Finder: thẻ raid", pick.id, "chưa phản hồi sau", FINDER_JOIN_WAIT_MS/1000, "giây → thử lại sau", FINDER_RETRY_MS/1000, "giây")
+        }
+        continue
+      }
+      const eligible = cards.length ? cards.map(c=>raidIneligible(c,fz,names)) : []
+      const hpFiltered = eligible.filter(reason=>reason.startsWith("HP ngoài")).length
+      const nameFiltered = eligible.filter(reason=>reason==="không khớp tên lọc").length
+      const delay = Math.max(1, Math.ceil((lastRefresh+refreshMs-now)/1000))
+      let why = "các thẻ đang đầy, đã rời hoặc đang chờ thử lại"
+      if(!cards.length){ why = "chưa có thẻ raid" }
+      else if(hpFiltered){ why = hpFiltered+"/"+cards.length+" thẻ ngoài HP "+fz.minHp+"–"+fz.maxHp+"%" }
+      else if(nameFiltered){ why = nameFiltered+"/"+cards.length+" thẻ không khớp tên lọc" }
+      setStep("Chờ raid phù hợp", why+" · làm mới sau "+delay+"s")
+      if(now-lastDiag>=15000){
+        lastDiag = now
+        log("Finder: "+why, cards.slice(0,5).map((c,i)=>[c.id,c.name.slice(0,25),eligible[i]].join(" | ")))
+      }
+      await sleep(T.poll*2)
+    }
+  }finally{ finderBusy = false }
+}
+
+const finderListVisible = ()=>finderContentShown() ||
+  [...document.querySelectorAll("#tab-search, #tab-multi")].some(el=>isVisible(el) && isSelectedTab(el))
+
+// Mỗi lượt bấm một thẻ trên danh sách thật. Game quyết định URL kết quả cho thẻ đó.
+const pendingCards = ()=>{
+  if(finderListVisible()){return []}
+  const cards = new Map()
+  for(const el of document.querySelectorAll(".btn-multi-raid, .lis-raid, [data-raid-id], a[href*='#result_multi/']")){
+    if(!isVisible(el) || el.closest("#bm-hud, #bm-set-wrap")){continue}
+    const id = el.getAttribute("data-raid-id") || el.getAttribute("href")?.match(MULTI_RESULT_RE)?.[1]
+    if(!id || !/^\d+$/.test(id)){continue}
+    const button = el.closest(".btn-multi-raid, a[href*='#result_multi/']") ||
+      el.querySelector(".btn-multi-raid, a[href*='#result_multi/'], .prt-button-cover") || el.closest(".lis-raid") || el
+    if(isVisible(button) && !cards.has(id)){ cards.set(id, {id, button}) }
+  }
+  return [...cards.values()]
+}
+const pendingListEmpty = ()=>{
+  if(finderListVisible()){return false}
+  const emptyText = /\bno\s+(?:(?:pending|unclaimed|unviewed|unchecked)\s+)?(?:battles?|battle results?|results?|rewards?)\b|未確認[^。\n]{0,30}(?:ありません|ございません|なし)/i
+  return [...document.querySelectorAll("#contents, .contents, .cnt-assist, .cnt-unclaimed, .prt-unclaimed-list, .prt-raid-list, .txt-empty, .txt-no-raid")]
+    .some(el=>isVisible(el) && emptyText.test(el.innerText || ""))
+}
+const finishPendingClaim = returningToQuest=>{
+  const ret = returningToQuest ? GM_getValue("pendingReturn") : null
+  resetPendingClaim()
+  GM_setValue("finderPendingLeft", 0)
+  GM_setValue("finderPendingRetryAt", 0)
+  markProgress()
+  touchFlow()
+  if(ret){
+    log("Pending: danh sách đã trống → quay lại", ret)
+    setStep("Quay lại chọn summon")
+    return goHash(ret)
+  }
+  log("Pending: danh sách đã trống → quay lại Finder")
+  setStep("Về danh sách raid")
+  return goFinderPage()
+}
+const noteFinderPendingClaimed = id=>{
+  forgetJoined(id)
+  const state = pendingClaim()
+  state.claimed = true
+  GM_setValue("pendingClaim", state)
+  GM_setValue("finderPendingLeft", Math.max(0, (GM_getValue("finderPendingLeft") || 0)-1))
+}
+const handleUnclaimed = async (abort, returningToQuest)=>{
+  if(!returningToQuest){ GM_setValue("finderClaiming", true) }
+  setStep("Đọc danh sách Pending", "tối đa "+PENDING_LOAD_MS/1000+" giây")
+  const list = await waitFor(()=>{
+    const cards = pendingCards()
+    if(cards.length && typeof $!=="undefined"){return cards}
+    return pendingListEmpty() ? [] : null
+  }, {abort, interval:150, timeout:PENDING_LOAD_MS})
+  if(abort()){return}
+  if(!list){
+    const state = pendingClaim()
+    log("Pending: chưa thấy thẻ hoặc thông báo trống sau", PENDING_LOAD_MS/1000, "giây", currentHash())
+    if(finderActive() && (!state.required || state.claimed)){
+      return pendingUnavailable("Chưa thấy trận Pending có thể nhận.")
+    }
+    return goClaimPending()
+  }
+  GM_setValue("pendingListUrl", currentHash())
+  if(!list.length){return finishPendingClaim(returningToQuest)}
+  const state = pendingClaim()
+  const next = list.find(({id})=>(state.attempts[id] || 0) < PENDING_MAX_TRIES)
+  if(!next){
+    log("Pending: chưa nhận được các raid", list.map(({id})=>id).join(", "))
+    return pendingUnavailable("Vẫn còn trận Pending sau 3 lần thử mỗi trận.")
+  }
+  state.raidId = next.id
+  state.attempts[next.id] = (state.attempts[next.id] || 0)+1
+  state.listOpens = 0
+  state.routeOpens = 0
+  GM_setValue("pendingClaim", state)
+  markProgress()
+  hookAttackReload()
+  const previousPopup = visiblePopupWithBtn()
+  setStep("Mở kết quả Pending", "raid "+next.id+" · còn "+list.length+" trận")
+  log("Pending: bấm trận", next.id, "(lần", state.attempts[next.id]+", còn", list.length+" trận)")
+  click(next.button)
+  const popup = await waitFor(()=>{
+    const pop = visiblePopupWithBtn()
+    const ok = pop && pop!==previousPopup && pop.querySelector(".btn-usual-ok, .btn-usual-close")
+    return isVisible(ok) && /\bbattle|\braid|\bresult|\breward|バトル|結果|報酬/i.test(popText(pop)) ? ok : null
+  }, {abort, interval:150, timeout:PENDING_CLICK_MS})
+  if(popup && !abort()){
+    click(popup)
+    const cleared = await waitFor(()=>{
+      const remaining = pendingCards()
+      return remaining.length ? !remaining.some(({id})=>id===next.id) : pendingListEmpty()
+    }, {abort, interval:150, timeout:2000})
+    if(cleared && !returningToQuest){noteFinderPendingClaimed(next.id)}
+  }
+  if(!abort()){
+    log("Pending: vẫn ở danh sách sau khi bấm trận", next.id)
+    lastHandledPage = undefined
+  }
+}
+const pendingResultLoaded = id=>!pendingCards().some(card=>card.id===id) && [...document.querySelectorAll(
+  "#cnt-result, .cnt-result, .prt-result, [class^='prt-result-'], [class*=' prt-result-'], .lis-treasure.btn-treasure-item, .btn-result-close, .btn-retry"
+)].some(isVisible)
+
+const handlePendingPage = async (hash, returningToQuest)=>{
+  if(pendingBusy){ lastHandledPage = undefined; return }
+  pendingBusy = true
+  const run = pendingRun
+  const abort = ()=>pendingRun!==run || currentHash()!==hash || paused || halted || !armed || !!__bmHardStopReason ||
+    (returningToQuest ? !farmingQuest || !GM_getValue("pendingReturn") : !finderActive())
+  try{
+    if(abort()){return}
+    if(isUnclaimedPage(hash)){return await handleUnclaimed(abort, returningToQuest)}
+    const id = hash.match(MULTI_RESULT_RE)?.[1]
+    if(!id || id!==pendingClaim().raidId){return await goClaimPending()}
+    setStep("Chờ kết quả Pending", "raid "+id+" · tối đa "+PENDING_LOAD_MS/1000+" giây")
+    const ready = await waitFor(()=>pendingResultLoaded(id), {abort, interval:150, timeout:PENDING_LOAD_MS})
+    if(abort()){return}
+    if(!ready){
+      log("Pending: kết quả trận", id, "chưa tải xong")
+      return await goClaimPending()
+    }
+    if(!returningToQuest){return await handleFinderResult(cancel, abort)}
+    const texts = await closeResultPopups(abort, PENDING_LOAD_MS)
+    if(abort()){return}
+    if(!texts){ log("Pending: popup kết quả chưa đóng được", id) }
+    return await goClaimPending()
+  }finally{
+    pendingBusy = false
+  }
+}
+// Honor của mình trong trận: số "…pt" nằm cùng ô với chữ "YOU" trong danh sách người chơi của raid
+const PT_RE = /^\s*([\d][\d,]*)\s*pt\s*$/i
+const readMyHonor = ()=>{
+  // Đường nhanh: dòng của bạn trong danh sách người chơi raid là ".lis-user.player" (không phải quét cả trang)
+  {
+    const mine0 = document.querySelector(".lis-user.player")
+    const pt0 = mine0 && isVisible(mine0) && mine0.querySelector(".txt-point")
+    const m0 = pt0 && (pt0.textContent || "").match(PT_RE)
+    if(m0){ return {honor:+m0[1].replace(/,/g, ""), how:"lis-user.player"} }
+  }
+  const ptEls = [...document.querySelectorAll("div, span, p, li")].filter(e=>
+    e.childElementCount===0 && PT_RE.test(e.textContent || "") && isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap"))
+  if(!ptEls.length){return null}
+  const val = e=>+(e.textContent.match(PT_RE)[1].replace(/,/g, ""))
+  const name = String(getFinder().myName || "").trim()
+  const nameRe = name ? new RegExp("(^|[\\s#\\d])"+name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")+"($|\\s)", "i") : null
+  const isOwnClass = c=>String(c || "").split(/\s+/).some(tok=>tok.split(/[-_]/).some(w=>/^(self|own|mine|me|my|myself|you|player)$/i.test(w)))
+  // Danh sách người chơi của raid: dòng của bạn là ".lis-user.player"
+  const mine = [...document.querySelectorAll(".lis-user.player")].find(isVisible)
+  const minePt = mine && [...mine.querySelectorAll("*")].find(e=>e.childElementCount===0 && PT_RE.test(e.textContent || ""))
+  if(minePt){ return {honor:val(minePt), how:"lis-user.player"} }
+  const youMarker = n=>{
+    const c = String(n.className || ""), alt = n.getAttribute?.("alt") || "", src = n.getAttribute?.("src") || ""
+    let bg = ""; try{ bg = n.style?.backgroundImage || "" }catch(e){}
+    return /(^|[\s_-])you([\s_-]|$)/i.test(c) || /^you$/i.test(alt) || /[\/_-]you[._-]/i.test(src+" "+bg)
+  }
+  let uid = ""; try{ uid = String((typeof Game!=="undefined" && (Game.userId || Game.user_id)) || "") }catch(e){}
+  for(const e of ptEls){
+    let n = e.parentElement
+    for(let i=0; i<6 && n; i++, n = n.parentElement){
+      const t = n.innerText || ""
+      if((t.match(/\d[\d,]*\s*pt/gi) || []).length > 1){break}   // đã ra ngoài ô của 1 người
+      if(/\bYOU\b/.test(t)){ return {honor:val(e), how:"chữ YOU"} }
+      if(isOwnClass(n.className)){ return {honor:val(e), how:"class "+String(n.className).slice(0,40)} }
+      if(youMarker(n) || [...n.querySelectorAll("*")].some(youMarker)){ return {honor:val(e), how:"hình YOU"} }
+      if(uid && [...(n.attributes || [])].some(at=>/user/i.test(at.name) && at.value===uid)){ return {honor:val(e), how:"user id"} }
+      if(nameRe && nameRe.test(t)){ return {honor:val(e), how:"tên "+name} }
+    }
+  }
+  // Dự phòng: dòng đầu tiên trong danh sách người chơi (game luôn đặt bạn ở vị trí đầu)
+  const first = ptEls.slice().sort((a,b)=>(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING) ? -1 : 1)[0]
+  if(first && ptEls.length>=1){ return {honor:val(first), how:"vị trí đầu"} }
+  return {honor:null, how:"không thấy", all:ptEls.slice(0,6).map(e=>{
+    let n = e.parentElement; for(let i=0; i<3 && n?.parentElement && (n.parentElement.innerText.match(/\d[\d,]*\s*pt/gi)||[]).length<2; i++){ n = n.parentElement }
+    return (n?.className || "")+" | "+(n?.innerText || "").replace(/\s+/g," ").slice(0,40)+" | html: "+(n?.innerHTML || "").replace(/\s+/g," ").slice(0,160)
+  })}
+}
+const currentRaidId = ()=>{
+  const m = currentHash().match(/(?:raid_multi|raid|result_multi|result)\/(\d+)/)
+  if(m){return m[1]}
+  try{ return String(stage?.pJsnData?.raid_id || "") }catch(e){ return "" }
+}
+// Gọi định kỳ khi đang ở trong trận lúc farm Finder: nhớ honor lớn nhất của raid hiện tại
+let lastHonorDiag = 0
+const trackFinderHonor = ()=>{
+  if(!finderActive() || !isBattlePage()){return}
+  const id = currentRaidId()
+  if(id && !joinedRaids()[id]){ rememberJoined(id) }   // đã vào trận thật → raid của mình
+  const r = readMyHonor()
+  if(!r){return}
+  if(r.honor===null){
+    if(Date.now()-lastHonorDiag > 20000){ lastHonorDiag = Date.now(); log("Honor: thấy số pt nhưng không xác định được dòng của mình:", r.all) }
+    return
+  }
+  const cur = GM_getValue("finderRaidHonor") || {}
+  let best = cur
+  if(cur.raidId!==id || r.honor > (cur.honor||0)){
+    const t0 = cur.raidId===id && cur.t0 ? cur.t0 : Date.now()
+    const h0 = cur.raidId===id && cur.h0!==undefined ? cur.h0 : r.honor
+    best = {raidId:id, honor:Math.max(r.honor, cur.raidId===id ? (cur.honor||0) : 0), t:Date.now(), how:r.how, t0, h0}
+    GM_setValue("finderRaidHonor", best)
+  }
+  checkLeaveRaid(best)
+}
+// Đủ honor cho raid này → rời raid, quay lại Finder chọn raid khác
+let leaving = false; let reachedAt = 0
+const checkLeaveRaid = tr=>{
+  const fz = getFinder()
+  if(fz.revisit && fz.revisit.raidId===tr?.raidId){ setStep("Đánh thêm raid cũ", "đã đủ honor, chỉ để raid xong sớm"); return }
+  if(leaving || paused || halted || !(fz.perRaidHonor>0) || !(tr?.honor >= fz.perRaidHonor)){ if(!(tr?.honor >= fz.perRaidHonor)){reachedAt = 0}; return }
+  if(!reachedAt){ reachedAt = Date.now(); log("Finder: đủ honor raid này", tr.honor, ">=", fz.perRaidHonor, "→ chuẩn bị rời raid") }
+  // đợi lượt hiện tại xong (nút Attack hiện lại), tối đa 8 giây
+  const ready = getAttackBtn()?.classList.contains("display-on")
+  if(!ready && Date.now()-reachedAt < 8000){ setStep("Đủ honor, chờ hết lượt", fmtNum(tr.honor)+" / "+fmtNum(fz.perRaidHonor)); return }
+  leaving = true
+  cancel++   // dừng macro đang chạy
+  fz.joined++; fz.honor += tr.honor; saveFinder(fz)
+  markRaidDone(tr.raidId)
+  { const m = GM_getValue("raidHonorCounted") || {}; m[tr.raidId] = tr.honor; GM_setValue("raidHonorCounted", m) }
+  GM_setValue("finderRaidHonor", {})
+  setStep("Rời raid", "honor "+fmtNum(tr.honor))
+  log("Finder: rời raid", tr.raidId, "honor", tr.honor, "| tổng", fz.honor, "| raid thứ", fz.joined)
+  const done = finderTargetDone(fz)
+  if(done){ leaving = false; return stopFinderFarm(done+" (Finder), dừng auto farm") }
+  farmingQuest = "finder"
+  touchFlow()
+  lastHandledPage = undefined
+  goHash(fz.url)
+  setTimeout(()=>{ leaving = false }, 5000)
+}
+let potionEmptyLogged = false
+// Raid nhiều người: gửi sticker / chat lần đầu trong raid thì game tặng Blue Potion (dữ liệu trận: chat_temporary_flag = "0" là chưa nhận)
+const stickerForBlue = async ()=>{
+  const flag = stage?.pJsnData?.chat_temporary_flag
+  if(String(flag)!=="0"){return false}
+  const rid = currentRaidId(); if(!rid){return false}
+  const done = GM_getValue("stickerDone") || {}
+  if(done[rid]){return false}
+  done[rid] = Date.now(); const ks = Object.keys(done); if(ks.length>50){ delete done[ks[0]] }
+  GM_setValue("stickerDone", done)
+  const before = +((stage?.gGameStatus?.temporary || {}).large) || 0
+  // nút "Stickers" là .btn-chat KHÔNG có class comment (nút "Chat" là .btn-chat.comment)
+  const btn = [...document.querySelectorAll(".btn-chat")].find(e=>!e.classList.contains("comment") && isVisible(e))
+  if(!btn){ log("Sticker: không thấy nút Stickers"); return false }
+  log("Sticker: gửi 1 sticker để nhận Blue Potion")
+  click(btn)
+  // Bảng "Stickers": tìm popup đang hiện có chữ Sticker / blue potion, rồi lấy ô sticker đầu tiên (ảnh hoặc ô có ảnh nền)
+  const findStickerPop = ()=>[...document.querySelectorAll("[class*='pop'], [class*='stamp'], [class*='sticker']")]
+    .filter(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") && /sticker|stamp|blue potion|スタンプ/i.test((e.textContent || "")+" "+e.className))
+    .filter(e=>e.querySelectorAll("img, [style*='background-image']").length >= 4)   // bảng sticker có nhiều ảnh
+    .sort((x, y)=>(x.getBoundingClientRect().width*x.getBoundingClientRect().height)-(y.getBoundingClientRect().width*y.getBoundingClientRect().height))[0]   // khung nhỏ nhất chứa đủ
+  const findStamp = pop=>{
+    if(!pop){return null}
+    const cands = [...pop.querySelectorAll("img, [class*='stamp'], [class*='sticker'], [style*='background-image']")].filter(e=>{
+      if(!isVisible(e) || e.closest(".btn-usual-close, .btn-usual-cancel, [class*='close'], [class*='prt-popup-header'], [class*='btn-next'], [class*='btn-prev'], [class*='arrow']")){return false}
+      const r = e.getBoundingClientRect()
+      return r.width>=30 && r.height>=30 && r.width<=160 && r.height<=160
+    })
+    return cands[0] || null
+  }
+  let stickerPop = null
+  const stamp = await waitFor(()=>{ stickerPop = findStickerPop(); return findStamp(stickerPop) }, {interval:120, timeout:3000})
+  if(!stamp){
+    const pop = stickerPop || visPops().pop()
+    log("Sticker: bảng Stickers đã mở nhưng không tìm thấy ô sticker. HTML:", pop ? pop.outerHTML.replace(/\s+/g, " ").slice(0, 1500) : "không có")
+    if(pop){ const c = pop.querySelector(".btn-usual-close, .btn-usual-cancel, [class*='close']"); if(c){ click(c) } }
+    return false
+  }
+  log("Sticker: bấm ô sticker", (stamp.className || stamp.tagName)+"")
+  click(stamp)
+  await sleep(400)
+  // có bản game bấm sticker xong phải xác nhận
+  { const ok = [...document.querySelectorAll(".btn-usual-ok, [class*='btn-send'], [class*='btn-post']")].find(isVisible); if(ok && !ok.closest("#bm-hud, #bm-set-wrap")){ click(ok) } }
+  await waitFor(()=>(+((stage?.gGameStatus?.temporary || {}).large) || 0) > before, {interval:150, timeout:3000})
+  const after = +((stage?.gGameStatus?.temporary || {}).large) || 0
+  log("Sticker:", after > before ? "đã nhận Blue Potion ("+after+")" : "đã gửi, chưa thấy Blue Potion tăng (có thể game cập nhật sau)")
+  { const sp = findStickerPop(); if(sp){ const c = sp.querySelector(".btn-usual-close, .btn-usual-cancel, [class*='close']") || [...sp.querySelectorAll("div, a, button")].find(e=>isVisible(e) && /^close$|^閉じる$/i.test((e.textContent || "").trim())); if(c){ click(c); await sleep(200) } } }
+  try{ stage.pJsnData.chat_temporary_flag = "1" }catch(e){}
+  return after > before
+}
+let healDiagDone = false
+const visPops = ()=>{
+  const all = [...document.querySelectorAll("[class*='pop-']")].filter(e=>isVisible(e) && !e.matches(".pop-select-member, .pop-summon-detail") && !e.closest("#bm-hud, #bm-set-wrap"))
+  // bỏ các khung con nằm trong khung popup khác → chỉ giữ khung ngoài cùng
+  return all.filter(e=>!all.some(o=>o!==e && o.contains(e)))
+}
+const txtOf = e=>(e?.textContent || "").trim().replace(/\s+/g, " ")
+const useHealPotion = async (below = 55)=>{
+  const party = readPartyState()
+  const lowIdx = party.map((p, i)=>({p, i})).filter(x=>x.p.alive && x.p.hpPct!=null && x.p.hpPct < below)
+  if(!lowIdx.length){ return false }
+  log("Thuốc: dưới", below+"% máu:", lowIdx.map(x=>(x.p.name || "?")+" "+Math.round(x.p.hpPct)+"%").join(", "))
+  const pc = getPotionCfg()
+  if(pc.blue && pc.sticker!==false && !(+((stage?.gGameStatus?.temporary || stage?.pJsnData?.temporary || {}).large) > 0)){
+    try{ await stickerForBlue() }catch(e){ log("Sticker: lỗi", String(e).slice(0, 100)) }
+  }
+  const tmp = stage?.gGameStatus?.temporary || stage?.pJsnData?.temporary || {}
+  const pot = stage?.gGameStatus?.potion || stage?.pJsnData?.potion || {}
+  const n0 = {s: +tmp.small || 0, l: +tmp.large || 0, p: +pot.count || 0}   // chụp số bình trước khi dùng (object của game sẽ bị đổi tại chỗ)
+  const have = {
+    green: pc.green && +tmp.small > 0,
+    blue: pc.blue && +tmp.large > 0,
+    elixir: pc.elixir && +pot.count > 0 && !(pot.limit_flg && +pot.limit_remain <= 0),
+  }
+  if(!have.green && !have.blue && !have.elixir){
+    if(!potionEmptyLogged){
+      potionEmptyLogged = true
+      const st = (on, n, extra)=>!on ? "ĐANG TẮT trong cài đặt (còn "+n+" bình)" : (n>0 ? n+" bình"+(extra||"") : "hết")
+      const msg = "Green: "+st(pc.green, +tmp.small||0)+" · Blue: "+st(pc.blue, +tmp.large||0)+" · Full Elixir: "+st(pc.elixir, +pot.count||0, pot.limit_flg && +pot.limit_remain<=0 ? " nhưng raid này đã hết lượt dùng" : "")
+      log("Thuốc: không dùng được loại nào →", msg)
+      toast("💚 Không uống thuốc được: "+msg)
+    }
+    return false
+  }
+  const btn = [...document.querySelectorAll(".btn-temporary, [class*='btn-temporary']")].find(isVisible)
+    || [...document.querySelectorAll("[class*='temporary']")].find(e=>isVisible(e) && /heal|回復/i.test(txtOf(e) + " " + e.className))
+    || [...document.querySelectorAll("div, a")].find(e=>isVisible(e) && e.children.length<=3 && /^heal$|^回復$/i.test(txtOf(e)))
+  if(!btn){ log("Thuốc: không thấy nút Heal"); return false }
+  click(btn)
+  // chờ bảng "Use Item" hiện (thấy là làm, trước đây chờ cố định 0.9 giây)
+  await waitFor(()=>visPops().some(p=>/green potion|blue potion|full elixir|use item|ポーション|エリクシール/i.test(txtOf(p))), {interval:60, timeout:1500})
+  await sleep(80)
+  const pop = visPops().pop()
+  if(!pop){ log("Thuốc: bấm Heal mà không thấy bảng thuốc"); return false }
+  if(!healDiagDone){
+    healDiagDone = true
+    log("Thuốc: bảng Heal →", txtOf(pop).slice(0, 200))
+    log("Thuốc: HTML →", pop.outerHTML.replace(/\s+/g, " ").slice(0, 900))
+  }
+  const items = [...pop.querySelectorAll("div, li, a, img")].filter(isVisible)
+  // Chọn phần tử NHỎ NHẤT khớp tên thuốc (trước đây có thể trúng cả khung chứa 3 bình → bấm vào giữa = Blue Potion)
+  const findItem = re=>{
+    const hits = items.filter(e=>re.test(txtOf(e) + " " + (e.getAttribute("alt") || "") + " " + e.className) && txtOf(e).length < 60)
+      .filter(e=>!(re.test(txtOf(e)) && [/green potion/i, /blue potion/i, /full elixir/i].filter(r=>r.test(txtOf(e))).length > 1))
+      .sort((a, b)=>a.getBoundingClientRect().width*a.getBoundingClientRect().height - b.getBoundingClientRect().width*b.getBoundingClientRect().height)
+    const hit = hits[0]
+    if(!hit){return null}
+    // leo lên khung của riêng bình đó (khung không chứa tên bình khác)
+    let el = hit
+    for(let n = hit.parentElement, i = 0; n && n!==pop && i<4; n = n.parentElement, i++){
+      const t = txtOf(n)
+      if([/green potion/i, /blue potion/i, /full elixir/i].filter(r=>r.test(t)).length > 1){break}
+      el = n
+    }
+    return el
+  }
+  const RE = {
+    green: /green potion|グリーンポーション|item-small|temporary-small/i,
+    blue: /blue potion|ブルーポーション|item-large|temporary-large/i,
+    elixir: /full elixir|エリクシール|item-potion|btn-potion/i,
+  }
+  // 2 người trở lên thấp máu → ưu tiên thuốc hồi cả đội; 1 người → Green trước
+  const order = lowIdx.length >= 2 ? ["blue", "elixir", "green"] : ["green", "blue", "elixir"]
+  let item = null, green = false, kind = ""
+  for(const k of order){
+    if(!have[k]){continue}
+    const it = findItem(RE[k])
+    if(it){ item = it; kind = k; green = k==="green"; break }
+  }
+  if(!item){
+    log("Thuốc: không tìm thấy loại thuốc được phép trong bảng (hết thuốc?)")
+    const close = pop.querySelector(".btn-usual-close, .btn-usual-cancel"); if(close){ click(close) }
+    return false
+  }
+  log("Thuốc: chọn", {green:"Green Potion", blue:"Blue Potion", elixir:"Full Elixir"}[kind], green ? "(1 người)" : "(cả đội)")
+  click(item)
+  if(!green){
+    // Blue / Full Elixir: chờ nút dùng hiện (trước đây chờ cố định 0.8 giây)
+    await waitFor(()=>{ const p3 = visPops().pop(); return p3 && [...p3.querySelectorAll(".btn-usual-use, .btn-usual-ok, [class*='btn-usual-use']")].some(isVisible) }, {interval:60, timeout:1200})
+  }
+  if(green){
+    // Chọn người thấp máu nhất. Bảng chọn người của game là .pop-select-member (trước đây script bỏ qua đúng bảng này
+    // nên bấm nhầm sang chỗ khác, có lúc mở cả bảng chi tiết summon)
+    const target = lowIdx.sort((a, b)=>a.p.hpPct-b.p.hpPct)[0]
+    let pid = ""; try{ const pp = stage?.pJsnData?.player?.param?.[target.i]; pid = String(pp?.pid_image || pp?.pid || "") }catch(e){}
+    const key = pid.split("_")[0]
+    const sel = await waitFor(()=>[...document.querySelectorAll(".pop-select-member")].find(isVisible), {interval:80, timeout:1500})
+    let picked = null
+    if(sel){
+      const chars = [...sel.querySelectorAll(".btn-command-character")].filter(isVisible)
+      picked = (key && chars.find(e=>(e.querySelector("img")?.src || "").includes(key))) || chars[target.i] || null
+      if(!picked){ log("Thuốc: bảng chọn người →", sel.outerHTML.replace(/\s+/g, " ").slice(0, 600)) }
+    }else{
+      // không có bảng riêng → chạm vào nhân vật ở khung party bên dưới
+      picked = [...document.querySelectorAll(`.lis-character${target.i}.btn-command-character, .btn-command-character[pos="${target.i}"]`)].find(isVisible) || null
+    }
+    if(picked){
+      click(picked); log("Thuốc: Green Potion →", target.p.name || ("vị trí "+(target.i+1)), Math.round(target.p.hpPct)+"%")
+      await waitFor(()=>{ const p3 = visPops().pop(); return p3 && [...p3.querySelectorAll(".btn-usual-use, .btn-usual-ok, [class*='btn-usual-use']")].some(isVisible) }, {interval:60, timeout:1000})
+    }
+    else{ log("Thuốc: không tìm thấy chỗ chọn nhân vật cho Green Potion") }
+  }
+  const pop3 = visPops().pop()
+  const use = pop3 && [...pop3.querySelectorAll(".btn-usual-use, .btn-usual-ok, [class*='btn-usual-use']")].find(isVisible)
+  if(use){
+    click(use)
+    // thấy số bình giảm là xong (trước đây chờ cố định 1.5 giây)
+    await waitFor(()=>{ const t2 = stage?.gGameStatus?.temporary || {}; const p2 = stage?.gGameStatus?.potion || {}
+      return kind==="green" ? +t2.small < n0.s : kind==="blue" ? +t2.large < n0.l : +p2.count < n0.p }, {interval:80, timeout:1800})
+  }
+  const after = readPartyState()
+  // Dấu hiệu chắc nhất: số bình giảm (máu trong dữ liệu game có thể cập nhật chậm)
+  const tmp2 = stage?.gGameStatus?.temporary || {}; const pot2 = stage?.gGameStatus?.potion || {}
+  const used = kind==="green" ? (+tmp2.small < n0.s) : kind==="blue" ? (+tmp2.large < n0.l) : (+pot2.count < n0.p)
+  const healed = used || after.some((p, i)=>p.alive && party[i] && p.hpPct!=null && party[i].hpPct!=null && p.hpPct > party[i].hpPct + 1)
+  for(const e of visPops()){ const c = e.querySelector(".btn-usual-close, .btn-usual-cancel, .btn-usual-ok"); if(c){ click(c); await sleep(300) } }
+  for(const e of document.querySelectorAll(".pop-summon-detail")){ if(isVisible(e)){ const c = e.querySelector(".btn-usual-close, .btn-usual-cancel"); if(c){ click(c); await sleep(300) } } }
+  log("Thuốc:", healed ? "đã hồi máu" : "không thấy máu tăng (có thể chưa dùng được)")
+  return healed
+}
+
+// Tự uống thuốc: cài đặt chung, mặc định bật khi có người dưới 40% máu
+const getPotionCfg = ()=>Object.assign({on:true, below:40, green:true, blue:true, elixir:false}, GM_getValue("autoPotion") || {})
+let gameAutoRun = -1   // = giá trị cancel lúc script bật Full/Semi Auto của game
+let gameAutoHash = ""   // trang trận lúc script bật Full Auto (đổi trang = hết)
+let potionBusy = false; let potionTurn = null
+const potionWatch = async ()=>{
+  const c = getPotionCfg()
+  if(!c.on || potionBusy || !farmingQuest || paused || halted || gameAutoRun<0 || gameAutoHash!==currentHash() || !isBattlePage() || typeof stage==="undefined" || !stage?.gGameStatus || stage.gGameStatus.finish){return}
+  const turn = stage.gGameStatus.turn ?? stage.pJsnData?.turn
+  if(potionTurn!==null && turn===potionTurn){return}   // mỗi turn tối đa 1 lần
+  const low = readPartyState().some(p=>p.alive && p.hpPct!=null && p.hpPct < +c.below)
+  if(!low){return}
+  if(+stage.gGameStatus.attacking || stage.gGameStatus.motion_lock){return}   // đang chạy đòn đánh → chờ lúc rảnh
+  potionBusy = true
+  try{
+    log("Thuốc: có người dưới", c.below+"% máu (Full Auto) → dùng thuốc")
+    potionTurn = turn
+    await useHealPotion(+c.below)
+  }catch(e){ log("Thuốc: lỗi", String(e).slice(0, 120)) }
+  finally{ potionBusy = false }
+}
+// Popup chỉ có nút OK trong trận (skill thiếu điều kiện, lockout...) nằm quá 1.5 giây → tự bấm OK để trận chạy tiếp
+let sweepSince = 0
+const battlePopupSweep = ()=>{
+  if(!armed || !farmingQuest || paused || halted || potionBusy || !isBattlePage()){ sweepSince = 0; return }
+  const pop = visiblePopupWithBtn()
+  const ok = pop && pop.querySelector(".btn-usual-ok")
+  if(!ok || pop.querySelector(".btn-usual-cancel, .btn-usual-use")){ sweepSince = 0; return }
+  if(!sweepSince){ sweepSince = Date.now(); return }
+  if(Date.now()-sweepSince < 1500){return}
+  sweepSince = 0
+  log("Trong trận: popup đứng 1.5 giây → bấm OK:", popText(pop).slice(0, 120))
+  click(ok)
+}
+// Trận bị đứng: boss đã bị người khác hạ (HP 0) nhưng game không tự chuyển trang, hoặc lâu không có turn mới → tự thoát / tải lại
+let stuckSeen = {key:"", since:0, turn:null, turnAt:0, reloads:0, deadAt:0}
+const battleStuckWatchdog = ()=>{
+  if(!farmingQuest || paused || halted || leaving || !isBattlePage() || typeof stage==="undefined" || !stage?.pJsnData){ stuckSeen.deadAt = 0; return }
+  const id = currentRaidId() || currentHash()
+  const now = Date.now()
+  if(stuckSeen.key!==id){ stuckSeen = {key:id, since:now, turn:null, turnAt:now, reloads:(GM_getValue("stuckReload") || {})[id] || 0, deadAt:0} }
+  const turn = stage?.gGameStatus?.turn ?? stage?.pJsnData?.turn
+  const atkOn = getAttackBtn()?.classList.contains("display-on")
+  if(turn!==stuckSeen.turn && stuckSeen.turn!=null && now-stuckSeen.turnAt > 7000){
+    const pops = visPops().map(e=>txtOf(e).slice(0, 50)).filter(Boolean)
+    log("Turn", stuckSeen.turn, "→", turn, "mất", Math.round((now-stuckSeen.turnAt)/1000)+"s", pops.length ? "| popup: "+pops.join(" / ") : "")
+  }
+  if(turn!==stuckSeen.turn || atkOn){ stuckSeen.turn = turn; stuckSeen.turnAt = now }
+  const multi = !!stage.pJsnData.is_multi || /^#raid_multi\//.test(currentHash())
+  let dead = false
+  try{ const st = readBossState(); dead = st.bosses.length>0 && st.bosses.every(b=>b.hp===0 && b.hpmax>0) }catch(e){}
+  if(multi && dead && !atkOn){
+    if(!stuckSeen.deadAt){ stuckSeen.deadAt = now; log("Boss đã về 0% (người khác hạ) → chờ game chuyển trang…") }
+    if(now-stuckSeen.deadAt < 6000){ return }
+    stuckSeen.deadAt = now + 60000
+    const rid = currentRaidId()
+    if(finderActive()){
+      const fz = getFinder(); const tr = GM_getValue("finderRaidHonor") || {}
+      if(tr.raidId===rid && tr.honor>0){ fz.joined++; fz.honor += tr.honor; const m = GM_getValue("raidHonorCounted") || {}; m[rid] = tr.honor; GM_setValue("raidHonorCounted", m) }
+      saveFinder(fz)
+      if(rid){ markRaidDone(rid); forgetJoined(rid) }
+      GM_setValue("finderPendingLeft", (GM_getValue("finderPendingLeft") || 0)+1)
+      GM_setValue("finderRaidHonor", {})
+      setStep("Raid đã xong", "boss bị hạ, quay lại Finder")
+      log("Raid", rid, "đã bị hạ nhưng game đứng → quay lại Finder (kết quả sẽ nhận ở Pending)")
+      cancel++; farmingQuest = "finder"; touchFlow(); lastHandledPage = undefined
+      goHash(fz.url)
+    }else if(rid){
+      log("Raid", rid, "đã bị hạ nhưng game đứng → mở trang kết quả")
+      cancel++; touchFlow(); goHash("#result_multi/"+rid)
+    }else{ reloadPage("boss 0% nhưng trận đứng") }
+    return
+  }
+  // Không có turn mới và không thấy nút Attack quá 45 giây → tải lại trang (tối đa 2 lần mỗi trận)
+  if(!atkOn && now-stuckSeen.turnAt > 45000 && stuckSeen.reloads < 2){
+    stuckSeen.reloads++
+    const m = GM_getValue("stuckReload") || {}; m[id] = stuckSeen.reloads
+    const keys = Object.keys(m); if(keys.length>30){ delete m[keys[0]] }
+    GM_setValue("stuckReload", m)
+    stuckSeen.turnAt = now
+    reloadPage("trận đứng 45 giây không có turn mới")
+  }
+}
+// Vật phẩm cần farm: mỗi dòng "tên = số lượng". Đếm từ màn kết quả (JSON kết quả + chữ / ảnh trên trang).
+const parseLootTargets = txt=>String(txt || "").split(/\n|;/).map(l=>{
+  const m = l.match(/^\s*(.+?)\s*[=:x×]\s*(\d+)\s*$/i)
+  return m ? {name:m[1].trim(), want:+m[2]} : null
+}).filter(Boolean)
+const lootState = ()=>GM_getValue("lootCount") || {counts:{}, seen:{}}
+const lootTargetDone = ()=>{
+  const tg = parseLootTargets(GM_getValue("lootTargets"))
+  if(!tg.length){return null}
+  const c = lootState().counts
+  const left = tg.filter(t=>(c[t.name.toLowerCase()] || 0) < t.want)
+  return left.length ? null : "Đã đủ vật phẩm: "+tg.map(t=>t.name+" "+(c[t.name.toLowerCase()] || 0)+"/"+t.want).join(", ")
+}
+const lootProgressText = ()=>{
+  const tg = parseLootTargets(GM_getValue("lootTargets"))
+  const c = lootState().counts
+  return tg.length ? tg.map(t=>t.name+" "+(c[t.name.toLowerCase()] || 0)+"/"+t.want).join(" · ") : "(chưa đặt)"
+}
+// Đọc vật phẩm rơi ở màn kết quả → cộng vào bộ đếm (mỗi trận chỉ đếm 1 lần)
+let lootDiagDone = false
+const countLootFromResult = async (abort = ()=>false)=>{
+  const tg = parseLootTargets(GM_getValue("lootTargets"))
+  if(!tg.length){return}
+  const key = currentHash()
+  const st = lootState()
+  if(st.seen[key]){return}
+  const got = {}
+  const add = (name, n)=>{
+    const lower = String(name || "").toLowerCase()
+    for(const t of tg){ if(lower && lower.includes(t.name.toLowerCase())){ got[t.name.toLowerCase()] = (got[t.name.toLowerCase()] || 0) + (Math.max(1, +n || 1)) } }
+  }
+  // 1) JSON kết quả: object có tên + số lượng
+  const fromJson = []
+  const walk = (o, d)=>{
+    if(!o || typeof o!=="object" || d>9){return}
+    const nm = typeof o.name==="string" ? o.name : (typeof o.item_name==="string" ? o.item_name : null)
+    if(nm){ const n = o.count ?? o.num ?? o.number ?? o.quantity ?? 1; fromJson.push([nm, n]) }
+    for(const v of Object.values(o)){ if(typeof v==="object"){ walk(v, d+1) } }
+  }
+  // chỉ dùng JSON của ĐÚNG trận này (địa chỉ có cùng mã số), chờ tối đa 3 giây
+  const rid = (key.match(/\d{6,}/) || [""])[0]
+  const fresh = ()=>lastResultJson && Date.now()-lastResultJson.t < 5*60*1000 && (!rid || String(lastResultJson.url || "").includes(rid))
+  for(let i=0; i<15 && !fresh() && !abort(); i++){ await sleep(200) }
+  if(abort()){return}
+  if(fresh()){ try{ walk(lastResultJson.data, 0) }catch(e){} }
+  // 2) Trên trang: ảnh / ô vật phẩm có alt, title, data-name
+  const fromDom = []
+  for(const e of document.querySelectorAll("[class*='treasure'] img, [class*='item'] img, [data-name], [alt]")){
+    if(!isVisible(e) || e.closest("#bm-hud, #bm-set-wrap")){continue}
+    const nm = e.getAttribute("data-name") || e.getAttribute("alt") || e.getAttribute("title") || ""
+    if(!nm || nm.length>60){continue}
+    const box = e.closest("[class*='treasure'], [class*='item']")
+    const cm = (box?.innerText || "").match(/[x×]\s*(\d+)/i)
+    fromDom.push([nm, cm ? +cm[1] : 1])
+  }
+  const src = fromJson.some(([nm])=>tg.some(t=>nm.toLowerCase().includes(t.name.toLowerCase()))) ? fromJson : fromDom
+  for(const [nm, n] of src){ add(nm, n) }
+  if(!lootDiagDone){
+    lootDiagDone = true
+    log("Vật phẩm: tên đọc được ở màn kết quả (JSON):", fromJson.slice(0, 25).map(x=>x[0]+"×"+x[1]).join(", ") || "(không có)")
+    log("Vật phẩm: tên đọc được ở màn kết quả (trang):", fromDom.slice(0, 25).map(x=>x[0]+"×"+x[1]).join(", ") || "(không có)")
+  }
+  st.seen[key] = Date.now()
+  for(const k of Object.keys(st.seen)){ if(Date.now()-st.seen[k] > 24*3600*1000){ delete st.seen[k] } }
+  for(const [k, n] of Object.entries(got)){ st.counts[k] = (st.counts[k] || 0) + n }
+  GM_setValue("lootCount", st)
+  log("Vật phẩm rơi trận này:", Object.keys(got).length ? Object.entries(got).map(([k, n])=>k+" +"+n).join(", ") : "không có món cần farm", "| tiến độ:", lootProgressText())
+}
+const finderTargetDone = fz=>
+  lootTargetDone() || (
+  (fz.targetRaids>0 && fz.joined>=fz.targetRaids) ? "Đã đủ "+fz.joined+" raid"
+  : (fz.targetHonor>0 && fz.honor>=fz.targetHonor) ? "Đã đủ tổng honor: "+fmtNum(fz.honor)
+  : (fz.targetPoints>0 && fz.points>=fz.targetPoints) ? "Đã đủ điểm: "+fmtNum(fz.points)
+  : (fz.maxMinutes>0 && Date.now()-fz.startedAt > fz.maxMinutes*60000) ? "Đã chạy đủ "+fz.maxMinutes+" phút"
+  : null)
+
+// Đọc honor / điểm ở màn kết quả (từ chữ trên trang + popup). Trả về {honor, points, found:[...]}
+let lastResultJson = null
+const readResultGains = (texts, fz)=>{
+  const esc = s=>s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+  const mk = labels=>new RegExp("(?:"+String(labels).split(",").map(x=>x.trim()).filter(Boolean).map(esc).join("|")+")\\s*[:：]?\\s*\\+?\\s*([\\d][\\d,]*)", "gi")
+  const all = texts.join("\n")
+  const found = []
+  const best = re=>{
+    let mx = 0
+    for(const m of all.matchAll(re)){
+      if(/(rank|crew|exp|skill|ランク|団)\s*$/i.test(all.slice(Math.max(0, m.index-8), m.index))){continue}
+      const v = +m[1].replace(/,/g, ""); found.push(m[0].replace(/\s+/g," ").slice(0,40)); if(v>mx){mx = v}
+    }
+    return mx
+  }
+  const honor = best(mk(fz.honorLabels))
+  const points = best(mk(fz.pointLabels))
+  return {honor, points, found}
+}
+const jsonNumbersLike = (obj, re, out = [], path = "", depth = 0)=>{
+  if(!obj || typeof obj!=="object" || depth>6 || out.length>20){return out}
+  for(const [k, v] of Object.entries(obj)){
+    const pth = path ? path+"."+k : k
+    if(re.test(k) && (typeof v==="number" || /^\d+$/.test(String(v)))){ out.push(pth+"="+v) }
+    else if(typeof v==="object"){ jsonNumbersLike(v, re, out, pth, depth+1) }
+  }
+  return out
+}
+
+const finishFinderResult = fz=>{
+  setStep("Về danh sách raid")
+  log("Finder: quay lại", fz.url)
+  return goFinderPage()
+}
+
+// Chỉ cộng số trận khi kết quả vẫn còn mở sau khi đọc xong.
+const handleFinderResult = async (myCancel, pendingAbort)=>{
+  const hNow = currentHash()
+  const abort = pendingAbort || (()=>cancel!==myCancel || currentHash()!==hNow || paused || halted || !finderActive())
+  const seen = MULTI_RESULT_RE.test(hNow) && resultSeenRecently(hNow)
+  if(seen && !pendingAbort){
+    log("Finder: màn kết quả này đã xử lý trước đó")
+    return finishFinderResult(getFinder())
+  }
+  if(!seen){
+    try{ await countLootFromResult(abort) }catch(e){ log("Vật phẩm: lỗi khi đếm", String(e).slice(0, 100)) }
+  }
+  if(abort()){return}
+  const texts = await closeResultPopups(abort, pendingAbort ? PENDING_LOAD_MS : 0)
+  if(abort()){return}
+  if(!texts){
+    log("Pending: popup kết quả chưa đóng được", hNow)
+    return goClaimPending()
+  }
+  const rid = currentRaidId()
+  if(pendingAbort){noteFinderPendingClaimed(rid)}else{forgetJoined(rid)}
+  if(seen){
+    log("Pending: đã xem lại trận, giữ nguyên bộ đếm", hNow)
+    return goClaimPending()
+  }
+  recordBattle()
+  markProgress()
+  if(MULTI_RESULT_RE.test(hNow)){ markResultSeen(hNow) }
+  const fz = getFinder()
+  const g = readResultGains(texts, fz)
+  const tracked = GM_getValue("finderRaidHonor") || {}
+  if(rid && tracked.raidId===rid){
+    if(tracked.honor>0){
+      log("Finder: honor đọc trong trận", tracked.honor, "("+tracked.how+")", "raid", rid)
+      g.honor = tracked.honor
+    }
+    GM_setValue("finderRaidHonor", {})
+  }
+  if(fz.revisit?.raidId===rid){ fz.revisit = null }
+  if(rid && raidDone(rid)){
+    log("Finder: kết quả của raid đã tính lúc rời", rid, "→ chỉ cộng điểm event")
+    fz.points += g.points
+  }else{
+    fz.joined++
+    fz.honor += g.honor; fz.points += g.points
+    markRaidDone(rid)
+  }
+  saveFinder(fz)
+  log("Finder: kết quả trận", fz.joined, "| honor +"+g.honor, "| điểm +"+g.points, "| đọc được:", g.found.slice(0,6))
+  if(unfOn()){
+    const u = getUnf(); if(!u.startedAt){ u.startedAt = Date.now() }
+    u.battles++; u.honor += g.honor || 0; saveUnf(u)
+    const why = u.targetHonor>0 && u.honor>=u.targetHonor ? "Đủ honor UnF "+fmtNum(u.honor)
+      : u.targetBattles>0 && u.battles>=u.targetBattles ? "Đủ "+u.battles+" trận UnF" : ""
+    if(why){ return stopFinderFarm(why+" (Finder), dừng auto farm") }
+  }
+  if(!g.honor && !g.points){
+    log("Finder: KHÔNG đọc được honor/điểm từ màn kết quả. Số trong JSON kết quả:",
+      lastResultJson ? jsonNumbersLike(lastResultJson.data, /honou?r|contribut|point|pt$/i) : "(không bắt được JSON)")
+  }
+  // Mục tiêu
+  const done = finderTargetDone(fz)
+  if(done){ return stopFinderFarm(done+" (Finder), dừng auto farm") }
+  farmingQuest = "finder"
+  touchFlow()
+  return pendingAbort ? goClaimPending() : finishFinderResult(fz)
+}
+
+// Đóng các popup ở trang kết quả (EXP Gained, rank up...), trả về chữ trong các popup + trang (để đọc honor/điểm)
+const closeResultPopups = async (abort, maxMs = 0, findOk)=>{
+  const texts = []
+  const started = Date.now()
+  await waitFor(()=>typeof $!=="undefined", {abort, interval:100, timeout:maxMs || 10000})
+  const t0 = Date.now(); let lastAct = t0
+  while(true){
+    if(abort() || (maxMs && Date.now()-started >= maxMs)){return null}
+    const ok = findOk ? findOk() : [...document.querySelectorAll(".btn-usual-ok")].find(isVisible)
+    if(ok){
+      const pop = ok.closest("[class*='pop'], [role='dialog'], dialog")
+      const before = pop?.innerText || ""
+      if(before){texts.push(before)}
+      log("Đóng popup kết quả")
+      click(ok)
+      lastAct = Date.now()
+      if(findOk){
+        await waitFor(()=>findOk()!==ok || pop?.innerText!==before, {abort, interval:100, timeout:1100})
+      }
+      await sleep(jitter(T.afterPopupOk))
+      continue
+    }
+    const el = Date.now()-t0
+    if(el >= T.resultMax){break}
+    if(el >= T.resultMin && Date.now()-lastAct >= T.resultQuiet){break}
+    await sleep(T.poll)
+  }
+  try{   // chữ của trang kết quả, bỏ HUD / banner của script
+    const hidden = [...document.querySelectorAll("#bm-hud, #guard-banner, #captcha-banner")]
+    hidden.forEach(e=>{ e.dataset.bmDisp = e.style.display; e.style.display = "none" })
+    texts.push(document.body.innerText || "")
+    hidden.forEach(e=>{ e.style.display = e.dataset.bmDisp || "" })
+  }catch(e){}
+  log("Màn kết quả xong sau", ((Date.now()-t0)/1000).toFixed(1)+"s")
+  return texts
+}
+
+const sandboxBattle = ()=>GM_getValue("sandboxBattle")
+let sandboxResultBusy = false
+
+const rememberSandboxBattle = key=>{
+  const raidId = currentRaidId()
+  const prev = sandboxBattle()
+  if(prev?.key!==key || prev.raidId!==raidId){
+    GM_setValue("sandboxBattle", {key, raidId})
+  }
+  GM_setValue("activeFarm", {key, t:Date.now()})
+  GM_setValue("lastFarmKey", key)
+}
+
+const sandboxResultOnLanding = (key, hash)=>{
+  const last = sandboxBattle()
+  const age = Date.now()-last?.resultAt
+  return last?.key===key && last.resultHash && age>=0 && age<60000 && isSandboxLanding(hash) ?
+    last.resultHash : ""
+}
+
+const sandboxControlVisible = el=>isVisible(el) &&
+  !el.closest("#bm-hud, #bm-set-wrap, [hidden], [aria-hidden='true']") &&
+  getComputedStyle(el).visibility==="visible" &&
+  (typeof el.checkVisibility!=="function" || el.checkVisibility({opacityProperty:true, visibilityProperty:true}))
+
+const SANDBOX_REWARD_POPUPS = ".pop-usual, .pop-exp, .pop-result, [class*='pop-exp'], [class*='pop-reward'], [class*='pop-result'], [role='dialog'], dialog"
+const SANDBOX_REWARD_TEXT = /\b(?:exp gained|experience gained|rank up|level up|quest results?|items? (?:received|acquired|obtained|gained)|(?:received|acquired|obtained) (?:items?|rewards?)|rewards? (?:received|earned)|treasure (?:received|acquired|obtained)|mission complete|new class mastery)\b|獲得経験値|経験値獲得|ランクアップ|レベルアップ|獲得報酬|アイテム獲得/i
+
+const findSandboxRewardOk = ()=>{
+  const popups = [...document.querySelectorAll(SANDBOX_REWARD_POPUPS)].filter(sandboxControlVisible)
+  for(const popup of popups.reverse()){
+    const text = (popup.innerText || "").replace(/\s+/g, " ")
+    const title = popup.querySelector(".prt-popup-header, .txt-popup-title, h1, h2")?.innerText || ""
+    if(/sephira\s+(?:treasure\s+)?box|セフィラボックス/i.test(title || text)){continue}
+    if(!SANDBOX_REWARD_TEXT.test(text)){continue}
+    const actions = popup.querySelectorAll(".btn-usual-ok, .btn-usual-close, .btn-result-ok, button, [role='button']")
+    const button = [...actions].find(el=>{
+      if(!sandboxControlVisible(el)){return false}
+      const link = el.closest("a[href]")?.getAttribute("href")
+      if(link && link!=="#"){return false}
+      const label = (el.innerText || el.getAttribute("aria-label") || "").trim()
+      if(label){return /^(?:ok|close|閉じる|確認)$/i.test(label)}
+      return el.matches(".btn-usual-ok, .btn-usual-close, .btn-result-ok")
+    })
+    if(button){return button}
+  }
+  return null
+}
+
+const sandboxResultReady = hash=>{
+  if(findSandboxRewardOk()){return true}
+  if([...document.querySelectorAll("#cnt-result, .cnt-result, .prt-result, .prt-result-head, .lis-treasure.btn-treasure-item")].some(sandboxControlVisible)){return true}
+  const rid = hash.match(SANDBOX_RESULT_RE)?.[1]
+  const responseForRaid = rid && lastResultJson && Date.now()-lastResultJson.t<15000 &&
+    String(lastResultJson.url || "").split(/\D+/).includes(rid)
+  if(responseForRaid){return true}
+  return [...document.querySelectorAll(".btn-treasure-footer-back")].some(sandboxControlVisible) &&
+    ![...document.querySelectorAll(".prt-quest-list.btn-quest-list, .cnt-raid")].some(sandboxControlVisible)
+}
+
+const findSandboxPlayAgain = ()=>[...document.querySelectorAll(
+  ".btn-retry, [data-button-name='Play Again'], [data-buton-name='Play Again'], button, .btn-next, .btn-usual-text, [role='button']"
+)].find(el=>{
+  if(!sandboxControlVisible(el)){return false}
+  const label = (el.innerText || el.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().toLowerCase()
+  return CFG.playAgainTexts.includes(label) || (!label &&
+    el.matches(".btn-retry, [data-button-name='Play Again'], [data-buton-name='Play Again']"))
+})
+
+const stopSandboxFarm = reason=>{
+  recordTerminal31(reason ? "completed" : "stopped", reason || "Tác vụ đã hết số trận còn lại.")
+  farmingQuest = undefined
+  GM_setValue("activeFarm", null)
+  GM_setValue("flowUntil", 0)
+  GM_setValue("sandboxBattle", null)
+  setStep("Đã dừng", reason || "")
+  if(reason){notifyDone(reason)}
+}
+
+const handleSandboxResult = async (key, hash)=>{
+  if(sandboxResultBusy){return}
+  const raidId = hash.match(SANDBOX_RESULT_RE)?.[1]
+  if(!raidId){return}
+  const battle = sandboxBattle()
+  if(battle?.key===key && battle.raidId && battle.raidId!==raidId){return}
+  const active = ()=>!checkHardStop() && armed && !paused && !halted && !finderActive() &&
+    farmingQuest===key && !!(GM_getValue("autoQuests") || {})[key]
+  const leftResult = ()=>currentHash()!==hash
+  const canContinue = ()=>active() && (!leftResult() || isSandboxLanding(currentHash()) ||
+    sandboxSupporter(currentHash())?.key===key)
+  const abortResult = ()=>!active() || leftResult()
+  if(!canContinue()){return}
+
+  sandboxResultBusy = true
+  try{
+    setStep("Nhận thưởng Sandbox")
+    touchFlow()
+    if(!leftResult()){
+      const loaded = await waitFor(()=>sandboxResultReady(hash), {abort:abortResult, interval:100, timeout:6500})
+      if(!canContinue()){return}
+      if(!loaded && !(leftResult() && battle?.key===key && battle.raidId===raidId)){
+        if(!leftResult()){halt("Sandbox chưa tải xong màn kết quả.")}
+        return
+      }
+      if(battle?.key!==key || battle.resultHash!==hash){
+        GM_setValue("sandboxBattle", {key, raidId, resultHash:hash, resultAt:Date.now()})
+      }
+    }else if(sandboxResultOnLanding(key, currentHash())!==hash){
+      return
+    }
+    markProgress()
+    if(!leftResult()){
+      if(!resultSeenRecently(hash)){
+        try{ await countLootFromResult(abortResult) }catch(e){ log("Sandbox: lỗi khi đọc vật phẩm", String(e).slice(0,100)) }
+      }
+      if(!leftResult()){
+        const rewards = await closeResultPopups(abortResult, 8000, findSandboxRewardOk)
+        if(!canContinue()){return}
+        if(!rewards && !leftResult()){return halt("Sandbox chưa đóng được popup kết quả.")}
+      }
+    }
+    if(!canContinue()){return}
+
+    const configs = GM_getValue("autoQuests") || {}
+    const settings = configs[key]
+    if(!resultSeenRecently(hash)){
+      recordBattle()
+      const limit = questResultLimit(configs, settings)
+      markResultSeen(hash)
+      if(limit!==null){return stopSandboxFarm(limit)}
+    }else if(settings.max===0){
+      return stopSandboxFarm("")
+    }
+
+    const next = sandboxRouteFor(key, settings)
+    setStep("Chơi lại boss Sandbox", questLabel(key))
+    touchFlow()
+    if(next){
+      if(currentHash()!==next.hash){
+        const resume = sandboxBattle()
+        const attempts = (resume?.replayAttempts || 0)+1
+        if(attempts>2){return halt("Game liên tục đưa boss Sandbox về bản đồ. Kiểm tra lượt đánh hoặc AAP.")}
+        GM_setValue("sandboxBattle", {...resume, replayAttempts:attempts})
+        log("Sandbox: đã xem kết quả", raidId, "→ mở lại boss", key, next.hash, "(lần", attempts+")")
+        return goHash(next.hash)
+      }
+      lastHandledPage = undefined
+      setTimeout(()=>onPage(), 0)
+      return
+    }
+    if(sandboxSupporter(currentHash())?.key===key){
+      GM_setValue("sandboxBattle", null)
+      lastHandledPage = undefined
+      setTimeout(()=>onPage(), 0)
+      return
+    }
+
+    // Một số trận Arcarum có nút chơi lại ngay trong màn kết quả.
+    const replay = !leftResult() && findSandboxPlayAgain()
+    if(replay){
+      GM_setValue("sandboxBattle", null)
+      log("Sandbox: bấm Play Again cho boss", key)
+      click(replay)
+      const ready = await waitFor(()=>isBattlePage() || sandboxSupporter(currentHash())?.key===key ||
+        (!leftResult() && startPopups().length>0), {abort:()=>!canContinue() && !isBattlePage(), interval:100, timeout:4000})
+      if(!active()){return}
+      if(ready){
+        if(!leftResult()){await confirmStart()}
+        return
+      }
+      if(canContinue()){return halt("Sandbox chưa mở được trận kế tiếp sau khi bấm Play Again.")}
+      return
+    }
+    return halt("Chưa có trang chuẩn bị của boss Sandbox. Mở đúng boss trong game rồi bấm ▶ Bắt đầu.")
+  }finally{
+    sandboxResultBusy = false
+  }
+}
+
+const returnFromAssistResult = ()=>{
+  farmingQuest = undefined
+  log("Raid hỗ trợ đã xem kết quả → về Finder")
+  setStep("Về danh sách raid")
+  return goFinderPage()
+}
+
+const questResultLimit = (autoQuests, settings)=>{
+  const loot = lootTargetDone()
+  if(loot){return loot+", dừng auto farm"}
+  if(settings.maxMinutes>0){
+    if(!settings.startedAt){
+      settings.startedAt = Date.now()
+      GM_setValue("autoQuests", autoQuests)
+    }else if(Date.now()-settings.startedAt > settings.maxMinutes*60000){
+      return "Đã chạy đủ "+settings.maxMinutes+" phút, dừng auto farm"
+    }
+  }
+  if(settings.max>0){
+    settings.max--
+    GM_setValue("autoQuests", autoQuests)
+    if(settings.max===0){return "Đã đủ số trận, dừng auto farm"}
+  }else if(settings.max===0){
+    return ""
+  }
+  return null
+}
+
+// Trang kết quả: lặp lại trận kế tiếp (quest / host raid / Finder)
+const handleResult = async ()=>{
+  const myCancel = cancel
+  touchFlow(2*60*1000)
+  setStep("Màn kết quả")
+  if(finderActive() && (farmingQuest==="finder" || /^#result_multi\//.test(currentHash()))){ return handleFinderResult(myCancel) }
+  const autoQuests = GM_getValue("autoQuests") || {}
+  const s = autoQuests[farmingQuest]
+  if(!s){return}
+  recordBattle()
+  markProgress()
+  try{ await countLootFromResult() }catch(e){}
+  const limit = questResultLimit(autoQuests, s)
+  if(limit!==null){
+    recordTerminal31(limit ? "completed" : "stopped", limit || "Tác vụ đã hết số trận còn lại.")
+    farmingQuest = undefined
+    if(limit){notifyDone(limit)}
+    return
+  }
+  // Đóng các popup ở trang kết quả rồi mới sang trận kế
+  if(s.skipResult && s.returnHash && !ASSIST_SUPPORTER_RE.test(s.returnHash) && !unfOn() && !/^#result_multi\//.test(currentHash())){
+    const hNow = currentHash()
+    // chờ trang kết quả tải xong (đã nhận thưởng) rồi mới đi, không đóng từng popup
+    await waitFor(()=>cancel!==myCancel || currentHash()!==hNow ||
+      (lastResultJson && Date.now()-lastResultJson.t < 30000) ||
+      [...document.querySelectorAll("#cnt-result, .cnt-result, .prt-result, [class^='prt-result-'], .btn-usual-ok")].some(isVisible),
+      {interval:80, timeout:4000})
+    if(cancel!==myCancel || currentHash()!==hNow){return}
+    await sleep(150)
+    log("Bỏ qua màn kết quả → quay lại", s.returnHash)
+    touchFlow()
+    return goHash(s.returnHash)
+  }
+  // Raid + bật "Bỏ qua màn kết quả": NHẬN NHANH — trang kết quả tải xong (đã nhận thưởng) là đọc chữ rồi đi luôn,
+  // không chờ đóng từng popup EXP / rank / vật phẩm.
+  const fastRaid = s.skipResult && s.returnHash && !ASSIST_SUPPORTER_RE.test(s.returnHash) && /^#result_multi\//.test(currentHash())
+  let resTexts
+  if(fastRaid){
+    const t0f = Date.now()
+    const rid = currentHash().match(MULTI_RESULT_RE)?.[1] || ""
+    await waitFor(()=>cancel!==myCancel ||
+      (lastResultJson && Date.now()-lastResultJson.t < 60000 && String(lastResultJson.url || "").includes(rid)) ||
+      [...document.querySelectorAll("#cnt-result, .cnt-result, .prt-result, [class^='prt-result-'], .lis-treasure.btn-treasure-item, .btn-usual-ok")].some(isVisible),
+      {interval:80, timeout:4000})
+    if(cancel!==myCancel){return}
+    await sleep(150)
+    resTexts = [document.body.innerText || ""]
+    // UnF: chữ honor trên trang chưa kịp hiện → lấy số honor trong dữ liệu kết quả của game
+    try{ if(lastResultJson && unfOn() && !readResultGains(resTexts, getFinder()).honor){ for(const x of jsonNumbersLike(lastResultJson.data, /honou?r|contribut/i)){ resTexts.push(x.replace(/^.*?([a-z_]*hono[u]?r[a-z_]*|contribut[a-z_]*)=/i, "honor: ")) } } }catch(e){}
+    log("Kết quả raid: nhận nhanh sau", ((Date.now()-t0f)/1000).toFixed(1)+"s (không đóng từng popup)")
+  }else{
+    resTexts = await closeResultPopups(()=>cancel!==myCancel)
+  }
+  if(!resTexts || cancel!==myCancel){return}
+  if(unfOn()){
+    const u = getUnf()
+    if(!u.startedAt){ u.startedAt = Date.now() }
+    let g = {honor:0}
+    try{ g = readResultGains(resTexts, getFinder()) }catch(e){}
+    u.battles++; u.honor += g.honor || 0
+    saveUnf(u)
+    log("UnF: trận", u.battles, "| honor +"+fmtNum(g.honor || 0), "| tổng", fmtNum(u.honor))
+    const why = u.targetHonor>0 && u.honor>=u.targetHonor ? "Đủ honor UnF "+fmtNum(u.honor)
+      : u.targetBattles>0 && u.battles>=u.targetBattles ? "Đủ "+u.battles+" trận UnF" : ""
+    if(why){ recordTerminal31("completed", why+", dừng auto farm"); farmingQuest = undefined; notifyDone(why+", dừng auto farm"); return }
+  }
+
+  // Raid hỗ trợ chỉ dùng macro đã cài cho boss. Kết quả của raid đó quay về Finder.
+  const resultRaidId = currentHash().match(MULTI_RESULT_RE)?.[1]
+  if(resultRaidId && resultRaidId===GM_getValue("lastAssistRaidId")){
+    return returnFromAssistResult()
+  }
+
+  // 1) Quest thường + host raid: quay lại trang chọn summon đã dùng
+  if(s.returnHash && !ASSIST_SUPPORTER_RE.test(s.returnHash)){
+    log("Quay lại", s.returnHash)
+    setStep("Quay lại chọn summon")
+    return goHash(s.returnHash)
+  }
+  // 2) Trang kết quả có nút chơi lại nhưng chưa lưu trang chọn summon.
+  let playAgain = findByText("button, .btn-usual-ok, .btn-next, .btn-usual-text, a", CFG.playAgainTexts)
+  if(!playAgain){
+    // Không khớp theo chữ → thử theo class (repeat / again / retry)
+    playAgain = [...document.querySelectorAll("[class*='repeat'], [class*='again'], [class*='retry']")].find(isVisible)
+  }
+  if(playAgain){
+    setStep("Chơi lại")
+    const h0 = currentHash()
+    const candidates = ()=>[...document.querySelectorAll(".btn-retry, [data-buton-name='Play Again'], [class*='repeat'], [class*='again'], [class*='retry']")].filter(isVisible)
+    for(let attempt=0; attempt<3 && cancel===myCancel && currentHash()===h0; attempt++){
+      const list = candidates()
+      const btn = list[attempt % Math.max(1, list.length)] || playAgain
+      log("Bấm Play Again", (btn.className || "").slice(0, 60), attempt ? "(lần "+(attempt+1)+")" : "")
+      click(btn)
+      // Một số màn (Sandbox / Arcarum) hiện popup xác nhận AP / bắt đầu → bấm OK
+      const ok = await waitFor(()=>currentHash()!==h0 || cancel!==myCancel ? "left" :
+        [...document.querySelectorAll(".btn-usual-ok, .se-quest-start, [class*='btn-start']")].find(e=>isVisible(e) && !list.includes(e)), {interval:100, timeout:3000})
+      if(ok && ok!=="left"){ log("Play Again: bấm OK xác nhận", ok.className); click(ok) }
+      const moved = await waitFor(()=>currentHash()!==h0 || cancel!==myCancel, {interval:150, timeout:5000})
+      if(moved){return}
+    }
+    if(currentHash()===h0 && cancel===myCancel){
+      log("Play Again: bấm 3 lần mà chưa sang trận mới → reload trang kết quả")
+      return reloadPage("Play Again không ăn")
+    }
+    return
+  }
+  // 3) Quest thường chưa có returnHash: CHỈ quay lại trang chọn summon nếu thật sự từng đi qua trang đó.
+  //    (Sandbox/Arcarum có quest_id nhưng KHÔNG có trang Friend Summon → không được ép sang đó.)
+  if(/^\d+$/.test(farmingQuest) && lastSupporterHash && lastSupporterHash.includes(`/${farmingQuest}/`)){
+    return goHash(lastSupporterHash)
+  }
+  if(resultRaidId && !["SANDBOX", "ARCARUM"].includes(s.kind) && !String(farmingQuest).startsWith("enemy:")){
+    return returnFromAssistResult()
+  }
+  // Chẩn đoán: liệt kê các nút đang hiện để biết class thật của nút "chơi lại"
+  log("Không tìm thấy nút chơi lại. Hash:", currentHash(), "Các nút đang hiện:",
+    [...document.querySelectorAll("[class*='btn']")].filter(isVisible).slice(0, 25)
+      .map(e=>`${e.className} | ${(e.innerText||"").trim().slice(0,20)}`))
+  // 4) Fallback cuối: bấm Next/OK vài lần
+  for(let i=0; i<2; i++){
+    const next = document.querySelector(".btn-usual-ok, .btn-next")
+    if(!next){break}
+    click(next)
+    await sleep(2000)
+  }
+}
+
+// Popup xác nhận bắt đầu trận: có dòng "AP: 54 >> 24"
+const AP_RE = /\b(?:AAP|AP)\s*[:：]?\s*\d+[^\d]{0,8}\d+/i
+const startPopups = ()=>[...document.querySelectorAll("[class*='pop']")].filter(e=>isVisible(e) && AP_RE.test(e.innerText||""))
+// Nút OK/Start trong popup đó: nhận theo class (ok/start/confirm/decide), loại cancel/close/back
+const findStartOk = ()=>{
+  const pops = startPopups()
+  for(let i=pops.length-1; i>=0; i--){
+    const b = [...pops[i].querySelectorAll("[class*='btn'], [class*='start']")].filter(isVisible)
+      .find(e=>/ok|start|confirm|decide/i.test(e.className) && !/cancel|close|back/i.test(e.className))
+    if(b){return b}
+  }
+  return null
+}
+
+// Chọn summon theo ưu tiên, vd "bahamut; 6:hades". Số trước dấu ":" là data-type của tab (1 lửa, 2 nước, 3 đất, 4 gió, 5 sáng, 6 tối, 0 misc)
+const chooseSupporter = async (supporterEls, abort)=>{
+  const s = (GM_getValue("autoQuests")||{})[farmingQuest]
+  const prefs = String(s?.summonPrefs||"").split(";").map(x=>x.trim()).filter(Boolean)
+  if(!prefs.length){return supporterEls()[0]}
+  const isSel = t=>/\bselected\b/.test(t.className)
+  const norm = t=>(t.innerText||"").replace(/\s+/g," ").toLowerCase()
+  const origTab = [...document.querySelectorAll(CFG.supporterTabSelectors)].filter(isVisible).find(isSel)
+  for(const pref of prefs){
+    const m = pref.match(/^(\d)\s*:\s*(.+)$/)
+    const type = m ? m[1] : null
+    const needle = (m ? m[2] : pref).trim().toLowerCase()
+    let tabs = [...document.querySelectorAll(CFG.supporterTabSelectors)].filter(isVisible)
+    if(type!==null){tabs = tabs.filter(t=>t.dataset.type===type)}
+    tabs = [...tabs.filter(isSel), ...tabs.filter(t=>!isSel(t))]
+    if(!tabs.length){
+      const f = supporterEls().find(e=>norm(e).includes(needle))
+      if(f){return f}
+      continue
+    }
+    for(const t of tabs){
+      if(!isSel(t)){click(t); await sleep(1000); if(abort()){return null}}
+      const f = supporterEls().find(e=>norm(e).includes(needle))
+      if(f){return f}
+    }
+  }
+  log("Không có summon nào khớp ưu tiên:", prefs.join("; "), "→ lấy summon đầu tiên")
+  if(origTab && !isSel(origTab)){click(origTab); await sleep(1000)}   // quay về tab ban đầu rồi lấy summon đầu
+  return supporterEls()[0]
+}
+
+// Chọn tab party (Set A / Set B / Ex A / Ex B) trong popup bắt đầu trận, nếu đã cài cho quest này
+const ensurePartySet = async ()=>{
+  const s = (GM_getValue("autoQuests")||{})[farmingQuest]
+  const want = String(s?.partySet||"").replace(/\s+/g,"").toLowerCase()
+  if(!want){return}
+  const pop = startPopups()[0]
+  if(!pop){return}
+  const norm = e=>(e.innerText||"").replace(/\s+/g,"").toLowerCase()
+  const cands = [...pop.querySelectorAll("*")].filter(e=>isVisible(e) && norm(e)===want)
+  const tab = cands[cands.length-1]   // phần tử sâu nhất khớp chữ
+  if(!tab){
+    log("Không thấy tab party", s.partySet, "trong popup. Các nút:",
+      [...pop.querySelectorAll("[class*='btn'], [class*='deck'], [class*='set']")].filter(isVisible).slice(0, 20).map(e=>e.className+" | "+(e.innerText||"").trim().slice(0,12)))
+    return
+  }
+  for(let n = tab, i = 0; n && i<3; n = n.parentElement, i++){
+    if(/\b(selected|active|on|current)\b/.test(n.className)){return}   // đã chọn sẵn
+  }
+  log("Chọn party:", s.partySet, tab.className)
+  click(tab)
+  await sleep(jitter(T.partyTabWait))
+}
+
+// Bấm OK ở popup bắt đầu trận (có khóa chống bấm đôi). Trả về true / false (không thấy nút) / "busy"
+let lastConfirmClick = 0; let confirmLock = false; let lastApRecord = 0
+const confirmStart = async ()=>{
+  if(checkHardStop(true) || confirmLock || Date.now()-lastConfirmClick < T.confirmThrottle){return "busy"}
+  confirmLock = true
+  try{
+    await ensurePartySet()
+    if(checkHardStop()){return "busy"}
+    let ok = findStartOk()
+    const settings = (GM_getValue("autoQuests") || {})[farmingQuest]
+    if(!ok && !sandboxKind(farmingQuest, settings)){
+      const oks = [...document.querySelectorAll(".btn-usual-ok, .se-quest-start")].filter(isVisible)
+      ok = oks[oks.length-1]
+    }
+    if(!ok){return false}
+    if(Date.now()-lastApRecord > 8000){
+      const txt = startPopups()[0]?.innerText || ""
+      for(const mm of txt.matchAll(/\bAP\s*:?\s*(\d+)[^\d]{0,8}(\d+)/g)){
+        if(+mm[1] > +mm[2]){recordAp(+mm[1]-+mm[2]); lastApRecord = Date.now(); break}
+      }
+    }
+    log("Bấm OK bắt đầu trận:", ok.className)
+    setStep("Bắt đầu trận")
+    click(ok)
+    lastConfirmClick = Date.now()
+    return true
+  }finally{ confirmLock = false }
+}
+
+// Popup hồi AP: dùng half elixir theo giới hạn đã cài; hết lượt thì dừng + thông báo
+const handleElixir = async (button, abort)=>{
+  if(checkHardStop()){return}
+  const autoQuests = GM_getValue("autoQuests") || {}
+  const settings = autoQuests[farmingQuest]
+  if(!settings){return}
+  if(settings.maxHalfElixirs===0){return halt("Hết AP và không còn lượt dùng half elixir (đang đặt 0)")}
+  if(settings.maxHalfElixirs>0){
+    settings.maxHalfElixirs--
+    GM_setValue("autoQuests", autoQuests)
+  }
+  log("Dùng half elixir")
+  click(button)
+  recordElixir()
+  const ok = await waitFor(()=>document.querySelector(".common-item-recovery-pop .prt-popup-footer .btn-usual-ok"), {abort})
+  if(ok){click(ok)}
+}
+
+// Trang chọn summon: tự bắt đầu trận (dùng được cho quest và host raid)
+const handleSupporter = async ()=>{
+  const p = currentHash()
+  const myCancel = cancel
+  const abort = ()=>currentHash()!==p || cancel!==myCancel
+  const sandbox = sandboxSupporter(p)
+  const startEl = ()=>{ const e = document.querySelector(".se-quest-start"); return isVisible(e) ? e : null }
+  const supporterEls = ()=>[...document.querySelectorAll(".btn-supporter.lis-supporter, .lis-supporter, .btn-supporter")].filter(isVisible)
+  log("Trang chọn summon:", p, "farm:", farmingQuest)
+  setStep("Chọn summon")
+  try{   // lưu tên quest để HUD hiển thị
+    const qn = document.querySelector("#stage-quest-name")?.value
+    if(qn && farmingQuest){ const L = GM_getValue("questLabels") || {}; if(L[farmingQuest]!==qn){ L[farmingQuest] = qn; GM_setValue("questLabels", L) } }
+  }catch(e){}
+  const t0 = Date.now(); const el = ()=>Date.now()-t0
+  let start = null; let tabIdx = 0; let autoPicked = false; let lastTab = 0
+  const okVisible = ()=>findStartOk() || [...document.querySelectorAll(".btn-usual-ok, .se-quest-start")].find(isVisible)
+  while(!abort()){
+    start = startEl()
+    const partyOpen = startPopups().length
+    if(start && !(sandbox && partyOpen)){break}
+    const pendPop = [...document.querySelectorAll("[class*='pop']")].find(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap") && PENDING_NOTICE_RE.test(e.innerText || "") && e.querySelector(".btn-usual-ok, .btn-usual-close"))
+    if(pendPop){
+      log("Còn trận chưa xem kết quả (Pending) → đi nhận rồi quay lại:", (pendPop.innerText || "").replace(/\s+/g, " ").slice(0, 120))
+      setStep("Nhận kết quả Pending")
+      resetPendingClaim()
+      if(finderActive() && farmingQuest==="finder"){
+        GM_setValue("finderClaiming", true)
+        GM_setValue("pendingClaim", {...pendingClaim(), required:true})
+      }else{
+        GM_setValue("pendingReturn", p)
+      }
+      const run = pendingRun
+      click(pendPop.querySelector(".btn-usual-ok, .btn-usual-close"))
+      await sleep(400)
+      if(run!==pendingRun || !armed || paused || halted || currentHash()!==p){return}
+      touchFlow()
+      return goClaimPending()
+    }
+    const elixirBtn = document.querySelector(".btn-use-full.index-1")
+    if(isVisible(elixirBtn)){
+      await handleElixir(elixirBtn, abort)
+      await sleep(T.elixirWait)
+      continue
+    }
+    if(partyOpen){   // popup xác nhận đang mở: bấm OK ngay, không chọn lại summon, không reload
+      const r = await confirmStart()
+      if(r===true){ await waitFor(()=>abort(), {interval:100, timeout:T.afterStartOk}); continue }
+      await sleep(T.poll)
+      continue
+    }
+    if(el() >= T.supporterMinWait){
+      const list = supporterEls()
+      if(list.length){
+        const sup = await chooseSupporter(supporterEls, abort)
+        if(abort()){return}
+        if(sup){
+          log("Chọn summon:", (sup.innerText||"").replace(/\s+/g," ").trim().slice(0,60), "sau", (el()/1000).toFixed(1)+"s")
+          click(sup)
+          // Thấy nút OK là bấm luôn, không chờ cố định
+          await waitFor(()=>abort() || okVisible() || startEl(), {interval:80, timeout:T.okWaitMax})
+          if(abort()){return}
+          if(startEl()){continue}
+          await sleep(jitter(120))
+          const pressed = await confirmStart()
+          if(abort()){return}
+          if(pressed===true){
+            await waitFor(()=>abort(), {interval:100, timeout:T.afterStartOk})
+          }else if(pressed===false){
+            log("Sau khi chọn summon KHÔNG thấy nút OK. Các nút đang hiện:",
+              [...document.querySelectorAll("[class*='btn']")].filter(isVisible).slice(0, 30)
+                .map(e=>e.className+" | "+(e.innerText||"").trim().slice(0,15)))
+            await sleep(1500)
+          }else{
+            await sleep(400)
+          }
+          continue
+        }
+      }
+      // Danh sách chưa dựng: thử nút Auto Pick của game
+      if(!autoPicked && el() >= 2500){
+        autoPicked = true
+        const ap = document.querySelector(CFG.supporterAutoPickSelector)
+        log("Danh sách summon trống → bấm Auto Pick:", !!ap)
+        if(ap){click(ap); await sleep(1200); continue}
+      }
+      // Vẫn trống: đổi tab thuộc tính để buộc game dựng danh sách (mỗi 2 giây)
+      if(el() >= 4000 && Date.now()-lastTab >= 2000){
+        lastTab = Date.now()
+        const tabs = [...document.querySelectorAll(CFG.supporterTabSelectors)].filter(isVisible)
+        log("Thử tab thuộc tính, số tab:", tabs.length)
+        if(tabs.length){click(tabs[tabIdx++ % tabs.length]); await sleep(1000); continue}
+      }
+      // ~12s vẫn không có gì → reload trang chọn summon (tối đa 2 lần liên tiếp)
+      if(el() >= 12000){
+        const n = +(sessionStorage.getItem("supporterReloads")||0)
+        if(n<2){
+          sessionStorage.setItem("supporterReloads", n+1)
+          return reloadPage("trang chọn summon không dựng danh sách (lần "+(n+1)+")")
+        }
+        return halt("Trang chọn summon không hiện danh sách summon")
+      }
+    }
+    await sleep(T.poll)
+  }
+  if(!start || abort()){return}
+  sessionStorage.removeItem("supporterReloads")
+  log("Bấm bắt đầu trận")
+  click(start)
+
+  // Popup hồi AP (half elixir). Raid tốn BP có popup khác → chỉ xử lý nếu thấy nút này.
+  const button = await waitFor(()=>document.querySelector(".btn-use-full.index-1"), {abort})
+  if(!button){return}
+  await handleElixir(button, abort)
+}
+
+const onPageInner = async ()=>{
+  if(halted){return}
+  if(!armed && !isBattlePage()){return}   // đang Dừng: chỉ dựng giao diện trong trận, không tự làm gì
+  const hash = currentHash()
+  if(hash===lastHandledPage){return}
+
+  const finder = finderActive()
+  const sandboxFarm = !finder && !!farmingQuest && !!sandboxKind(farmingQuest, (GM_getValue("autoQuests") || {})[farmingQuest])
+  if(sandboxFarm && farmPageOk()){
+    const resultHash = SANDBOX_RESULT_RE.test(hash) ? hash : sandboxResultOnLanding(farmingQuest, hash)
+    if(resultHash){
+      if(sandboxResultBusy){return}
+      lastHandledPage = hash
+      return handleSandboxResult(farmingQuest, resultHash)
+    }
+    if(sandboxResultBusy && sandboxSupporter(hash)){return}
+  }
+  const returningToQuest = !finder && !!(farmingQuest && GM_getValue("pendingReturn"))
+  const unclaimed = isUnclaimedPage(hash)
+  const multiResult = MULTI_RESULT_RE.test(hash)
+  const claiming = returningToQuest || (finder && (unclaimed || GM_getValue("finderClaiming")))
+  if(claiming && !paused && !__bmHardStopReason && (unclaimed || multiResult || isFinderPage(hash))){
+    if(finder){ farmingQuest = "finder" }
+    lastHandledPage = hash
+    touchFlow()
+    return handlePendingPage(hash, returningToQuest)
+  }
+  const finderResult = finder && !paused && multiResult
+  if(finderResult){ farmingQuest = "finder"; touchFlow() }
+  if(!sandboxFarm && CFG.resultHashRe.test(hash) && farmPageOk()){
+    lastHandledPage = hash
+    return handleResult()
+  }
+  // Sandbox có ID quest ở vị trí riêng trong địa chỉ trang chuẩn bị.
+  const sandbox = sandboxSupporter(hash)
+  const isSupporterPage = CFG.anySupporterHashRe.test(hash) || [...document.querySelectorAll(".lis-supporter, .btn-supporter")].some(isVisible)
+  const selectedRaid = finder ? getFinder() : null
+  const supporterRaidId = hash.match(ASSIST_SUPPORTER_RE)?.[1]
+  const joinedFromFinder = selectedRaid && Date.now()-selectedRaid.lastJoinAt < 60000 &&
+    (!supporterRaidId || !selectedRaid.lastRaidId || String(selectedRaid.lastRaidId)===supporterRaidId)
+  const supporterMatchesFarm = farmingQuest && (sandbox ? sandbox.key===String(farmingQuest) :
+    !sandboxFarm && (hash.includes(`/${farmingQuest}/`) || joinedFromFinder))
+  if(isSupporterPage && supporterMatchesFarm && farmPageOk()){
+    lastHandledPage = hash
+    return handleSupporter()
+  }
+  // Finder vẫn tiếp tục sau một trận dài dù cửa sổ farm cũ đã hết hạn.
+  if(finder && !paused && isFinderPage(hash)){
+    if(!farmingQuest){ farmingQuest = "finder" }
+    touchFlow()
+    lastHandledPage = hash
+    return handleFinder()
+  }
+  if(document.querySelector("#macros-list") || !isBattlePage()){return}
+  lastHandledPage = hash
+
+  /* ---- Chuẩn bị trận đấu ---- */
+  if(!originalUnloader){ // Don't reload some files every time
+    const myCancel = cancel
+    const loader = await waitFor(()=>requirejs.s.contexts._.defined["model/cjs-loader"], {abort:()=>cancel!==myCancel})
+    if(!loader){return}
+    originalUnloader = loader.clear
+    loader.clear = ()=>{
+      for(let m in images){
+        if(reloadables[m] || !lib[m]){continue}
+        let script = Array.from(document.querySelectorAll(`body script[type="text/javascript"]`)).find(s=>s.innerHTML.includes(lib[m]+""))
+        if(script){
+          reloadables[m] = script.innerHTML
+          script.remove()
+        }
+      }
+    }
+  }
+  {
+    const remove = []
+    for(let m in reloadables){
+      if(!reloadables[m]){continue}
+      const script = document.createElement("script")
+      script.innerHTML = reloadables[m]
+      document.body.appendChild(script)
+      remove.push(script)
+    }
+    setTimeout(()=>remove.forEach(s=>s.remove()), 2000)
+  }
+  {
+    const myCancel = cancel
+    const ready = await waitFor(()=>typeof(stage)!="undefined" && stage?.pJsnData && document.querySelector("#tpl-prt-total-damage"), {abort:()=>cancel!==myCancel})
+    if(!ready){return}
+  }
+
+  const raidCnt = document.querySelector(".cnt-raid")
+  if(raidCnt){raidCnt.style.paddingBottom = "0px"}
+  const raidLog = document.querySelector(".prt-raid-log")
+  if(raidLog){raidLog.style.pointerEvents = "none"}
+  cancel++
+  const view = Game.view.setupView
+
+  /* ---- Tăng tốc animation ---- */
+  let scenarioSpeed = 0; let scenarioEndTime = 0
+  let paceBump = 0   // tăng tạm khi gặp lockout, giảm dần sau mỗi turn trơn tru
+  let lockoutCount = 0
+  const originalPlayScenarios = view.playScenarios
+  view.playScenarios = (...args)=>{
+    if(checkHardStop()){return originalPlayScenarios.apply(view, args)}
+    // Tắt "Bỏ qua hoạt cảnh": để game chạy hoạt cảnh y như khi bạn tự chơi
+    if(scenarioSpeed>=99 && GM_getValue("skipAnim")===false){ scenarioEndTime = 0; return originalPlayScenarios.apply(view, args) }
+    let mergedDamage = []; let minimumTime = 0
+    // Trước đây raid có người khác (multi raid) KHÔNG được bỏ animation → farm raid rất chậm.
+    // Khi đang auto farm (tốc độ 100) thì bỏ animation cả ở multi raid.
+    let newScenario = scenarioSpeed && (scenarioSpeed>=99 || !(stage.pJsnData.multi_raid_member_info?.length>1)) ? [] : args[0].scenario
+    for(let e of (newScenario.length ? [] : args[0].scenario)){
+      if(["recast", "chain_burst_gauge"].includes(e.cmd)){
+        newScenario.push(e)
+        continue
+      }
+      if(e.cmd==="attack" && e.from==="player"){
+        minimumTime += 800
+        if(scenarioSpeed>=99){
+          newScenario.push({cmd:"wait", fps:12})
+          continue
+        }else if(scenarioSpeed>=2){
+          mergedDamage.splice(0, 0, ...e.damage.reduce((r,l)=>[...r, ...l], []))
+        }else{
+          e.damage = [e.damage.reduce((r,l)=>[...r, ...l],[])]
+          newScenario.push(e)
+        }
+        continue
+      }else if(e.cmd==="special" || e.cmd==="special_npc"){
+        minimumTime += 2100
+        if(scenarioSpeed>=99){
+          newScenario.push({cmd:"wait", fps:12})
+          continue
+        }
+        let lastDamage
+        for(let a of e.list){
+          if(a.damage){lastDamage=a.damage.slice(-1)[0]}
+        }
+        if(!lastDamage){continue}
+        mergedDamage.splice(0, 0, ...e.total.map(t=>({
+          pos:lastDamage.pos,
+          num:1,
+          value:+t.split.join(""),
+          split:t.split,
+          hp:lastDamage.hp,
+          color:lastDamage.color || lastDamage.attr,
+          critical:lastDamage.critical,
+          miss:lastDamage.miss,
+          guard:false,
+          is_force_font_size:true,
+          no_damage_motion:false,
+        })))
+        continue
+      }else if(mergedDamage.length){
+        const total = mergedDamage.reduce((p,o)=>p+o.value, 0)
+        const color = mergedDamage.find(o=>o.color)?.color
+        newScenario.push({
+          cmd:"loop_damage",
+          color,
+          to:"boss",
+          mode:"parallel",
+          wait:1,
+          is_rengeki:0,
+          is_damage_sync_effect:false,
+          is_activate_counter_damaged:"",
+          is_bulk_display:false,
+          list:[mergedDamage.map((a,i)=>{a.attack_num=i; a.size="m"; a.concurrent_attack_count=0; return a})],
+          total:[{"pos":1,"split":(""+total).split(""),"attr":color,"count":0}]
+        })
+        mergedDamage = []
+      }
+      if(["modechange", "bg_change", "bgm"].includes(e.cmd)){
+        newScenario.push(e)
+        continue
+      }
+      if(["ability", "loop_damage", "windoweffect", "effect", "attack"].includes(e.cmd)){
+        if(scenarioSpeed>=99 && e.cmd==="effect" && e.kind?.startsWith("burst")){minimumTime+=1000}
+        else if(e.cmd==="ability" && e.to==="player" || e.cmd==="attack"){minimumTime+=1000}
+        if(scenarioSpeed>=3){continue}
+        if(e.wait){e.wait = 1}
+      }
+      if(["summon", "summon_simple", "chain_cutin"].includes(e.cmd)){
+        minimumTime += e.cmd==="chain_cutin" ? 500 : 1000
+        continue
+      }
+      if(scenarioSpeed>=99 && ["super", "message", "attack", "heal"].includes(e.cmd)){
+        if(e.cmd==="super"){minimumTime+=2000}
+        continue
+      }
+      newScenario.push(e)
+    }
+    args[0].scenario = newScenario
+    // Nhịp tối thiểu mỗi lượt × hệ số (cài ở tab Tốc độ). Bị lockout thì tự chậm lại một chút.
+    let pace = paceOf(modeKey())
+    pace = Math.min(1, pace + (paceBump || 0))
+    scenarioEndTime = +new Date() + Math.round(minimumTime*pace)
+    return originalPlayScenarios.apply(view, args)
+  }
+  const originalPostProcessor = view.postprocessOnPlayScenarios
+  let postProcessorDelayer = null
+  view.postprocessOnPlayScenarios = (...args)=>{
+    const o = args[2].timeline[0]
+    const originalCall = o.call
+    o.call = (...args2)=>{
+      originalCall.apply(o, [()=>{
+        if(postProcessorDelayer){
+          postProcessorDelayer.push(args2[0])
+          return
+        }
+        postProcessorDelayer = [args2[0]]
+        setTimeout(()=>{
+          const nextF = waitingForSkillEnd[1]
+          waitingForSkillEnd[0] = new Promise((ok, err)=>{
+            waitingForSkillEnd[1] = ok
+            waitingForSkillEnd[2] = err
+          })
+          const l = postProcessorDelayer
+          postProcessorDelayer = null
+          for(let f of l){f()}
+          setTimeout(()=>nextF(), 10)
+        }, Math.max(0, scenarioEndTime - +new Date()))
+      }, ...args2.slice(1)])
+    }
+    const r = originalPostProcessor.apply(view, args)
+    o.call = originalCall
+    return r
+  }
+
+  /* ---- UI ---- */
+  let macros = GM_getValue("macros") || []
+  document.querySelector(".contents").insertAdjacentHTML("beforeend",
+    `<div id="macros-list"><div class="listed-macro" data-id="new">Mới...</div><div class="listed-macro" data-id="showAll">Hiện tất cả</div><div class="listed-macro" data-id="cancel" style="display:none">Dừng chạy macro</div><div class="listed-macro" data-id="extra" style="background-color:#000; min-height:10px;"><div style="display:none"><button data-id="scenarioSpeed">Tốc độ</button></div></div><div style="display:none" class="nothing"></div></div>
+    <div id="macro-recording" style="display:none"><div class="listed-macro" data-id="stop"><button>Kết thúc ghi</button> <button>Hủy</button> <button>Thêm macro</button></div></div>
+    <div id="macro-settings" style="display:none">
+      <div class="listed-macro" style="background-color:#111">Quay lại</div>
+      <div class="listed-macro" style="text-align:center"></div>
+      <div class="listed-macro">Đổi tên</div>
+      <div class="listed-macro"></div>
+      <div class="listed-macro"></div>
+      <div class="listed-macro"></div>
+      <div class="listed-macro"></div>
+      <div class="listed-macro">Di chuyển...</div>
+      <div class="listed-macro">Tốc độ: <select><option value="slow">Chậm</option><option value="slower">Rất chậm</option><option value="normal">Bình thường</option><option value="faster">Nhanh</option></select></div>
+      <div class="listed-macro" style="background-color:#411">Xóa</div>
+    </div>
+    <div id="macro-speed" style="display:none">
+      <div class="listed-macro" style="background-color:#111" data-value="back">Quay lại</div>
+      ${[
+        {value:0, name:"Mặc định", description:"Tốc độ mặc định của game."},
+        {value:1, name:"Không chậm", description:"Bỏ qua animation dài (như triệu hồi) và gộp sát thương các đòn đánh."},
+        {value:2, name:"Nhanh hơn", description:"Gộp mọi đòn đánh thành một animation."},
+        {value:3, name:"Nhanh", description:"Bỏ qua thêm nhiều animation."},
+        {value:99, name:"Bỏ qua tất cả", description:"Bỏ qua gần hết animation (rủi ro cao hơn)."},
+        {value:100, name:"Auto farm", description:"Tự động farm quest / raid / sandbox này nhiều lần."},
+      ].map(o=>`<div class="listed-macro" data-value="${o.value}" data-status="none"><a style="font-size:125%">${o.name}</a><br><a>${o.description}</a></div>`).join("")}
+      <div style="display:none; color:#fff" class="autoSettings">
+        <div>Cài đặt auto farm:</div>
+        <div>Khi bắt đầu, chạy macro <select data-key="macro" data-type="number" data-value=""></select> rồi bật <select data-key="autoGame"><option value="">không gì cả</option><option value="semi">semi auto</option><option value="full" selected>full auto</option></select>.</div>
+        <div>Tối đa <input data-type="number" data-key="max" placeholder="không giới hạn"> trận và <input data-type="number" data-key="maxHalfElixirs" data-default="0" placeholder="không giới hạn"> half elixir.</div>
+        <div>Dừng sau <input data-type="number" data-key="maxMinutes" placeholder="không giới hạn"> phút.</div>
+        <div>Ưu tiên summon (cách nhau bằng <b>;</b>, vd <i>bahamut; 6:hades</i>; số trước dấu : là tab: 1 lửa, 2 nước, 3 đất, 4 gió, 5 sáng, 6 tối, 0 misc): <input data-key="summonPrefs" style="width:100%" placeholder="để trống = summon đầu tiên"></div>
+        <div>Party khi bắt đầu: <select data-key="partySet"><option value="">giữ nguyên</option><option>Set A</option><option>Set B</option><option>Ex A</option><option>Ex B</option></select></div>
+      </div>
+    </div>
+    <div id="pause-auto-farm" style="text-align:center; display:none; font-size:200%"><button>Tạm dừng auto farm</button><div id="farm-stats" style="font-size:40%; color:#ddd"></div></div>
+    <style>
+      .listed-macro { display:block; width:calc(100% - 10px); padding:5px; background-color:#222; color:#fff; margin-bottom:2px; }
+      .listed-macro[data-playing="now"] { background-color:#922; }
+      .listed-macro[data-playing="soon"] { background-color:#742; }
+      .listed-macro[data-playing="original"] { background-color:#472; }
+      .listed-macro[data-status="selected"]::after { content:"Đã chọn cho đối thủ này"; color:#df9; display:block; }
+      .listed-macro[data-status="selectedDefault"]::after { content:"Đã chọn (mặc định)"; color:#9f9; display:block; }
+      /* Chừa chỗ dưới cùng để cuộn qua thanh Back/Reload/Home cố định của game */
+      #macros-list, #macro-recording, #macro-settings, #macro-speed { padding-bottom:140px; }
+      #macro-speed .autoSettings input, #macro-speed .autoSettings select { max-width:100%; box-sizing:border-box; }
+    </style>`
+  )
+  const list = document.querySelector("#macros-list")
+  if(stageObserver){stageObserver.disconnect()}
+  stageObserver = new MutationObserver(onPage)
+  stageObserver.observe(list.parentElement, {childList:true})
+  const recording = document.querySelector("#macro-recording")
+  const settings = document.querySelector("#macro-settings")
+  const partyHash = [stage.pJsnData.player.param.map(e=>e.pid).join(","), stage.pJsnData.summon.map(s=>s.id).join(",")].join(";")
+  const enemyHash = stage.pJsnData.boss.param.map(e=>e.enemy_id).join(",")
+  // Key auto farm: quest_id nếu có (quest, host raid), nếu không (sandbox...) dùng hash boss
+  const questKey = stage.pJsnData.quest_id ? ""+stage.pJsnData.quest_id : "enemy:"+enemyHash
+  const bossName = stage.pJsnData.boss.param.map(b=>typeof b.name==="object" && b.name ?
+    (b.name.en || b.name.ja || "") : (b.name || "")).filter(Boolean).join(" / ")
+
+  const characterByImage = url=>url.split("/").slice(-1)[0].split("_")[0]
+  const speeds = ["slow", "slower", "normal", "faster", "fast", "skip"]
+  let pauseAutoFarm
+
+  /* ---- Chạy macro ---- */
+  const playMacro = async id=>{
+    if(checkHardStop()){return}
+    const macro = macros[id]
+    const line = list.querySelector(`[data-id="${id}"], .nothing`)
+    line.dataset.playing = "now"
+    list.querySelector(`.listed-macro[data-id="cancel"]`).style.display = null
+    const actions = [...macro.actions]
+    const next = {}
+    const check = (n,rec)=>{
+      if(rec && !next[n]){
+        list.querySelector(`[data-id="${n}"], .nothing`).dataset.playing = "soon"
+        next[n] = 1
+      }else{next[n]++}
+      if(rec>10){return}
+      for(let action of macros[n].actions){
+        if(action.type!=="macro"){continue}
+        check(action.macro, rec+1)
+      }
+    }
+    next[id] = 1
+    check(id,0)
+    const playing = [id]
+    const speed = speeds.findIndex(s=>s===(macro.speed||"normal"))
+    const wait = time=>sleep(time ? time : speed<=0 ? 2000 : speed>=3 ? 250 : 500)
+    const myCancel = cancel
+    while(actions.length){
+      if(pauseAutoFarm){await pauseAutoFarm[0]}
+      const endEl = getCommandEnd()
+      if(cancel>myCancel || (endEl && endEl.style.display)){break}
+      const action = actions.splice(0,1)[0]
+      if(action.type==="macro"){
+        if(!macros[action.macro]){continue}
+        next[action.macro]--
+        list.querySelector(`[data-id="${playing.slice(-1)[0]}"], .nothing`).dataset.playing = playing.slice(-1)[0]===id ? "original" : "soon"
+        list.querySelector(`[data-id="${action.macro}"], .nothing`).dataset.playing = "now"
+        playing.push(action.macro)
+        actions.splice(0, 0, ...macros[action.macro].actions, {type:"leaveMacro"})
+        continue
+      }
+      if(action.type==="leaveMacro"){
+        const last = playing.splice(-1, 1)[0]
+        if(next[last]>0){
+          list.querySelector(`[data-id="${last}"], .nothing`).dataset.playing = "soon"
+        }else{
+          list.querySelector(`[data-id="${last}"], .nothing`).removeAttribute("data-playing")
+        }
+        list.querySelector(`[data-id="${playing.slice(-1)[0]}"], .nothing`).dataset.playing = "now"
+        continue
+      }
+
+      if(action.type==="skill"){
+        const button = document.querySelector(`div[ability-id="${action.ability}"]`)
+        if(button){
+          let previousPos = null
+          // Vị trí ĐANG ĐỨNG (0-3), lấy từ khung chứa skill. Người dự bị vào thay vẫn mang số gốc (4, 5).
+          const chHost = button.closest(".prt-command-chara[pos]")
+          const chPos = chHost ? +chHost.getAttribute("pos")-1 : +button.getAttribute("ability-character-num")
+          if(speed<=1 && document.querySelector(`.prt-command-chara[pos="${chPos+1}"]`)?.style.display!=="block"){
+            const back = document.querySelector(`.btn-command-back`)
+            if(back?.classList.contains("display-on")){
+              click(back)
+              await wait()
+            }
+            click(document.querySelector(`.btn-command-character[pos="${chPos}"]`))
+            await wait()
+          }else{
+            previousPos = stage.gGameStatus.command_slide.now_pos
+            stage.gGameStatus.command_slide.now_pos = chPos
+          }
+          click(button, {x:44+69*+button.parentElement.dataset["ability-index"], y:468, width:40, height:42})
+          if(action.character){
+            if(speed<=1){await wait()}
+            let character
+            for(let c of document.querySelectorAll(`.pop-select-member .prt-character .btn-command-character img`)){
+              if(characterByImage(c.src)===action.character){character = c}
+            }
+            if(character){
+              click(character)
+              if(speed<=1){await wait()}
+            }
+          }
+          if(previousPos!==null){
+            stage.gGameStatus.command_slide.now_pos = previousPos
+          }
+          if(speed<=2){await wait(200)}
+        }
+      }else if(action.type==="attack"){
+        const button = getAttackBtn()
+        if(button && button.classList.contains("display-on")){
+          let p = waitingForSkillEnd[0]
+          click(button)
+          await p
+          while(!button.classList.contains("display-on") && !stage.gGameStatus.finish){
+            p = waitingForSkillEnd[0]
+            await p
+          }
+        }
+      }else if(action.type==="summon"){
+        const back = document.querySelector(`.btn-command-back`)
+        if(back?.classList.contains("display-on")){
+          click(back)
+          await wait()
+        }
+        let button = document.querySelectorAll(".btn-command-summon.summon-on")[0]
+        if(!button){continue}
+        click(button)
+        await wait()
+        button = document.querySelectorAll(`.btn-summon-available.on[summon-id="${action.summon==="support" ? "supporter" : stage.pJsnData.summon.findIndex(s=>s.id===action.summon)+1}"]`)[0]
+        if(!button){continue}
+        click(button)
+        let waited = 0
+        while(document.querySelector(".pop-usual.pop-summon-detail")?.style.display!=="block" && waited<40 && cancel===myCancel){ await wait(100); waited++ }
+        if(document.querySelector(".pop-usual.pop-summon-detail")?.style.display!=="block"){
+          log("Summon: popup không hiện sau 4 giây → bỏ qua summon này")
+          const back2 = document.querySelector(".btn-command-back")
+          if(back2?.classList.contains("display-on")){ click(back2) }
+          continue
+        }
+        click(document.querySelector(".btn-summon-use"))
+        await wait()
+      }else if(action.type==="calock"){
+        const button = document.querySelector(".btn-lock")
+        if(!button){continue}
+        const n = action.lock=="false" ? 1 : 0
+        if(button.classList.contains("lock"+(1-n))){continue}
+        if(button.parentElement.style.display==="none"){
+          click(document.querySelector(`.btn-command-back`))
+          await wait()
+        }
+        click(button)
+        if(macro.speed==="slow"){await wait()}
+      }
+    }
+    list.querySelector(`[data-id="${id}"], .nothing`).removeAttribute("data-playing")
+    for(let i in next){
+      list.querySelector(`[data-id="${i}"], .nothing`).removeAttribute("data-playing")
+    }
+    if(!list.querySelector("[data-playing]")){
+      const c = list.querySelector(`.listed-macro[data-id="cancel"]`)
+      c.style.backgroundColor = null
+      c.style.display = "none"
+    }
+  }
+
+  /* ---- Danh sách macro ---- */
+  let moveMode; let showAll
+  const saveMacros = ()=>GM_setValue("macros", macros)
+  const createListedMacro = i=>{
+    const macro = macros[i]
+    list.querySelector(`.listed-macro[data-id="new"]`).insertAdjacentHTML("beforebegin", `<div class="listed-macro" data-id="${i}"><button style="padding:0px; font-size:8px; width:25px; display:inline-block">⚙️</button> <a>${macro.name}</a></div>`)
+    const line = list.querySelector(`.listed-macro[data-id="${i}"]`)
+    line.addEventListener("click", async ()=>{
+      if(line.dataset.playing){return}
+      if(moveMode!==undefined){return moveMode(line)}
+      await playMacro(line.dataset.id)
+    })
+    line.querySelector(`button`).addEventListener("click", ev=>{
+      if(moveMode!==undefined){return}
+      ev.stopPropagation()
+      list.style.display = "none"
+      settings.style.display = null
+      settings.dataset.macro = line.dataset.id
+      settings.children[1].innerText = macro.name
+      settings.children[3].innerText = macro.parties?.includes(partyHash) ? "Không hiện cho party này" : "Hiện cho party này"
+      settings.children[3].style.display = !macro.parties ? "none" : null
+      settings.children[4].innerText = !macro.parties ? "Không hiện cho mọi party" : "Hiện cho mọi party"
+      settings.children[5].innerText = macro.enemies?.includes(enemyHash) ? "Không hiện cho đối thủ này" : "Hiện cho đối thủ này"
+      settings.children[5].style.display = !macro.enemies ? "none" : null
+      settings.children[6].innerText = !macro.enemies ? "Không hiện cho mọi đối thủ" : "Hiện cho mọi đối thủ"
+      settings.children[8].querySelector("select").value = macro.speed || "normal"
+      window.scrollTo(0, window.innerHeight)
+    })
+  }
+  const listMacros = ()=>{
+    for(let i in macros){
+      if(!showAll && (macros[i].parties && !macros[i].parties.includes(partyHash) || macros[i].enemies && !macros[i].enemies.includes(enemyHash))){continue}
+      createListedMacro(i)
+    }
+  }
+  listMacros()
+
+  const skillByImage = url=>document.querySelector(`.prt-ability-list img[src="${url}"]`).parentElement
+  if(!recordable){
+    $(document.body).on("tap", ev=>{
+      if(recordFunction){recordFunction(ev.target)}
+    })
+    recordable = true
+  }
+  list.querySelector(`.listed-macro[data-id="new"]`).addEventListener("click", ()=>{
+    list.style.display = "none"
+    recording.style.display = null
+    recordFunction = original=>{
+      let usefulParent = original
+      let character
+      while(usefulParent && !["lis-ability","prt-popup-body","btn-attack-start","btn-summon-use","btn-quick-summon","btn-lock"].find(c=>usefulParent.classList.contains(c))){
+        if(usefulParent.classList.contains("btn-command-character")){character = usefulParent}
+        usefulParent = usefulParent.parentElement
+      }
+      if(!usefulParent){return}
+      const extra = {}
+      let text
+      if(usefulParent.classList.contains("btn-attack-start")){
+        extra.type = "attack"
+        text = "Attack"
+      }else if(usefulParent.classList.contains("btn-summon-use") || usefulParent.classList.contains("btn-quick-summon")){
+        extra.type = "summon"
+        if(usefulParent.classList.contains("btn-quick-summon")){
+          usefulParent = document.querySelector(".lis-summon.is-quick")
+        }else if(usefulParent.getAttribute("summon-id")==="supporter"){
+          text = "Summon hỗ trợ"
+          extra.summon = "support"
+        }else{
+          usefulParent = document.querySelector(`.lis-summon[pos="${usefulParent.getAttribute("summon-id")}"]`)
+        }
+        if(!extra.summon){
+          const summon = stage.pJsnData.summon[+usefulParent.getAttribute("pos") -1]
+          text = summon.name
+          extra.summon = summon.id
+        }
+      }else if(usefulParent.classList.contains("btn-lock")){
+        extra.type = "calock"
+        extra.lock = usefulParent.classList.contains("lock1")
+        text = (extra.lock ? "Tắt" : "Bật")+" charge attack tự động"
+      }else{
+        extra.type = "skill"
+        if(usefulParent.parentElement.classList.contains("pop-usual") && character){
+          extra.character = characterByImage(character.querySelector("img.img-chara-command").src)
+          usefulParent = skillByImage(usefulParent.querySelector("img.img-ability-icon").src)
+        }else{
+          usefulParent = usefulParent.querySelector("[ability-id]")
+        }
+        extra.ability = usefulParent.getAttribute("ability-id")
+        text = usefulParent.getAttribute("ability-name")
+      }
+      let last; const p = extra.type==="skill" ? "ability" : extra.type
+      for(let e of recording.querySelectorAll(`[data-type]`)){last = e}
+      if(last && extra.type!=="attack" && last.dataset.type===extra.type && extra[p]==last.dataset[p]){
+        for(let k in last.dataset){last.removeAttribute("data-"+k)}
+        for(let k in extra){last.dataset[k] = extra[k]}
+        last.innerText = text
+      }else{
+        recording.insertAdjacentHTML("beforeend", `<div class="listed-macro" style="background-color:#${extra.type==="skill" ? "141" : extra.type==="attack" ? "411" : extra.type==="summon" ? "441" : extra.type==="calock" ? "531" : "0000"}" ${Object.keys(extra).map(k=>`data-${k}="${extra[k]}"`).join(" ")}>${text}</div>`)
+      }
+    }
+  })
+  list.querySelector(`.listed-macro[data-id="showAll"]`).addEventListener("click", ()=>{
+    showAll = true
+    list.querySelector(`.listed-macro[data-id="showAll"]`).style.display = "none"
+    for(let e of list.querySelectorAll(`.listed-macro[data-id]`)){
+      if(+e.dataset.id>=0){e.remove()}
+    }
+    listMacros()
+  })
+  list.querySelector(`.listed-macro[data-id="cancel"]`).addEventListener("click", ()=>{
+    cancel++
+    list.querySelector(`.listed-macro[data-id="cancel"]`).style.backgroundColor = "#422"
+  })
+  const stopBtns = recording.querySelector(`.listed-macro[data-id="stop"]`).children
+  stopBtns[0].addEventListener("click", ()=>{
+    const name = prompt("Tên macro?")
+    if(!name){return}
+    const macro = {name, actions:[], parties:[partyHash]}
+    for(let action of recording.querySelectorAll(".listed-macro[data-type]")){
+      action.remove()
+      if(action.dataset.type==="macro" && action.dataset.macro===undefined){continue}
+      macro.actions.push({name:action.innerText, ...action.dataset})
+    }
+    for(let a of macro.actions){
+      if(a.type==="macro"){a.macro = +a.macro}
+    }
+    macros.push(macro)
+    createListedMacro(macros.length-1)
+    list.style.display = null
+    recording.style.display = "none"
+    saveMacros()
+    recordFunction = null
+  })
+  stopBtns[1].addEventListener("click", ()=>{
+    for(let action of recording.querySelectorAll(".listed-macro[data-type]")){action.remove()}
+    list.style.display = null
+    recording.style.display = "none"
+    recordFunction = null
+  })
+  stopBtns[2].addEventListener("click", ()=>{
+    recording.insertAdjacentHTML("beforeend", `<div class="listed-macro" style="background-color:#437" data-type="macro"><select class="new-select-thing"><option default>Chọn macro...</option>${macros.map((m,i)=>`<option value="${i}">${m.name}</option>`).join("")}</select></div>`)
+    const select = recording.querySelector(".new-select-thing")
+    select.className = null
+    select.addEventListener("change", ()=>{
+      select.parentElement.dataset.macro = select.value
+      if(Array.from(select.parentElement.children).findIndex(e=>e===select)===select.parentElement.children.length-1){
+        const f = recordFunction
+        recordFunction = null
+        playMacro(+select.value).then(()=>{recordFunction = f})
+      }
+      select.parentElement.innerText = macros[+select.value].name
+    })
+  })
+
+  hookAttackReload()
+  // Xin quyền thông báo trình duyệt (cần thao tác người dùng) để cảnh báo khi auto farm bị dừng
+  list.addEventListener("click", ()=>{
+    try{
+      if(typeof Notification!=="undefined" && Notification.permission==="default"){Notification.requestPermission()}
+    }catch(e){}
+  }, {once:true})
+
+  /* ---- Cài đặt từng macro ---- */
+  const autoQuests = GM_getValue("autoQuests") || {}
+  const remapMacroIndex = (before, after)=>{
+    const fix = o=>{
+      if(o.macro===before){o.macro = after}
+      else if(o.macro<before && o.macro>=after){o.macro++}
+      else if(o.macro>before && o.macro<=after){o.macro--}
+    }
+    for(let m of macros){for(let a of m.actions){if(a.type==="macro"){fix(a)}}}
+    for(let k in autoQuests){
+      if(autoQuests[k].macro!=null){fix(autoQuests[k])}
+    }
+  }
+  settings.children[0].addEventListener("click", ()=>{
+    settings.style.display = "none"
+    list.style.display = null
+    saveMacros()
+  })
+  settings.children[2].addEventListener("click", ()=>{
+    const name = prompt("Tên macro mới")
+    if(!name){return}
+    macros[+settings.dataset.macro].name = name
+    settings.children[1].innerText = name
+    list.querySelector(`[data-id="${+settings.dataset.macro}"] a`).innerText = name
+    saveMacros()
+  })
+  settings.children[3].addEventListener("click", ()=>{
+    const macro = macros[+settings.dataset.macro]
+    const i = macro.parties.findIndex(p=>p===partyHash)
+    if(i===-1){macro.parties.push(partyHash)}else{macro.parties.splice(i,1)}
+    settings.children[3].innerText = i===-1 ? "Không hiện cho party này" : "Hiện cho party này"
+    saveMacros()
+  })
+  settings.children[4].addEventListener("click", ()=>{
+    const macro = macros[+settings.dataset.macro]
+    if(macro.parties){delete macro.parties}else{macro.parties = [partyHash]}
+    settings.children[3].innerText = "Không hiện cho party này"
+    settings.children[3].style.display = !macro.parties ? "none" : null
+    settings.children[4].innerText = !macro.parties ? "Không hiện cho mọi party" : "Hiện cho mọi party"
+    saveMacros()
+  })
+  settings.children[5].addEventListener("click", ()=>{
+    const macro = macros[+settings.dataset.macro]
+    if(!macro.enemies){return}
+    const i = macro.enemies.findIndex(p=>p===enemyHash)
+    if(i===-1){macro.enemies.push(enemyHash)}else{macro.enemies.splice(i,1)}
+    settings.children[5].innerText = i===-1 ? "Không hiện cho đối thủ này" : "Hiện cho đối thủ này"
+    saveMacros()
+  })
+  settings.children[6].addEventListener("click", ()=>{
+    const macro = macros[+settings.dataset.macro]
+    if(macro.enemies){delete macro.enemies}else{macro.enemies = [enemyHash]}
+    settings.children[5].innerText = "Không hiện cho đối thủ này"
+    settings.children[5].style.display = !macro.enemies ? "none" : null
+    settings.children[6].innerText = !macro.enemies ? "Không hiện cho mọi đối thủ" : "Hiện cho mọi đối thủ"
+    saveMacros()
+  })
+  settings.children[7].addEventListener("click", ()=>{
+    list.insertAdjacentHTML("afterbegin", `<div class="listed-macro" data-id="moveAfter">Chuyển macro vào sau...</div>`)
+    const line = list.querySelector(`.listed-macro[data-id="moveAfter"]`)
+    moveMode = element=>{
+      const before = +settings.dataset.macro; const after = +element.dataset.id || 0
+      remapMacroIndex(before, after)
+      const macro = macros[before]
+      macros[before] = null
+      macros.splice(after>=0 ? after +1 : 0, 0, macro)
+      macros.splice(macros.findIndex(m=>!m), 1)
+      for(let e of list.querySelectorAll(`.listed-macro[data-id]`)){
+        if(+e.dataset.id>=0){e.remove()}
+      }
+      listMacros()
+      moveMode = undefined
+      settings.style.display = null
+      list.style.display = "none"
+      list.querySelector(`.listed-macro[data-id="moveAfter"]`).remove()
+      if(!showAll){
+        list.querySelector(`.listed-macro[data-id="showAll"]`).style.display = null
+      }
+      saveMacros()
+      GM_setValue("autoQuests", autoQuests)
+    }
+    list.querySelector(`.listed-macro[data-id="showAll"]`).style.display = "none"
+    line.addEventListener("click", ()=>moveMode(line))
+    settings.style.display = "none"
+    list.style.display = null
+  })
+  settings.children[8].querySelector("select").addEventListener("change", ()=>{
+    macros[+settings.dataset.macro].speed = settings.children[8].querySelector("select").value
+    saveMacros()
+  })
+  settings.children[9].addEventListener("click", ()=>{
+    if(!confirm("Xóa macro này?")){return}
+    const i = +settings.dataset.macro
+    list.querySelector(`[data-id="${i}"]`).remove()
+    macros.splice(i, 1)
+    for(let e of list.querySelectorAll("[data-id]")){
+      if(e.dataset.id>i){e.dataset.id = +e.dataset.id -1}
+    }
+    for(let m of macros){
+      for(let a of m.actions){
+        if(a.type==="macro" && a.macro===i){a.macro=null}
+        else if(a.type==="macro" && a.macro>i){a.macro--}
+      }
+    }
+    for(let k in autoQuests){
+      const o = autoQuests[k]
+      if(o.macro!=null){
+        if(o.macro===i){delete o.macro}else if(o.macro>i){o.macro--}
+      }
+    }
+    settings.style.display = "none"
+    list.style.display = null
+    saveMacros()
+    GM_setValue("autoQuests", autoQuests)
+  })
+
+  /* ---- Nút Tốc độ trong menu macro cũ: luôn hiện ---- */
+  {
+    const button = list.querySelector(`div.listed-macro[data-id="extra"]`)
+    button.children[0].style.display = null
+    button.style.backgroundColor = null
+  }
+
+  /* ---- Tốc độ + Auto farm ---- */
+  const scenarioSpeeds = GM_getValue("scenarioSpeed") || {}
+  let autoQuestSave
+  {
+    const fz = getFinder()
+    const rid0 = currentRaidId()
+    if(armed && fz.active && Date.now()-(fz.lastJoinAt||0) < 15*60*1000 && !autoQuests[questKey] && (!rid0 || !fz.lastRaidId || String(fz.lastRaidId)===rid0)){
+      autoQuests[questKey] = {maxHalfElixirs:0, autoGame:"full", fromFinder:true}
+      GM_setValue("autoQuests", autoQuests)
+      log("Finder: tự bật auto (Full Auto) cho trận", questKey)
+    }
+  }
+  scenarioSpeed = (armed && autoQuests[questKey]) ? 100 : (scenarioSpeeds[enemyHash]!==100 && scenarioSpeeds[enemyHash]) || scenarioSpeeds.default || 0
+  {
+    const aqk = autoQuests[questKey]
+    let bn = ""; try{ bn = stage.pJsnData.boss.param.map(b=>(b.name && typeof b.name==="object" ? (b.name.en || b.name.ja) : b.name) || b.monster).join(" / ") }catch(e){}
+    log("Vào trận", questKey, bn, "| auto farm:", aqk ? "BẬT" : "TẮT", "| luật:", aqk?.rulesOn ? (aqk.rules || []).filter(r=>r && r.on).length+" luật" : "tắt",
+      "| tạm dừng:", paused ? "CÓ" : "không", "| Finder:", finderActive() ? "đang chạy" : "tắt")
+    if(!armed){ setStep("Đang dừng", "bấm ▶ Bắt đầu để script đánh"); if(aqk){ log("Script đang DỪNG → không tự đánh. Bấm ▶ Bắt đầu trên HUD để chạy.") } }
+    else if(!aqk){ toast("Trận này CHƯA bật auto farm → script không tự đánh (⚙ → Boss này → Auto farm boss này)") }
+  }
+  const speedPanel = document.querySelector("#macro-speed")
+  const autoSettingsEl = speedPanel.querySelector("div.autoSettings")
+  const showMacroSpeeds = ()=>{
+    speedPanel.style.display = null
+    const sel = autoSettingsEl.querySelector(`[data-key="macro"]`)
+    sel.innerHTML = `<option value="">không có</option>`+macros.map((macro,i)=>`<option value="${i}">${macro.name}</option>`).join("")
+    sel.value = sel.dataset.value
+  }
+  list.querySelector(`button[data-id="scenarioSpeed"]`).addEventListener("click", ()=>{
+    list.style.display = "none"
+    showMacroSpeeds()
+  })
+  // Lưu trang chuẩn bị của boss đã chọn để dùng sau khi game nhận thưởng.
+  const captureReturnHash = s=>{
+    if(!s){return}
+    const sandbox = sandboxKind(questKey, s) || (SANDBOX_AREA_RE.test(currentHash()) ?
+      (/^#arcarum/i.test(currentHash()) ? "ARCARUM" : "SANDBOX") : "")
+    if(sandbox){
+      s.kind = sandbox
+      const route = sandboxRouteFor(questKey, s)
+      if(route){s.returnHash = route.hash}
+      const labels = GM_getValue("questLabels") || {}
+      if(bossName && labels[questKey]!==bossName){
+        labels[questKey] = bossName
+        GM_setValue("questLabels", labels)
+      }
+      return
+    }
+    if(lastSupporterHash?.match(CFG.supporterRe)?.[1]===String(questKey)){s.returnHash = lastSupporterHash}
+  }
+  const disableAutoFarm = ()=>{
+    autoQuestSave = autoQuests[questKey]
+    delete autoQuests[questKey]
+    GM_setValue("autoQuests", autoQuests)
+    farmingQuest = undefined
+    autoSettingsEl.style.display = "none"
+    if(pauseAutoFarm){
+      cancel++
+      pauseAutoFarm[1]()
+      pauseAutoFarm = null
+    }
+  }
+  let autoFarming
+  for(let speed of speedPanel.querySelectorAll(`div.listed-macro`)){
+    speed.dataset.status = scenarioSpeeds.default==speed.dataset.value ? "selectedDefault" : scenarioSpeed==speed.dataset.value ? "selected" : "none"
+    speed.addEventListener("click", ()=>{
+      if(speed.dataset.value==="back"){
+        (scenarioSpeed===100 && autoFarming ? document.querySelector("#pause-auto-farm") : list).style.display = null
+        speed.parentElement.style.display = "none"
+        if(pauseAutoFarm){
+          pauseAutoFarm[1]()
+          pauseAutoFarm = null
+        }
+        return
+      }
+      if(speed.dataset.status==="selectedDefault"){
+        const enemy = speed.parentElement.querySelector(`[data-status="selected"]`)
+        if(enemy){
+          enemy.dataset.status = "none"
+          delete scenarioSpeeds[enemyHash]
+          scenarioSpeed = scenarioSpeeds.default || 0
+          if(enemy.dataset.value=="100"){disableAutoFarm()}
+        }
+      }else if(speed.dataset.status==="selected"){
+        if(speed.dataset.value=="100"){return}
+        const d = speed.parentElement.querySelector(`[data-status="selectedDefault"]`)
+        if(d){d.dataset.status = "none"}
+        scenarioSpeeds.default = +speed.dataset.value
+        speed.dataset.status = "selectedDefault"
+      }else{
+        if(speed.dataset.value==="100" && !armForExplicitStart()){return}
+        const enemy = speed.parentElement.querySelector(`[data-status="selected"]`)
+        if(enemy){
+          enemy.dataset.status = "none"
+          if(enemy.dataset.value=="100"){disableAutoFarm()}
+        }
+        scenarioSpeeds[enemyHash] = scenarioSpeed = +speed.dataset.value
+        speed.dataset.status = "selected"
+        if(speed.dataset.value=="100"){
+          if(finderActive() && String(getFinder().lastRaidId)!==currentRaidId()){
+            const f9 = getFinder(); f9.active = false; saveFinder(f9)
+            log("Bật auto farm cho", questKey, "→ tắt farm Finder")
+            toast("Đã tắt farm Finder để script đánh trận này")
+          }
+          autoQuests[questKey] = autoQuestSave || {maxHalfElixirs:0, autoGame:"full"}
+          delete autoQuests[questKey].startedAt
+          captureReturnHash(autoQuests[questKey])
+          autoSettingsEl.style.display = null
+          GM_setValue("autoQuests", autoQuests)
+          farmingQuest = questKey
+          if(sandboxKind(questKey, autoQuests[questKey])){ rememberSandboxBattle(questKey) }
+          touchFlow()
+          paused = false; GM_setValue("farmPaused", false)   // bật auto farm mới = bỏ trạng thái tạm dừng cũ
+        }
+      }
+      GM_setValue("scenarioSpeed", scenarioSpeeds)
+    })
+  }
+  for(let e of autoSettingsEl.querySelectorAll("select[data-key], input[data-key]")){
+    const s = autoQuests[questKey]
+    if(!s && e.dataset.default){
+      e.value = e.dataset.default
+    }else if(s?.[e.dataset.key]!==undefined){
+      if(e.dataset.key==="macro"){e.dataset.value = s[e.dataset.key]}
+      else{e.value = s[e.dataset.key]}
+    }
+    e.addEventListener("change", ()=>{
+      const s2 = autoQuests[questKey]
+      if(!s2){return}
+      if(e.dataset.type==="number" && e.value && +e.value!==+e.value){
+        e.value = ""
+        return
+      }
+      s2[e.dataset.key] = e.dataset.type==="number" ? (e.value==="" ? undefined : +e.value) : e.value
+      if(e.dataset.key==="macro"){e.dataset.value = e.value}
+      GM_setValue("autoQuests", autoQuests)
+    })
+  }
+  autoSettingsEl.style.display = autoQuests[questKey] ? null : "none"
+  // Cho bảng cài đặt mới (tab "Trận này") dùng các dữ liệu của trận
+  if(autoQuests[questKey] && migrateOldTurnRules(autoQuests[questKey])){ GM_setValue("autoQuests", autoQuests) }
+  // Lưu danh sách skill của party để chọn skill cấm trong ⚙ (kể cả khi đang ở ngoài trận)
+  try{
+    const ab = stage.pJsnData.ability || {}; const pl = stage.pJsnData.player?.param || []
+    const groups = []
+    for(const k of Object.keys(ab).sort((a, b)=>+a-+b)){
+      const L = ab[k]?.list || {}; const names = []; let ch = ""
+      for(const n of Object.keys(L).sort((a, b)=>+a-+b)){
+        const a = (L[n] || [])[0]; if(!a){continue}
+        if(!ch){ ch = String(pl[+a["ability-character-num"]]?.name || "") }
+        if(a["ability-name"] && !names.includes(a["ability-name"])){ names.push(String(a["ability-name"])) }
+      }
+      if(names.length){ groups.push({ch: ch || ("Nhân vật "+k), skills: names}) }
+    }
+    if(groups.length){ GM_setValue("partySkills", {t:Date.now(), groups}) }
+  }catch(e){}
+  battleCtx = {
+    questKey, enemyHash, macros, autoQuests,
+    bossName,
+    speedItems: ()=>[...speedPanel.querySelectorAll("div.listed-macro[data-value]")].filter(e=>e.dataset.value!=="back")
+      .map(e=>({value:e.dataset.value, name:(e.querySelector("a")?.textContent || "").trim(), status:e.dataset.status, el:e})),
+    autoFarmOn: ()=>!!autoQuests[questKey],
+    saveQuest: ()=>{
+      const g = GM_getValue("autoQuests") || {}
+      if(autoQuests[questKey]){ g[questKey] = autoQuests[questKey] }else{ delete g[questKey] }
+      GM_setValue("autoQuests", g)
+    },
+  }
+  document.querySelector("#pause-auto-farm button").addEventListener("click", ()=>{
+    pauseAutoFarm = []
+    pauseAutoFarm[0] = new Promise(ok=>{pauseAutoFarm[1]=ok})
+    document.querySelector("#pause-auto-farm").style.display = "none"
+    showMacroSpeeds()
+  })
+
+  if(scenarioSpeed===100){
+    document.querySelector("#pause-auto-farm").style.display = null
+    list.style.display = "none"
+    autoFarming = true
+    farmingQuest = questKey
+    touchFlow()
+    const myCancel = cancel
+    // Cập nhật returnHash mỗi trận (phòng khi bạn đổi summon / loại trận)
+    captureReturnHash(autoQuests[questKey])
+    GM_setValue("autoQuests", autoQuests)
+    if(sandboxKind(questKey, autoQuests[questKey])){ rememberSandboxBattle(questKey) }
+    log("Auto farm bật cho", questKey, autoQuests[questKey])
+    if(!autoQuests[questKey]?.fromFinder && questKey!=="finder"){ GM_setValue("lastFarmKey", questKey) }
+
+    setTimeout(async ()=>{
+      const mask = document.querySelector("#multi-btn-mask")
+      // chờ màn che / popup skill của game tắt (tối đa 10 giây, trước đây chờ mãi → có lúc đứng yên ngay đầu trận)
+      for(let i=0; i<100 && cancel===myCancel && (mask && mask.style.display==="block" || stage.gGameStatus.ability_popup); i++){await sleep(100)}
+      if(T.battleStartMax){
+        const t0b = Date.now()
+        await waitFor(()=>cancel!==myCancel || getAttackBtn()?.classList.contains("display-on"), {interval:80, timeout:T.battleStartMax})
+        log("Trận sẵn sàng sau", ((Date.now()-t0b)/1000).toFixed(1)+"s")
+      }
+      await sleep(jitter(T.battleStartExtra))
+      if(paused){
+        setStep("Tạm dừng", "bấm ▶ trên HUD để script đánh trận này")
+        log("Đang TẠM DỪNG → script không đánh trận này. Bấm ▶ trên HUD để tiếp tục.")
+        toast("Script đang TẠM DỪNG, sẽ không tự đánh. Bấm ▶ trên HUD để tiếp tục.")
+        return
+      }
+      setStep("Trong trận")
+      if(pauseAutoFarm){await pauseAutoFarm[0]}
+      if(cancel!==myCancel){return}
+      const s = autoQuests[questKey]
+      if(scenarioSpeed!==100 || !s){return}
+
+      // Quan sát nút kết thúc trận (solo/raid) và bấm Next
+      const attachEndObserver = endEl=>{
+        const observer = new MutationObserver(async ()=>{
+          if(endEl.style.display && scenarioSpeed===100){
+            observer.disconnect()
+            if(pauseAutoFarm){await pauseAutoFarm[0]}
+            if(cancel!==myCancel){return}
+            const nextBtn = endEl.children[0] || endEl.querySelector("button, .btn-usual-ok")
+            if(nextBtn){click(nextBtn)}
+            else{console.warn("[Battle macros] Nút end không có con để click:", endEl)}
+          }
+        })
+        observer.observe(endEl, {attributes:true})
+      }
+      const end = getCommandEnd()
+      if(end){
+        attachEndObserver(end)
+      }else{
+        log("Chưa thấy nút end, sẽ dò mỗi 500ms (raid/sandbox có thể tự chuyển sang trang kết quả).")
+        const pollId = setInterval(()=>{
+          if(cancel!==myCancel){clearInterval(pollId); return}
+          const e2 = getCommandEnd()
+          if(e2){clearInterval(pollId); attachEndObserver(e2)}
+        }, 500)
+      }
+
+      // ===== Kế hoạch theo turn (bảng cài đặt mới) / Tự tối ưu =====
+      let skipToGameAuto = false
+      const plan2 = Array.isArray(s.plan2) ? s.plan2.filter(r=>r && r.actions && r.actions.length) : []
+      const rulesOn = !!s.rulesOn && Array.isArray(s.rules) && s.rules.some(r=>r && r.on)
+      // Full Auto của game tự call mọi summon → nếu party có summon bị cấm thì dùng Tự tối ưu thay (script tự chọn summon)
+      const banSmart = (s.autoGame==="full" || s.autoGame==="semi") && summonBanInParty()
+      if(banSmart){ log("Quick Summon đang đặt là summon bị cấm → không dùng Full Auto của game, dùng Tự tối ưu thay") }
+      if(plan2.length || s.autoGame==="smart" || s.autoGame==="attack" || rulesOn || banSmart){
+        const abort = ()=>cancel!==myCancel || stage.gGameStatus.finish
+        const runOne = async a=>{
+          {
+            const old = [...document.querySelectorAll(".pop-usual, [class*='pop-']")].find(e=>isVisible(e) && !e.matches(".pop-select-member, .pop-summon-detail") && e.querySelector(".btn-usual-ok, .btn-usual-close"))
+            if(old){ click(old.querySelector(".btn-usual-ok, .btn-usual-close")); await sleep(300) }
+          }
+          macros.__bmTmp = {name:"(kế hoạch)", speed:"faster", actions:[a]}
+          try{
+            const r = await Promise.race([playMacro("__bmTmp").then(()=>"ok"), sleep(10000).then(()=>"timeout")])
+            if(r==="timeout"){ log("Hành động quá 10 giây, bỏ qua:", JSON.stringify(a)) }
+          }finally{ delete macros.__bmTmp }
+          const pop = document.querySelector(".pop-select-member")   // skill cần chọn mục tiêu → chọn người đầu tiên
+          if(pop && isVisible(pop)){ const c = [...pop.querySelectorAll(".btn-command-character")].find(isVisible); if(c){ click(c); await sleep(300) } }
+          // popup lạ (vd "Snakeflame Authority lvl is too low to use this skill") → bấm OK, báo lại cho người gọi
+          const findStray = ()=>[...document.querySelectorAll(".pop-usual, [class*='pop-']")].find(e=>isVisible(e) && !e.matches(".pop-select-member, .pop-summon-detail") && e.querySelector(".btn-usual-ok, .btn-usual-close"))
+          const stray = a.type==="skill" ? await waitFor(findStray, {interval:50, timeout:700}) : findStray()
+          if(stray){
+            const text = (stray.innerText || "").replace(/\s+/g, " ").trim().slice(0, 100)
+            click(stray.querySelector(".btn-usual-ok, .btn-usual-close"))
+            await sleep(300)
+            // Lockout của máy chủ ("Waiting for last turn to be processed") không phải lỗi của skill
+            if(LOCKOUT_RE.test(text)){ log("Lockout: máy chủ còn xử lý turn trước → chờ"); return {lockout:true} }
+            log("Đóng popup:", text)
+            return {popup:text}
+          }
+          return {}
+        }
+        // Gom ougi để Chain Burst: 2 CA = +25%, 3 CA = +33%, 4 CA trở lên = +50% tổng sát thương CA
+        let heldCa = 0; let caDiag = false
+        const setCaLock = async lock=>{
+          const btn = document.querySelector(".btn-lock")
+          if(!btn){return}
+          const isLocked = btn.classList.contains("lock1")
+          if(isLocked===lock){return}
+          await runOne({type:"calock", lock: lock ? "true" : "false"})
+        }
+        const planChargeAttack = async ()=>{
+          if(!s.chainBurst){return}   // chỉ đụng tới khóa ougi khi bạn bật "Gom ougi"
+          let party = []
+          try{ party = (stage.pJsnData.player.param || []).slice(0, 4).filter(p=>p && +p.hp>0) }catch(e){}
+          const gauges = party.map(p=>+p.recast).filter(v=>!isNaN(v))
+          if(gauges.length!==party.length || !party.length){
+            if(!caDiag){ caDiag = true; log("Tự tối ưu: không đọc được thanh ougi, bỏ qua gom ougi") }
+            return setCaLock(false)
+          }
+          const ready = gauges.filter(v=>v>=100).length
+          const near = gauges.filter(v=>v>=70 && v<100).length
+          const hold = (s.chainBurst && ready>0 && ready<Math.min(3, gauges.length) && ready+near>=Math.min(3, gauges.length) && heldCa<1)
+          heldCa = hold ? heldCa+1 : 0
+          if(hold){ log("Tự tối ưu: giữ ougi 1 turn để gom Chain Burst (sẵn sàng", ready, "| gần đủ", near+")") }
+          await setCaLock(hold)
+        }
+        // Skill chưa đủ điều kiện (game hiện popup khi bấm): bỏ qua 2 → 4 → 6 turn rồi mới thử lại
+        const blockKey = ()=>currentRaidId() || currentHash()
+        const loadBlocks = ()=>{ const b = GM_getValue("skillBlocks") || {}; return b.key===blockKey() ? b : {key:blockKey(), map:{}} }
+        const blockSkill = (a, turn, text)=>{
+          const b = loadBlocks(); const prev = b.map[a.id] || {fails:0}
+          const fails = prev.fails + 1
+          b.map[a.id] = {fails, untilTurn: turn + Math.min(2*fails, 6)}
+          GM_setValue("skillBlocks", b)
+          log("Tự tối ưu: \""+a.name+"\" chưa đủ điều kiện ("+text.slice(0,60)+") → bỏ qua tới turn", b.map[a.id].untilTurn)
+        }
+        const smartTurn = async opt=>{
+          const low = partyLowHp()
+          const turnNow = +stage.pJsnData.turn || 0
+          const blocks = loadBlocks().map
+          // Thứ tự theo công thức: ATK buff (nhân theo nhóm) → DEF down/debuff (giảm DEF địch, tối đa -50%)
+          // → summon (sát thương / buff của summon cũng hưởng buff + debuff) → skill sát thương → ougi + Attack
+          const order = {buff:0, debuff:1, other:2, damage:4, heal:5}
+          const abs = listAbilities().map(a=>Object.assign(a, {avail:abilityAvailable(a.el), kind:abilityKind(a.el)}))
+          if(!smartDiagDone){
+            smartDiagDone = true
+            log("Tự tối ưu: skill đọc được:", abs.map(a=>`${a.charName}/${a.name}: ${a.kind}${a.avail ? "" : " (đang hồi)"}`))
+            const h = abs[0]?.el?.parentElement?.outerHTML
+            if(h){ log("Tự tối ưu: HTML skill mẫu:", h.replace(/\s+/g, " ").slice(0, 300)) }
+          }
+          // Khi đang bật luật dùng Delay / Dispel: Tự tối ưu KHÔNG được xài mấy skill đó, để dành cho lúc luật cần
+          const reserved = new Set((s.rulesOn && Array.isArray(s.rules) ? s.rules : []).filter(r=>r && r.on && /^role:(delay|dispel)$/.test(r.act || "")).map(r=>r.act.slice(5)))
+          const isReserved = a=>reserved.size && abilityRoles(a).some(x=>reserved.has(x))
+          const use = abs.filter(a=>a.avail && (a.kind!=="heal" || low) && !(blocks[a.id]?.untilTurn > turnNow) && !isReserved(a)).sort((x,y)=>order[x.kind]-order[y.kind])
+          if(reserved.size){ const kept = abs.filter(a=>a.avail && isReserved(a)); if(kept.length){ log("Tự tối ưu: giữ lại cho luật:", kept.map(a=>a.name)) } }
+          const skipped = abs.filter(a=>a.avail && blocks[a.id]?.untilTurn > turnNow)
+          if(skipped.length){ log("Tự tối ưu: đang chờ điều kiện:", skipped.map(a=>a.name+" (tới turn "+blocks[a.id].untilTurn+")")) }
+          let used = 0; let summoned = ""
+          const callSummon = async ()=>{
+            // Summon: ưu tiên summon bạn bè (thường là summon sát thương / buff mạnh nhất), mỗi turn gọi 1 cái
+            const sums = listSummonsReady().sort((x,y)=>(y.summon==="support")-(x.summon==="support"))
+            if(sums.length && !abort()){ await runOne({type:"summon", summon:sums[0].summon}); summoned = sums[0].name }
+          }
+          let summonDone = false
+          for(const a of use){
+            if(abort()){return}
+            try{
+              if(!summonDone && order[a.kind]>=order.damage){ summonDone = true; await callSummon() }
+              if(!abilityAvailable(a.el)){continue}
+              let r = await runOne({type:"skill", ability:a.id})
+              // Lockout: chờ hết rồi bấm lại đúng skill đó (tối đa ~15 giây)
+              for(let k=0; r?.lockout && k<15 && !abort(); k++){
+                setStep("Trong trận", "Chờ máy chủ xử lý turn trước (lockout)")
+                await waitLockoutEnd(1500)
+                r = await runOne({type:"skill", ability:a.id})
+              }
+              if(r?.popup){ blockSkill(a, turnNow, r.popup); continue }
+              used++
+            }catch(err){ log("Tự tối ưu: lỗi khi dùng", a.charName+"/"+a.name, "→ bỏ qua:", String(err).slice(0,120)) }
+          }
+          try{ if(!summonDone){ await callSummon() } }catch(err){ log("Tự tối ưu: lỗi khi gọi summon:", String(err).slice(0,120)) }
+          try{ if(!abort() && !opt?.noHold){ await planChargeAttack() } }catch(err){ log("Tự tối ưu: lỗi khóa ougi:", String(err).slice(0,120)) }
+          log("Tự tối ưu: dùng", used, "skill", summoned ? "+ summon "+summoned : "")
+        }
+        // ===== Luật theo điều kiện: mỗi turn xét từ trên xuống, khớp thì làm =====
+        const loadFired = ()=>{ const f = GM_getValue("ruleFired") || {}; return f.key===blockKey() ? f : {key:blockKey(), once:{}, last:{}} }
+        const useRole = async role=>{
+          const turnNow = +stage.pJsnData.turn || 0
+          const blocks = loadBlocks().map
+          const cands = listAbilities().filter(a=>abilityRoles(a).includes(role) && abilityAvailable(a.el) && !(blocks[a.id]?.untilTurn > turnNow))
+          for(const a of cands){
+            if(abort()){return false}
+            const r = await runOne({type:"skill", ability:a.id})
+            if(r?.popup){ blockSkill(a, turnNow, r.popup); continue }
+            log("Luật: dùng", ROLE_LABEL[role] || role, "→", a.charName+"/"+a.name)
+            return true
+          }
+          if(role==="heal" && !abort()){ if(await useHealItem()){ return true } }
+          // Không còn skill: thử summon có hiệu ứng đó (theo gbf.wiki)
+          const sm = listSummonsReady().find(x=>(SUMMON_ROLES[String(x.summon)] || []).includes(role))
+          if(sm && !abort()){
+            await runOne({type:"summon", summon:sm.summon})
+            log("Luật: dùng summon", sm.name, "cho", ROLE_LABEL[role] || role)
+            return true
+          }
+          return false
+        }
+        // Dùng thuốc ở nút "Heal" của trận: nhiều người thấp máu → Blue Potion (hồi cả đội), 1 người → Green Potion
+        const useHealItem = ()=>useHealPotion(55)
+        // Bấm thanh Fated Chain khi đầy 100%; nếu game hỏi xác nhận thì bấm OK
+        const useFC = async ()=>{
+          const fc = readFC()
+          const g = document.querySelector("#prt-cb-gauge, .btn-cb-gauge")
+          if(!g || fc==null){ log("FC: không thấy thanh Fated Chain"); return false }
+          if(fc < 100){ log("FC: thanh mới", fc+"%", "→ chưa dùng được"); return false }
+          click(g)
+          log("FC: bấm Fated Chain ("+fc+"%)")
+          await sleep(700)
+          const pop = [...document.querySelectorAll(".pop-usual, [class*='pop-']")].find(e=>isVisible(e) && e.querySelector(".btn-usual-ok"))
+          if(pop){ log("FC: popup →", (pop.textContent || "").trim().replace(/\s+/g, " ").slice(0, 80)); click(pop.querySelector(".btn-usual-ok")); await sleep(500) }
+          // chờ hiệu ứng FC chạy xong (thanh tụt khỏi 100%)
+          for(let i=0; i<40 && !abort(); i++){ await sleep(250); const now = readFC(); if(now!=null && now < 100){ break } }
+          await sleep(800)
+          const after = readFC()
+          if(after!=null && after >= 100){ log("FC: bấm rồi mà thanh vẫn đầy → có thể chưa kích hoạt"); return false }
+          return true
+        }
+        const runRules = async (turn, st)=>{
+          const out = {replace:false, stop:false}
+          const f = loadFired()
+          const doneActs = new Set()   // cùng 1 hành động chỉ làm 1 lần mỗi turn (luật theo omen + luật theo lịch turn trùng nhau)
+          for(const r of s.rules){
+            if(abort()){break}
+            if(!r || !r.on || !r.act){continue}
+            if(doneActs.has(r.act) && r.act!=="hold"){continue}
+            if(r.once && f.once[r.id]){continue}
+            if(+r.cd>0 && f.last[r.id]!=null && turn - f.last[r.id] <= +r.cd){continue}
+            if(!evalCond(r.c1, st, turn) || (r.c2 && r.c2.t && !evalCond(r.c2, st, turn))){continue}
+            const nm = r.name || (condLabel(r.c1)+(r.c2?.t ? " + "+condLabel(r.c2) : ""))
+            log("Luật khớp:", nm, "→", r.act)
+            setStep("Trong trận", "Turn "+turn+": "+nm.slice(0, 40))
+            const kind = r.act.split(":")[0]; const arg = r.act.slice(r.act.indexOf(":")+1)
+            let ok = true
+            try{
+              if(kind==="role"){ ok = await useRole(arg) }
+              else if(r.act==="burst"){ await setCaLock(false); await smartTurn({noHold:true}); await setCaLock(false) }
+              else if(r.act==="smart"){ await smartTurn() }
+              else if(r.act==="ca:on"){ await setCaLock(false) }
+              else if(r.act==="ca:off"){ await setCaLock(true) }
+              else if(r.act==="attack"){ /* không làm gì thêm, chỉ Attack */ }
+              else if(r.act==="hold"){ await setCaLock(true) }
+              else if(r.act==="fc"){ ok = await useFC() }
+              else if(r.act==="pause"){ out.stop = true; halt("Luật: "+nm); return out }
+              else if(kind==="skill"){ const res = await runOne({type:"skill", ability:arg}); ok = !res?.popup }
+              else if(kind==="summon"){ const sm = listAllSummons().find(x=>String(x.summon)===arg); await runOne({type:"summon", summon: sm ? sm.summon : arg}) }
+              else if(kind==="macro"){ if(macros[+arg]){ await playMacro(+arg) }else{ ok = false } }
+            }catch(err){ log("Luật lỗi:", String(err).slice(0, 120)); ok = false }
+            if(!ok){
+              log("Luật: không làm được", r.act, "(không có skill phù hợp đang sẵn sàng)")
+              if(r.orPause){ out.stop = true; halt("Luật \""+nm+"\": không còn "+(ROLE_LABEL[arg] || r.act)+" sẵn sàng"); return out }
+              continue
+            }
+            doneActs.add(r.act)
+            f.once[r.id] = true; f.last[r.id] = turn
+            try{ GM_setValue("ruleFired", f) }catch(e){}
+            if(r.replace){ out.replace = true }
+          }
+          return out
+        }
+        const runRow = async acts=>{
+          for(const a of acts){
+            if(abort()){return}
+            try{ if(a.type==="smart"){ await smartTurn() }else{ await runOne(a) } }
+            catch(err){ log("Kế hoạch: lỗi ở hành động", JSON.stringify(a), "→ bỏ qua:", String(err).slice(0,120)) }
+          }
+        }
+        const resolvePlan2 = t=>plan2.find(r=>+r.turn===t && !r.from) || plan2.filter(r=>r.from && +r.turn<=t).sort((a,b)=>b.turn-a.turn)[0]
+        const startTurn = +stage.pJsnData.turn || 1
+        let n = 0
+        while(!abort()){
+          if(pauseAutoFarm){await pauseAutoFarm[0]}
+          const atk = await waitFor(()=>{
+            const b = getAttackBtn()
+            return b && b.classList.contains("display-on") ? b : null
+          }, {abort})
+          if(!atk){break}
+          const turn = +stage.pJsnData.turn || startTurn + n
+          n++
+          markProgress()
+          const row = resolvePlan2(turn)
+          let st = null; try{ st = trackTurn(turn) }catch(err){ log("Không đọc được trạng thái boss:", String(err).slice(0, 120)) }
+          let replaced = false
+          { const pc = getPotionCfg(); if(pc.on && !abort()){ try{ await useHealPotion(+pc.below) }catch(err){ log("Thuốc: lỗi", String(err).slice(0, 120)) } } }
+          if(rulesOn && st){
+            try{ const rr = await runRules(turn, st); if(rr.stop){break}; replaced = rr.replace }
+            catch(err){ log("Turn", turn, ": lỗi khi xét luật → vẫn đánh tiếp:", String(err).slice(0, 120)) }
+            if(abort()){break}
+          }
+          if(replaced){
+            log("Turn", turn, ": luật đã thay kế hoạch turn này")
+          }else if(row){
+            log("Turn", turn, "→ kế hoạch", row.actions.length, "hành động")
+            setStep("Trong trận", "Turn "+turn+": theo kế hoạch")
+            try{ await runRow(row.actions) }catch(err){ log("Turn", turn, ": lỗi khi chạy kế hoạch → vẫn Attack:", String(err).slice(0,120)) }
+          }else if(s.autoGame==="smart"){
+            setStep("Trong trận", "Turn "+turn+": tự tối ưu")
+            try{ await smartTurn() }catch(err){ log("Turn", turn, ": lỗi tự tối ưu → vẫn Attack:", String(err).slice(0,120)) }
+          }else if((s.autoGame==="full" || s.autoGame==="semi") && (rulesOn || banSmart)){
+            // Auto của game không cho chèn luật → dùng Tự tối ưu thay
+            setStep("Trong trận", "Turn "+turn+": tự tối ưu (đang bật luật)")
+            try{ await smartTurn() }catch(err){ log("Turn", turn, ": lỗi tự tối ưu → vẫn Attack:", String(err).slice(0,120)) }
+          }else if((s.autoGame==="full" || s.autoGame==="semi") && !plan2.some(r=>+r.turn>turn)){
+            log("Turn", turn, ": hết kế hoạch → bật", s.autoGame, "auto của game")
+            skipToGameAuto = true
+            break
+          }
+          if(abort()){break}
+          const b2 = getAttackBtn()
+          if(b2 && b2.classList.contains("display-on")){
+            const p = waitingForSkillEnd[0]
+            click(b2)
+            // Nếu bấm Attack đúng lúc lockout: đóng popup, chờ hết lockout rồi vòng lặp bấm lại
+            let done = false
+            const watchLock = (async ()=>{
+              for(let i=0; i<100 && !done; i++){
+                await sleep(150)
+                const pop = [...document.querySelectorAll(".pop-usual, [class*='pop-']")].find(e=>isVisible(e) && LOCKOUT_RE.test(e.innerText || "") && e.querySelector(".btn-usual-ok, .btn-usual-close"))
+                if(pop){ click(pop.querySelector(".btn-usual-ok, .btn-usual-close")); return "lock" }
+              }
+              return "slow"
+            })()
+            const r = await Promise.race([p.then(()=>"ok"), watchLock])
+            done = true
+            if(r==="lock"){
+              paceBump = Math.min(0.5, (paceBump || 0) + 0.15)
+              lockoutCount++; try{ paceFeedback(true) }catch(e){}
+              log("Lockout khi bấm Attack (lần "+lockoutCount+" từ lúc tải trang) → chờ rồi bấm lại (tạm chậm lại +"+Math.round(paceBump*100)+"%)")
+              await waitLockoutEnd(1500); continue
+            }
+            paceBump = Math.max(0, (paceBump || 0) - 0.05)
+            try{ paceFeedback(false) }catch(e){}
+          }
+          await sleep(100)
+        }
+        if(!skipToGameAuto){return}
+      }
+
+      if(s.macro!==undefined && s.macro!=="" && !skipToGameAuto && macros[s.macro]){
+        await playMacro(s.macro)
+        await sleep(200)
+        if(cancel!==myCancel){return}
+      }
+      if(s.autoGame){
+        if(checkHardStop()){return}
+        view.battleAutoType = s.autoGame==="full" ? 2 : 1
+        if(s.autoGame==="semi"){
+          const atk = getAttackBtn()
+          if(atk){click(atk)}
+          await sleep(500)
+          if(cancel!==myCancel || checkHardStop()){return}
+          view._showAutoButton()
+        }
+        stage.gGameStatus.enable_auto_button = true
+        const button = getAutoBtn()
+        gameAutoRun = cancel; gameAutoHash = currentHash()
+        if(button){
+          button.style.display = "block"
+          click(button)
+        }else{
+          console.warn("[Battle macros] Không tìm thấy .btn-auto")
+        }
+      }else{
+        autoFarming = false
+        document.querySelector("#macros-list").style.display = null
+        document.querySelector("#pause-auto-farm").style.display = "none"
+      }
+    }, 10)
+  }
+}
+
+setTimeout(()=>{ try{ offerRestore() }catch(e){ console.error(e) } }, 2500)
+window.addEventListener("hashchange", onPage)
+queueMicrotask(onPage)
+// Trang chọn summon của Sandbox có thể render muộn hơn hashchange → thử lại định kỳ khi đang auto farm
+
+/* ===================== QUÉT PARTY / KHO ĐỒ (để phân tích, gợi ý nâng cấp) ===================== */
+// Khi bật quét: mỗi màn bạn mở (Party, danh sách vũ khí / summon / nhân vật...) mà game tải dữ liệu JSON
+// thì script lưu lại. Sau đó "Xuất file" để gửi đi phân tích. Không lưu gì khi đang tắt quét.
+const SCAN_URL_RE = /(party|deck|weapon|summon|npc|character|archive|list|container|profile|status|evolution|item|class|job)/i
+const SCAN_SKIP_RE = /(multiraid|\/raid\/|battle|\/rest\/ob|chat|assist|ability_result|summon_result|normal_attack|attack_result|tutorial|notice|banner|announce|gacha)/i
+let scanHooked = false
+const scanState = ()=>GM_getValue("scanState") || {on:false, count:0, bytes:0}
+const installScanHook = ()=>{
+  if(scanHooked || typeof $==="undefined" || !$.fn){return}
+  scanHooked = true
+  $(document).ajaxSuccess((ev, xhr, opts)=>{
+    if(checkHardStop()){return}
+    try{
+      const st = scanState(); if(!st.on){return}
+      const url = String(opts?.url || "")
+      const path = url.split("?")[0].replace(/^https?:\/\/[^/]+/, "")
+      if(!SCAN_URL_RE.test(path) || SCAN_SKIP_RE.test(path)){return}
+      const key = path+" @ "+currentHash()   // party từng element có thể cùng địa chỉ → tách theo trang đang mở
+      let data = xhr.responseJSON
+      if(data===undefined){ try{ data = JSON.parse(xhr.responseText) }catch(e){ return } }
+      const txt = JSON.stringify(data)
+      if(!txt || txt.length < 50){return}
+      const store = GM_getValue("scanData") || {}
+      const prevLen = store[key] ? JSON.stringify(store[key].data).length : 0
+      if((st.bytes||0) - prevLen + txt.length > 25e6){ log("Quét: đã đầy 25MB, bỏ qua", key); return }
+      store[key] = {t:Date.now(), hash:currentHash(), data}
+      GM_setValue("scanData", store)
+      st.count = Object.keys(store).length; st.bytes = (st.bytes||0) - prevLen + txt.length
+      GM_setValue("scanState", st)
+      log("Quét: đã lưu", key, Math.round(txt.length/1024)+"KB")
+      toast("📥 Đã lưu "+path.split("/").filter(Boolean).slice(-3).join("/")+" · "+st.count+" mục")
+    }catch(e){}
+  })
+}
+// ===== Chế độ Unite and Fight (bật/tắt riêng) =====
+// Bật: Finder nhận Pending sau MỖI raid (UnF cấm vào trận khi còn ≥1 Pending), nhịp riêng, đếm honor + số trận, dừng khi đủ mục tiêu.
+const UNF_DEFAULT = {on:false, targetHonor:0, targetBattles:0, pace:0.75, honor:0, battles:0, startedAt:0}
+const getUnf = ()=>Object.assign({}, UNF_DEFAULT, GM_getValue("unf") || {})
+const saveUnf = u=>GM_setValue("unf", u)
+const unfOn = ()=>!!getUnf().on
+// Nhịp mỗi turn theo chế độ farm (1 = bình thường, 0.75 = nhanh, 0.5 = rất nhanh)
+// 0 = Tự động: bắt đầu nhanh, bị lockout thì lùi lại và nhớ, lâu không lockout thì thử nhanh hơn
+const PACE_LEVELS = [[1, "Bình thường"], [0.75, "Nhanh"], [0.5, "Rất nhanh"], [0, "Tự động"]]
+const PACE_OPTS = PACE_LEVELS.map(([v, t])=>`<option value="${v}">${t}</option>`).join("")
+const modeKey = ()=>{
+  const mode = farmMode()
+  if(mode==="SANDBOX" || mode==="ARCARUM"){return "sandbox"}
+  if(unfOn()){return "unf"}
+  return mode==="FINDER" ? "finder" : "quest"
+}
+// Cài đặt người dùng chọn (có thể là 0 = tự động)
+const paceSetting = k=>{
+  if(k==="unf"){ const p = getUnf().pace; return p===0 ? 0 : (+p>0 ? +p : 0.75) }
+  const p = (GM_getValue("paceByMode") || {})[k]
+  if(p===0){return 0}
+  if(p>0){return p}
+  const g = +GM_getValue("paceFactor"); return g>0 ? g : 1
+}
+const AUTO_MIN = 0.4, AUTO_MAX = 1, AUTO_START = 0.5
+const autoPace = k=>{ const v = (GM_getValue("paceAuto") || {})[k]?.f; return v>0 ? v : AUTO_START }
+// Nhịp thực tế đang dùng
+const paceOf = k=>{ const p = paceSetting(k); return p===0 ? autoPace(k) : p }
+// Báo kết quả 1 lượt cho chế độ Tự động
+const paceFeedback = locked=>{
+  const k = modeKey()
+  if(paceSetting(k)!==0){return}
+  const m = GM_getValue("paceAuto") || {}
+  const a = m[k] || {f:AUTO_START, ok:0, locks:0}
+  if(locked){
+    a.f = Math.min(AUTO_MAX, +(a.f+0.1).toFixed(2)); a.ok = 0; a.locks = (a.locks || 0)+1
+    log("Nhịp tự động ("+k+"): bị lockout → chậm lại còn", Math.round(100/a.f)+"% tốc độ tối đa")
+  }else{
+    a.ok = (a.ok || 0)+1
+    if(a.ok >= 15 && a.f > AUTO_MIN){ a.f = Math.max(AUTO_MIN, +(a.f-0.05).toFixed(2)); a.ok = 0; log("Nhịp tự động ("+k+"): 15 lượt không lockout → thử nhanh hơn") }
+  }
+  m[k] = a; GM_setValue("paceAuto", m)
+}
+const paceLabel = p=>(PACE_LEVELS.find(x=>x[0]===p) || [p, Math.round(p*100)+"%"])[1]
+// ===== 🩺 Tự kiểm tra: chỉ ĐỌC trang, không bấm gì =====
+const runSelfCheck = async ()=>{
+  const R = []   // [mức, nhóm, nội dung]  mức: ok | warn | bad | info
+  const add = (lv, g, t)=>R.push([lv, g, t])
+  const h = currentHash()
+  const viewport311=viewportCore311()
+  add("info","Giao diện","Vùng nhìn thấy "+Math.round(viewport311.width)+" × "+Math.round(viewport311.height)+" CSS px · "+(viewport311.available?"VisualViewport":"kích thước cửa sổ"))
+  // 1) Lưu cài đặt
+  try{ GM_setValue("__selfcheck", Date.now()); add(GM_getValue("__selfcheck") ? "ok" : "bad", "Lưu trữ", GM_getValue("__selfcheck") ? "Lưu / đọc cài đặt được" : "Không lưu được cài đặt") }catch(e){ add("bad", "Lưu trữ", "Lỗi: "+e) }
+  // 2) Chạy nền
+  if(!keepBackground){ add("warn", "Chạy nền", "Đang TẮT (tab ẩn có thể bị trình duyệt trì hoãn)") }
+  else{
+    const t0 = __bm.timerTicks; await sleep(1100); const ticks = __bm.timerTicks - t0
+    add(__bm.worker && ticks>5 ? "ok" : "bad", "Chạy nền", __bm.worker ? "Nhịp nền chạy ("+ticks+" nhịp/giây)" : "Không tạo được nhịp nền: "+(__bm.workerError || "?"))
+    add(__bm.gameTimers ? "ok" : "warn", "Chạy nền", __bm.gameTimers ? "Timer của game chạy theo nhịp nền" : "Timer của game chưa được giữ (tab ẩn lâu có thể chậm)")
+    add(__bm.override ? "ok" : "warn", "Chạy nền", __bm.override ? "Game không thấy tab bị ẩn" : "Không che được trạng thái ẩn tab")
+    const au = keepAliveCtx?.state
+    add(au==="running" ? "ok" : "info", "Chạy nền", au==="running" ? "Âm thanh giữ tab đang chạy" : "Âm thanh giữ tab chưa chạy (bình thường sau reload, cần bấm vào trang 1 lần; timer game vẫn được giữ)")
+  }
+  // 3) Trang hiện tại
+  const page = isBattlePage() ? "trận đấu" : isUnclaimedPage(h) ? "Pending Battles" : /^#quest\/assist/.test(h) ? "Backup Requests" : CFG.resultHashRe.test(h) ? "kết quả" : CFG.anySupporterHashRe.test(h) ? "chọn summon" : "khác"
+  add("info", "Trang", "Đang ở trang "+page+" ("+h+")")
+  if(isBattlePage()){
+    let st = null; try{ st = readBossState() }catch(e){}
+    add(st?.main?.hpPct!=null ? "ok" : "bad", "Trận", st?.main ? "Đọc boss: "+(st.main.name || "?")+" · HP "+Math.round(st.main.hpPct)+"% · diamond "+(st.main.dia ?? "?")+"/"+(st.main.diaMax ?? "?") : "Không đọc được dữ liệu boss")
+    add(st?.party?.length ? "ok" : "warn", "Trận", st?.party?.length ? "Máu party: "+st.party.map(p=>(p.name || "?")+" "+(p.hpPct!=null ? Math.round(p.hpPct)+"%" : "?")).join(", ") : "Không đọc được máu party")
+    let ab = []; try{ ab = listAbilities() }catch(e){}
+    add(ab.length ? "ok" : "bad", "Trận", "Đọc được "+ab.length+" skill")
+    let sm = []; try{ sm = listSummonsReady() }catch(e){}
+    add("info", "Trận", "Summon sẵn sàng: "+(sm.map(x=>x.name).join(", ") || "không có"))
+    add(getAttackBtn() ? "ok" : "warn", "Trận", getAttackBtn() ? "Thấy nút Attack" : "Không thấy nút Attack (có thể đang chạy lượt)")
+    const fc = readFC(); add(fc!=null ? "ok" : "info", "Trận", fc!=null ? "Thanh Fated Chain: "+fc+"%" : "Trận này không có thanh Fated Chain")
+    if(finderActive()){ const r = readMyHonor(); add(r?.honor!=null ? "ok" : "warn", "Trận", r?.honor!=null ? "Honor của bạn: "+fmtNum(r.honor)+" (tìm theo "+r.how+")" : "Không tìm được dòng honor của bạn (kiểm tra ô Tên nhân vật ở tab Finder)") }
+  }
+  if(/^#quest\/assist/.test(h) && !isUnclaimedPage(h)){
+    add(finderContentShown() ? "ok" : "warn", "Finder", finderContentShown() ? "Đang ở tab Finder (thấy 4 ô boss)" : "Chưa ở tab Finder (đang ở Recent?)")
+    const m = slotNames()
+    for(let i=1; i<=4; i++){
+      const slot = document.querySelector(`.btn-search-switch.slot${i}`)
+      if(!slot){ if(i===1){ add("bad", "Finder", "Không thấy 4 ô boss") } continue }
+      add(slotEmpty(i) ? "info" : m[i]?.name ? "ok" : "warn", "Finder", "Ô "+["1st","2nd","3rd","4th"][i-1]+": "+(slotEmpty(i) ? "trống (Not Set)" : m[i]?.name || "chưa biết tên — bấm vào ô 1 lần"))
+    }
+    const cards = findRaidCards()
+    add(cards.length ? "ok" : "info", "Finder", "Danh sách hiện "+cards.length+" raid"+(cards[0] ? " · ví dụ: "+cards[0].name+" HP "+(cards[0].hp!=null ? Math.round(cards[0].hp)+"%" : "?")+" "+cards[0].players+"/"+cards[0].maxPlayers : ""))
+    if(cards.length && cards.some(c=>c.hp==null)){ add("warn", "Finder", "Có raid không đọc được HP → lọc HP có thể sai") }
+    const bp = readBP(); add(bp!=null ? "ok" : "info", "Finder", bp!=null ? "BP hiện có: "+bp : "Không thấy ô BP")
+  }
+  if(CFG.resultHashRe.test(h)){
+    const pa = [...document.querySelectorAll(".btn-retry, [data-buton-name='Play Again']")].filter(isVisible)
+    add("info", "Kết quả", pa.length ? "Thấy nút Play Again ("+pa.length+")" : "Không có nút Play Again (bình thường với raid / quest có trang chọn summon)")
+    add("info", "Kết quả", "Ô đồ rơi đọc được: "+document.querySelectorAll(".lis-treasure.btn-treasure-item").length)
+  }
+  // 4) Cài đặt
+  const fz = getFinder()
+  if(fz.active){ add(/^#quest\/assist/.test(fz.url) && fz.url!=="#quest/assist/event" ? "ok" : "warn", "Cài đặt", "Finder đang bật · trang "+fz.url+" · ô "+(fz.finderSlot || "giữ nguyên")+(fz.nameFilter ? " · lọc tên \""+fz.nameFilter+"\"" : "")) }
+  if(fz.active && !(fz.perRaidHonor>0)){ add("info", "Cài đặt", "Finder: chưa đặt honor mỗi raid → đánh tới khi raid kết thúc") }
+  if(fz.active && !String(fz.myName || "").trim()){ add("warn", "Cài đặt", "Finder: chưa nhập tên nhân vật → đọc honor có thể sai") }
+  add("info", "Cài đặt", "Chế độ: "+(farmMode() || "không farm")+(unfOn() ? " · UnF BẬT" : "")+" · nhịp: "+["quest", "sandbox", "finder"].map(k=>k+" "+paceLabel(paceSetting(k))).join(", "))
+  { const pc = getPotionCfg(); add(pc.on && (pc.green || pc.blue || pc.elixir) ? "info" : "warn", "Cài đặt", "Tự uống thuốc: "+(pc.on ? "bật, dưới "+pc.below+"% · được dùng: "+(["green","blue","elixir"].filter(k=>pc[k]).map(k=>({green:"Green",blue:"Blue",elixir:"Full Elixir"})[k]).join(", ") || "KHÔNG loại nào") : "tắt")) }
+  add("info", "Cài đặt", "Reload sau Attack: "+(reloadOnAttack ? "bật" : "tắt")+" · Summon cấm: "+(summonBanList().join(", ") || "không")+" · Vật phẩm cần farm: "+lootProgressText())
+  const n = notifyCfg(); add(n.discord || (n.tgToken && n.tgChat) ? "ok" : "info", "Cài đặt", n.discord || n.tgToken ? "Đã cài thông báo Discord / Telegram" : "Chưa cài thông báo từ xa")
+  if(unfOn() && fz.active===false && !farmingQuest){ add("info", "Cài đặt", "UnF đang bật nhưng chưa farm gì") }
+  if(__bmHardStopReason){ add("warn", "Trạng thái", hardStopTitle()+". "+hardStopHint()) }
+  else if(halted){ add("warn", "Trạng thái", "Script đang DỪNG do lỗi trước đó — bấm ▶ để chạy tiếp") }
+  if(paused){ add("info", "Trạng thái", "Đang tạm dừng") }
+  // Ghi log + hiện bảng
+  const icon = {ok:"✅", warn:"⚠️", bad:"❌", info:"ℹ️"}
+  log("🩺 Tự kiểm tra:\n"+R.map(([lv, g, t])=>icon[lv]+" ["+g+"] "+t).join("\n"))
+  document.querySelector("#bm-check")?.remove()
+  const box = document.createElement("div")
+  box.id = "bm-check"
+  box.style.cssText = "position:fixed;inset:0;z-index:2147483600;background:#0009;display:flex;align-items:center;justify-content:center;font:13px/1.45 'Segoe UI',Tahoma,Arial,sans-serif"
+  const bad = R.filter(r=>r[0]==="bad").length, warn = R.filter(r=>r[0]==="warn").length
+  box.innerHTML = `<div style="width:min(440px,94vw);max-height:86vh;overflow:auto;background:#101827;color:#e6ebf5;border:1px solid #d4a017;border-radius:12px;box-shadow:0 8px 30px #000a">
+    <div style="padding:10px 14px;background:linear-gradient(#2c6e8f,#1b4660);border-radius:12px 12px 0 0;font-weight:700;display:flex;justify-content:space-between;align-items:center">
+      <span>🩺 Tự kiểm tra — ${bad ? bad+" lỗi" : "không có lỗi"}${warn ? ", "+warn+" cần xem" : ""}</span>
+      <button data-x="close" style="background:#b33;color:#fff;border:0;border-radius:50%;width:26px;height:26px;cursor:pointer">✕</button></div>
+    <div style="padding:8px 14px 12px">${R.map(([lv, g, t])=>`<div style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #ffffff14"><span>${icon[lv]}</span><span><b style="color:#e9c46a">${g}</b> · ${String(t).replace(/</g, "&lt;")}</span></div>`).join("")}
+      <div style="margin-top:10px;color:#9fb0c8;font-size:12px">Đã ghi vào log. Có ❌ / ⚠️ thì bấm 📋 gửi log cho Claude. Kiểm tra theo trang đang mở: mở trận đấu, trang Finder… rồi bấm lại để kiểm tra phần đó.</div>
+    </div></div>`
+  box.addEventListener("click", ev=>{ if(ev.target===box || ev.target.closest('[data-x="close"]')){ box.remove() } })
+  document.dispatchEvent(new CustomEvent("kenrori:assistant:close",{detail:"game"}))
+  setSurface31("game")
+  document.body.appendChild(box)
+  syncCoreViewport311()
+}
+// 📸 Chụp cấu trúc màn hình hiện tại (để Claude sửa công cụ chính xác). KHÔNG lấy cookie / token / ID người dùng.
+const SNAP_SECRET_RE = /user_?id|viewer|token|session|cookie|password|passwd|mail|uid$|^uid|access|secret|auth|sign/i
+const snapRedact = (k, v)=>SNAP_SECRET_RE.test(String(k)) ? "[ẩn]" : v
+const snapSchema = (o, d = 0, maxD = 5)=>{
+  if(o===null || o===undefined){return o}
+  if(typeof o==="string"){ return o.length>80 ? o.slice(0, 80)+"…" : o }
+  if(typeof o!=="object"){return o}
+  if(d>=maxD){ return Array.isArray(o) ? `[mảng ${o.length}]` : `{${Object.keys(o).slice(0, 25).join(",")}}` }
+  if(Array.isArray(o)){ return o.length ? [snapSchema(o[0], d+1, maxD), ...(o.length>1 ? [`… tổng ${o.length} phần tử`] : [])] : [] }
+  const out = {}
+  for(const k of Object.keys(o).slice(0, 80)){ out[k] = SNAP_SECRET_RE.test(k) ? "[ẩn]" : snapSchema(o[k], d+1, maxD) }
+  return out
+}
+const snapshotDom = ()=>{
+  const lines = []
+  const KEEP_ATTR = /^(id|class|alt|title|name|type|value|data-.*|ability-.*|summon-.*|pos|href)$/i
+  const walk = (el, depth)=>{
+    if(lines.length>2500 || !el || el.nodeType!==1){return}
+    if(el.id==="bm-hud" || el.id==="bm-set-wrap" || /^(SCRIPT|STYLE|NOSCRIPT|SVG|PATH|CANVAS|LINK|META)$/i.test(el.tagName)){return}
+    const r = el.getBoundingClientRect()
+    const vis = r.width>0 && r.height>0
+    if(vis){
+      const attrs = [...el.attributes].filter(a=>KEEP_ATTR.test(a.name) && a.name!=="class").map(a=>{
+        let v = a.value; if(SNAP_SECRET_RE.test(a.name)){ v = "[ẩn]" }
+        if(a.name==="href"){ v = v.replace(/\?.*$/, "") }
+        return a.name+'="'+String(v).slice(0, 60)+'"'
+      })
+      const own = [...el.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join(" ").replace(/\s+/g, " ").trim().slice(0, 60)
+      let bg = ""; try{ const b = getComputedStyle(el).backgroundImage; if(b && b!=="none"){ bg = " bg="+(b.match(/[^/"()]+\.(png|jpg|gif|webp)/i) || [""])[0] } }catch(e){}
+      lines.push("  ".repeat(Math.min(depth, 30))+el.tagName.toLowerCase()+(el.className && typeof el.className==="string" ? "."+el.className.trim().split(/\s+/).join(".") : "")
+        +(attrs.length ? " ["+attrs.join(" ")+"]" : "")+` @${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}x${Math.round(r.height)}`+bg+(own ? ' "'+own+'"' : ""))
+    }
+    for(const c of el.children){ walk(c, vis ? depth+1 : depth) }
+  }
+  walk(document.body, 0)
+  return lines
+}
+const takeSnapshot = ()=>{
+  try{
+    const parts = []
+    parts.push("=== Battle macros — chụp màn hình ===")
+    parts.push("Phiên bản: "+(typeof GM_info!=="undefined" ? GM_info.script.version : "?")+" | lúc: "+new Date().toLocaleString()+" | trang: "+currentHash()+" | cửa sổ "+innerWidth+"x"+innerHeight)
+    const pops = [...document.querySelectorAll("[class*='pop']")].filter(e=>isVisible(e) && !e.closest("#bm-hud, #bm-set-wrap"))
+    if(pops.length){ parts.push("\n=== Popup đang hiện ===\n"+pops.slice(-4).map(e=>String(e.className)+" | "+(e.innerText || "").replace(/\s+/g, " ").trim().slice(0, 300)).join("\n")) }
+    try{ if(typeof stage!=="undefined" && stage?.pJsnData){ parts.push("\n=== Dữ liệu trận (stage.pJsnData, chỉ cấu trúc + mẫu) ===\n"+JSON.stringify(snapSchema(stage.pJsnData, 0, 7), snapRedact, 1)) } }catch(e){}
+    try{ if(typeof stage!=="undefined" && stage?.gGameStatus){ parts.push("\n=== stage.gGameStatus (cấu trúc) ===\n"+JSON.stringify(snapSchema(stage.gGameStatus, 0, 3), snapRedact, 1)) } }catch(e){}
+    try{ if(lastResultJson){ parts.push("\n=== JSON kết quả gần nhất ("+String(lastResultJson.url).split("?")[0]+") ===\n"+JSON.stringify(snapSchema(lastResultJson.data, 0, 7), snapRedact, 1)) } }catch(e){}
+    try{ if(lastTurnResp){ let j = null; try{ j = JSON.parse(lastTurnResp.txt) }catch(e){}; if(j){ parts.push("\n=== Response trận gần nhất ("+String(lastTurnResp.url).split("?")[0]+") ===\n"+JSON.stringify(snapSchema(j, 0, 5), snapRedact, 1)) } } }catch(e){}
+    const dom = snapshotDom()
+    parts.push("\n=== Cây phần tử đang hiện ("+dom.length+" dòng) ===\n"+dom.join("\n"))
+    let txt = parts.join("\n")
+    // xóa mọi chuỗi giống ID người dùng trong đường dẫn profile
+    txt = txt.replace(/(profile\/(index\/)?)\d+/gi, "$1[ẩn]")
+    const blob = new Blob([txt], {type:"text/plain"})
+    const a = document.createElement("a")
+    a.href = URL.createObjectURL(blob)
+    a.download = "gbf-chup-"+(currentHash().replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "").slice(0, 30) || "trang")+"-"+new Date().toISOString().slice(11, 19).replace(/:/g, "")+".txt"
+    document.body.appendChild(a); a.click(); a.remove()
+    setTimeout(()=>URL.revokeObjectURL(a.href), 5000)
+    log("📸 Đã chụp cấu trúc màn", currentHash(), "→", a.download, "("+Math.round(txt.length/1024)+" KB)")
+    toast("📸 Đã lưu file "+a.download+" — gửi file này cho Claude")
+  }catch(err){ log("Chụp màn lỗi:", String(err).slice(0, 200)); toast("Chụp lỗi: "+String(err).slice(0, 80)) }
+}
+const exportScan = ()=>{
+  const store = GM_getValue("scanData") || {}
+  const keys = Object.keys(store)
+  if(!keys.length){ return toast("Chưa có dữ liệu. Bật quét rồi mở các màn Party / danh sách trước.") }
+  const out = {_app:"battle-macros-scan", _version:(typeof GM_info!=="undefined" ? GM_info.script.version : "?"), _at:new Date().toISOString(),
+    host:location.host, items:keys.map(k=>({url:k, hash:store[k].hash, t:store[k].t, data:store[k].data}))}
+  const blob = new Blob([JSON.stringify(out)], {type:"application/json"})
+  const a = document.createElement("a")
+  a.href = URL.createObjectURL(blob)
+  a.download = "gbf-scan-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+".json"
+  document.body.appendChild(a); a.click(); a.remove()
+  setTimeout(()=>URL.revokeObjectURL(a.href), 5000)
+  toast("Đã xuất "+keys.length+" mục dữ liệu")
+}
+
+/* ===================== HUD TRẠNG THÁI + BẢNG CÀI ĐẶT (giao diện kiểu khung GBF) ===================== */
+const BM_CSS = `
+#bm-hud,#bm-set{--bm-gold:#d9b765;--bm-cyan:#8fdcf2;--bm-ink:#eaf4ff;--bm-dim:#9fb6d3;
+  font-family:'Segoe UI','Segoe UI',Tahoma,Arial,sans-serif,-apple-system,sans-serif;color:var(--bm-ink)}
+#bm-hud{position:fixed;z-index:100000;width:262px;border-radius:12px;user-select:none;
+  background:linear-gradient(180deg,#1c3157 0%,#0f1d37 55%,#0a1428 100%);
+  border:1px solid #7fc8e6;box-shadow:0 0 0 2px #081022,0 0 0 3px #b8954a,0 10px 28px #000b}
+#bm-hud .bm-head{display:flex;align-items:center;gap:8px;padding:6px 8px;cursor:move;border-radius:11px 11px 0 0;
+  background:linear-gradient(180deg,#63c3dc 0%,#2f7e9c 52%,#225f7a 100%);border-bottom:1px solid #b9ecfa;
+  box-shadow:inset 0 1px 0 #ffffff70}
+#bm-hud .bm-crest{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;
+  background:radial-gradient(circle at 35% 30%,#fff3c4,#d9b765 45%,#8a6424);box-shadow:0 0 0 1px #fff8,0 1px 3px #0008;color:#3a2405;font-weight:900}
+#bm-hud .bm-htext{flex:1;min-width:0}
+#bm-hud .bm-title{font:700 13px/1.1 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.3px;text-shadow:0 1px 0 #0009,0 0 6px #0006;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bm-chip{display:inline-block;margin-top:2px;padding:0 7px;border-radius:8px;font:700 9.5px/15px 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.6px;
+  color:#fff;text-shadow:0 1px 0 #0008;background:#56657e;border:1px solid #ffffff40}
+.bm-chip.run{background:linear-gradient(#5fd38a,#24894c)} .bm-chip.pause{background:linear-gradient(#f5c15a,#b97a12)}
+.bm-chip.stop{background:linear-gradient(#e0705c,#9b2f22)} .bm-chip.idle{background:linear-gradient(#7a8aa5,#47546c)}
+#bm-hud .bm-icon{width:22px;height:22px;padding:0;border-radius:6px;font-size:13px;line-height:20px}
+#bm-hud .bm-body{padding:8px 9px 6px}
+#bm-hud .bm-quest{display:flex;align-items:center;gap:6px;padding:5px 7px;border-radius:7px;
+  background:linear-gradient(90deg,#5b1d1a,#7b2a22 60%,#5b1d1a);border:1px solid #c8735f;box-shadow:inset 0 1px 0 #ffffff25}
+#bm-hud .bm-quest b{font:700 12.5px 'Segoe UI',Tahoma,Arial,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 0 #000a}
+.bm-tag{flex:none;padding:0 5px;border-radius:4px;font:800 9px/14px 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.5px;color:#2a1a05;
+  background:linear-gradient(#fbe7a4,#d9b765);border:1px solid #fff6}
+#bm-hud .bm-step{display:flex;align-items:center;gap:6px;margin:7px 1px 2px;font-size:12px}
+#bm-hud .bm-step b{flex:1;font-weight:600}
+#bm-hud .bm-pulse{width:8px;height:8px;border-radius:50%;background:#56657e;flex:none}
+#bm-hud .bm-pulse.run{background:#5fe08f;box-shadow:0 0 0 0 #5fe08f;animation:bmPulse 1.6s infinite}
+#bm-hud .bm-pulse.pause{background:#f5c15a} #bm-hud .bm-pulse.stop{background:#ef6a56}
+@keyframes bmPulse{0%{box-shadow:0 0 0 0 #5fe08faa}70%{box-shadow:0 0 0 7px #5fe08f00}100%{box-shadow:0 0 0 0 #5fe08f00}}
+#bm-hud .bm-age{color:var(--bm-dim);font-size:11px;font-variant-numeric:tabular-nums}
+#bm-hud .bm-detail{color:#ffd98a;font-size:11px;line-height:1.35;margin:0 1px 4px;word-break:break-word}
+.bm-bar{margin:6px 0 0}
+.bm-bar .bm-bl{display:flex;justify-content:space-between;font-size:10.5px;color:var(--bm-dim);margin-bottom:2px}
+.bm-bar .bm-bl span:last-child{color:var(--bm-ink);font-variant-numeric:tabular-nums}
+.bm-bar .bm-bt{height:7px;border-radius:4px;background:#07101f;border:1px solid #3a5a84;overflow:hidden}
+.bm-bar .bm-bf{height:100%;border-radius:3px;box-shadow:inset 0 1px 0 #ffffff60;transition:width .4s}
+.bm-bf.c-raid{background:linear-gradient(#9ce9ff,#2f95c6)} .bm-bf.c-honor{background:linear-gradient(#ffe89a,#c98d22)}
+.bm-bf.c-pt{background:linear-gradient(#ffa08f,#c33a2a)} .bm-bf.c-loot{background:linear-gradient(#a8f0b4,#2f9e55)} .bm-bf.c-loot.done{background:linear-gradient(#fff2a8,#d9a520)} .bm-bf.c-time{background:linear-gradient(#c9b2ff,#6b4bc9)}
+#bm-hud .bm-btns{display:flex;flex-wrap:wrap;gap:4px;padding:7px 9px 9px}
+#bm-hud .bm-btns button{white-space:nowrap;padding:5px 4px;font-size:11.5px;flex:1 1 30px;min-width:30px;overflow:hidden;text-overflow:ellipsis}
+#bm-hud .bm-btns button[data-a="pause"],#bm-hud .bm-btns button[data-a="stop"]{flex:1 1 calc(50% - 2px)}
+#bm-hud .bm-btns button[data-a="pace"]{flex:3 1 86px}
+.bm-btn,#bm-hud button,#bm-set button{cursor:pointer;color:#fff;font:600 12px 'Segoe UI',Tahoma,Arial,sans-serif;text-shadow:0 1px 0 #0009;
+  padding:5px 8px;border-radius:14px;border:1px solid #c4f0fb;
+  background:linear-gradient(180deg,#6fcfe4 0%,#2f88a6 50%,#246f8a 100%);box-shadow:inset 0 1px 0 #ffffff80,0 1px 2px #0008}
+#bm-hud button:hover,#bm-set button:hover{filter:brightness(1.12)}
+#bm-hud button:active,#bm-set button:active{transform:translateY(1px)}
+#bm-hud button.red,#bm-set button.red{border-color:#f6c0b3;background:linear-gradient(180deg,#e27b64 0%,#a8382a 50%,#86271c 100%)}
+#bm-hud button.gold,#bm-set button.gold{color:#2b1a02;text-shadow:0 1px 0 #fff6;border-color:#fff3c9;
+  background:linear-gradient(180deg,#ffeeb0 0%,#e0b85a 50%,#bf8e2e 100%)}
+#bm-hud button.dark,#bm-set button.dark{border-color:#5a7aa5;background:linear-gradient(180deg,#34496e,#1c2b47)}
+#bm-hud .bm-hbtns{display:none;gap:4px}
+#bm-hud .bm-head{position:relative}
+#bm-hud .bm-crest{cursor:pointer}
+#bm-hud .bm-crest svg{width:74%;height:74%;display:block;color:#1b1306}
+#bm-hud .bm-more{display:none;position:absolute;right:6px;top:calc(100% + 4px);z-index:3;min-width:190px;padding:5px;border-radius:9px;
+  background:#0b1630;border:1px solid #7fc8e6;box-shadow:0 0 0 1px #081022,0 6px 18px #000c}
+#bm-hud .bm-more.open{display:grid;gap:4px}
+#bm-hud .bm-more button{width:100%!important;height:auto!important;text-align:left;padding:6px 9px!important;border-radius:7px!important;font-size:12px!important}
+#bm-hud .bm-sdet{color:#ffd98a;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+#bm-hud .bm-sdet:not(:empty)::before{content:"· ";color:var(--bm-dim)}
+#bm-hud:not(.bm-dock) .bm-sdet{display:none}
+#bm-hud .bm-hbtns button{width:26px;height:24px;padding:0;border-radius:7px;font-size:12px}
+/* --- Kiểu gắn dưới game --- */
+#bm-hud.bm-dock{position:relative;left:auto!important;top:auto!important;right:auto!important;width:auto;margin:6px 3px 10px;border-radius:10px}
+#bm-hud.bm-dock .bm-head{cursor:default;border-radius:9px 9px 0 0;padding:5px 7px}
+#bm-hud.bm-dock .bm-hbtns{display:flex}
+#bm-hud.bm-dock .bm-btns{display:none}
+#bm-hud.bm-dock .bm-crest{width:20px;height:20px;font-size:11px}
+#bm-hud.bm-dock .bm-htext{display:flex;align-items:center;gap:6px}
+#bm-hud.bm-dock .bm-chip{margin-top:0}
+#bm-hud.bm-dock:not(.bm-min) .bm-title{display:none}
+#bm-hud.bm-dock.bm-min .bm-title{font-size:12px}
+.bm-chip{white-space:nowrap}
+#bm-hud.bm-dock .bm-body{padding:6px 7px 7px}
+#bm-hud.bm-dock .bm-head{gap:6px}
+#bm-hud.bm-dock .bm-htext{flex:1;min-width:0}
+#bm-hud.bm-dock [data-a="min"].bm-icon{display:none}
+#bm-hud.bm-dock .bm-top{display:block}
+#bm-hud.bm-dock .bm-quest{padding:3px 7px}
+#bm-hud.bm-dock .bm-step{margin:5px 1px 0;gap:5px;min-width:0}
+#bm-hud.bm-dock .bm-step b{flex:none;white-space:nowrap}
+#bm-hud.bm-dock .bm-detail{display:none!important}
+#bm-hud.bm-dock [data-f="bars"]{display:grid;grid-template-columns:1fr 1fr;column-gap:8px}
+#bm-hud.bm-dock.bm-min .bm-head{border-radius:9px}
+#bm-hud.bm-min{width:auto}
+#bm-hud.bm-min .bm-body,#bm-hud.bm-min .bm-btns{display:none}
+#bm-hud.bm-min .bm-head{border-radius:11px;border-bottom:none}
+#bm-set-wrap{position:fixed;inset:0;z-index:100002;background:#030812b0;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(2px)}
+#bm-set{width:400px;max-width:94vw;max-height:90vh;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;
+  background:linear-gradient(180deg,#1b2f53 0%,#0e1b33 40%,#0a1428 100%);
+  border:1px solid #7fc8e6;box-shadow:0 0 0 2px #081022,0 0 0 3px #b8954a,0 16px 40px #000d}
+#bm-set .bm-set-head{display:flex;align-items:center;gap:8px;padding:9px 12px;
+  background:linear-gradient(180deg,#63c3dc 0%,#2f7e9c 52%,#225f7a 100%);border-bottom:1px solid #b9ecfa;box-shadow:inset 0 1px 0 #ffffff70}
+#bm-set .bm-set-head span{flex:1;font:700 15px 'Segoe UI',Tahoma,Arial,sans-serif;text-shadow:0 1px 0 #000a}
+#bm-set .bm-set-head button{width:26px;height:26px;padding:0;border-radius:50%}
+#bm-set .bm-tabs{display:flex;gap:3px;padding:8px 10px 0;background:#0a1428;border-bottom:2px solid #3f88a8}
+#bm-set .bm-tabs button{flex:1;border-radius:8px 8px 0 0;padding:6px 1px;font-size:11px;white-space:nowrap;border-color:#4b6a93;border-bottom:none;
+  background:linear-gradient(180deg,#34496e,#1c2b47);box-shadow:inset 0 1px 0 #ffffff30}
+#bm-set .bm-tabs button.on{border-color:#c4f0fb;background:linear-gradient(180deg,#6fcfe4 0%,#2f88a6 55%,#2a7894 100%)}
+#bm-set .bm-scroll{overflow:auto;flex:1}
+#bm-set .bm-pane{display:none;padding:10px 12px 12px}
+#bm-set .bm-pane.on{display:block}
+#bm-set .bm-card{margin:0 0 10px;border-radius:9px;background:#0a1529cc;border:1px solid #2f4b72;overflow:hidden}
+#bm-set .bm-card h4{margin:0;padding:5px 10px;font:700 12px 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.3px;color:#fff2c8;
+  background:linear-gradient(90deg,#3a2a12,#5a4220 50%,#3a2a12);border-bottom:1px solid #8a6a30}
+#bm-set .bm-cbody{padding:4px 10px 9px}
+#bm-set label{display:block;margin:8px 0 3px;color:var(--bm-dim);font-size:12px}
+#bm-set .bm-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#bm-hud .bm-hbtns .bm-pacebtn{width:auto!important;min-width:34px;padding:0 7px!important;font-size:12px!important;white-space:nowrap}
+#bm-set .bm-seg{display:flex;gap:6px;margin:2px 0 8px}#bm-set .bm-seg button{flex:1;padding:7px 6px;border-radius:8px;border:1px solid #5a4a2a;background:#1d2433;color:#cfd6e4;font-weight:600;cursor:pointer}#bm-set .bm-seg button.on{background:linear-gradient(#e9c46a,#b8862b);color:#2a1a00;border-color:#e9c46a}
+#bm-set input[type=text],#bm-set input[type=number],#bm-set select,#bm-set textarea{width:100%;box-sizing:border-box;font-size:13px;color:var(--bm-ink);
+  background:#050b17;border:1px solid #3a5a84;border-radius:7px;padding:5px 8px;outline:none}
+#bm-set input:focus,#bm-set select:focus{border-color:var(--bm-cyan);box-shadow:0 0 0 2px #8fdcf233}
+#bm-set .bm-note{color:#7f95b5;font-size:11px;margin-top:3px;line-height:1.4}
+#bm-set .bm-preset{display:flex;align-items:center;gap:8px;margin:5px 0;padding:5px 8px;border-radius:7px;background:#0d1d36;border:1px solid #24406a}
+#bm-set .bm-preset b{flex:1;color:#fff2c8;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#bm-set .bm-preset span{color:#7f95b5;font-size:10.5px}
+#bm-set .bm-preset button{padding:3px 9px;font-size:11.5px}
+#bm-set .bm-skg{margin:6px 0;padding:6px 8px;border-radius:7px;background:#0d1d36;border:1px solid #24406a}
+#bm-set .bm-skc{font-weight:700;font-size:12px;color:#fff2c8;margin-bottom:3px}
+#bm-set label.bm-skl{display:inline-flex;align-items:center;gap:5px;margin:2px 10px 2px 0;color:#d6e2f5;font-size:12px;cursor:pointer}
+#bm-set .bm-sw{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:9px 0 0;color:var(--bm-ink);font-size:12.5px;cursor:pointer}
+#bm-set .bm-sw input{display:none}
+#bm-set .bm-sw i{flex:none;position:relative;width:38px;height:20px;border-radius:10px;background:#2a3a55;border:1px solid #4b6a93;transition:.2s}
+#bm-set .bm-sw i::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#cfd8e6;transition:.2s;box-shadow:0 1px 2px #0008}
+#bm-set .bm-sw input:checked+i{background:linear-gradient(#5fd38a,#24894c);border-color:#a6f0c1}
+#bm-set .bm-sw input:checked+i::after{left:20px;background:#fff}
+#bm-set .bm-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+#bm-set .bm-prog{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+#bm-set .bm-prog div{text-align:center;padding:5px 2px;border-radius:7px;background:#050b17;border:1px solid #2f4b72}
+#bm-set .bm-prog span{display:block;font-size:10px;color:var(--bm-dim)} #bm-set .bm-prog b{font-size:14px}
+#bm-set details summary{cursor:pointer;color:var(--bm-dim);font-size:12px;margin-top:8px}
+#bm-set .bm-boss{font:700 13px 'Segoe UI',Tahoma,Arial,sans-serif;color:#fff2c8;margin:2px 0 4px}
+#bm-set .bm-plan-row{margin:8px 0;padding:7px 8px;border-radius:8px;background:#050b17;border:1px solid #2f4b72}
+#bm-set .bm-plan-head{display:flex;align-items:center;gap:6px;font-weight:600;font-size:12.5px}
+#bm-set .bm-plan-head .bm-tn{width:56px!important;padding:3px 6px}
+#bm-set .bm-plan-head .bm-from{display:flex;align-items:center;gap:4px;margin:0;color:var(--bm-dim);font-weight:400}
+#bm-set .bm-plan-head .bm-del{margin-left:auto;width:24px;height:22px;padding:0;border-radius:6px;font-size:11px}
+#bm-set .bm-chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+#bm-set .bm-act{display:inline-flex;align-items:center;gap:5px;padding:2px 4px 2px 8px;border-radius:11px;font-size:11.5px;border:1px solid #ffffff40;box-shadow:inset 0 1px 0 #ffffff30}
+#bm-set .bm-act b{cursor:pointer;width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-size:9px;background:#0006}
+#bm-set .bm-act.k-skill{background:linear-gradient(#3f8fb0,#235a73)} #bm-set .bm-act.k-summon{background:linear-gradient(#b08a3f,#6e5220)}
+#bm-set .bm-rule-opts{display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;margin-top:6px}
+#bm-set .bm-rule-opts label{display:flex;align-items:center;gap:5px;margin:0;font-size:11.5px;color:var(--bm-ink)}
+#bm-set .bm-rule select{margin-bottom:3px}
+#bm-set .bm-act.k-macro{background:linear-gradient(#7a5fb0,#46357a)} #bm-set .bm-act.k-smart{background:linear-gradient(#3fb07a,#1f6e48)}
+body.bm-clean #macro-speed, body.bm-clean #pause-auto-farm{display:none!important}
+body.bm-clean:not(.bm-show-macros) #macros-list{display:none!important}
+body.bm-clean #macros-list [data-id="extra"]{display:none!important}
+#bm-set .bm-foot{display:flex;gap:6px;justify-content:flex-end;padding:9px 12px;background:#0a1428;border-top:1px solid #2f4b72}
+/* ================= GIAO DIỆN MỚI (2026-12-06): phẳng, gọn, dễ đọc ================= */
+#bm-hud,#bm-set{--c-bg:#0f1726;--c-card:#151f33;--c-line:#26354f;--c-line2:#33466a;--c-text:#e8eefa;--c-dim:#8fa1bf;
+  --c-gold:#e8c35a;--c-gold2:#c99a2e;--c-blue:#4fb3d9;--c-green:#43c47a;--c-red:#d9574a;--c-amber:#f0b43c}
+/* ---- HUD ---- */
+#bm-hud{width:272px;border-radius:14px;background:var(--c-bg);border:1px solid var(--c-line2);box-shadow:0 10px 30px #000a,0 0 0 1px #00000060}
+#bm-hud .bm-head{background:linear-gradient(180deg,#1b2942,#142036);border-bottom:1px solid var(--c-line);box-shadow:none;padding:7px 8px;border-radius:13px 13px 0 0}
+#bm-hud .bm-title{font:700 13px 'Segoe UI',Tahoma,Arial,sans-serif;text-shadow:none;letter-spacing:.2px}
+#bm-hud .bm-crest{width:24px;height:24px;background:radial-gradient(circle at 35% 30%,#fff3c4,var(--c-gold) 50%,#8a6424);box-shadow:0 0 0 1px #ffffff30}
+.bm-chip{border:0;border-radius:6px;font:700 9.5px/16px 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.5px;padding:0 7px;text-shadow:none}
+.bm-chip.run{background:#1f6f45;color:#c9f7dc} .bm-chip.pause{background:#7a5a12;color:#ffe7a8}
+.bm-chip.stop{background:#7a2a22;color:#ffd2cb} .bm-chip.idle{background:#2a3954;color:#c6d3ea}
+#bm-hud .bm-body{padding:9px 10px 8px}
+#bm-hud .bm-quest{background:var(--c-card);border:1px solid var(--c-line);box-shadow:none;border-radius:9px;padding:6px 8px}
+#bm-hud .bm-quest b{text-shadow:none;font-size:12.5px}
+.bm-tag{background:#2a3954;color:#e8eefa;border:0;border-radius:5px;font:800 9px/16px 'Segoe UI',Tahoma,Arial,sans-serif;padding:0 6px}
+#bm-hud .bm-step{margin:8px 2px 2px;font-size:12px}
+#bm-hud .bm-pulse.run{background:var(--c-green)} #bm-hud .bm-pulse.pause{background:var(--c-amber)} #bm-hud .bm-pulse.stop{background:var(--c-red)}
+#bm-hud .bm-detail{color:#f3d58a;margin:2px 2px 4px}
+.bm-bar .bm-bt{height:6px;border-radius:3px;background:#22304a;border:0}
+.bm-bar .bm-bf{box-shadow:none;border-radius:3px}
+.bm-bar .bm-bl{font-size:10.5px}
+#bm-hud button,#bm-set button,.bm-btn{font:600 12px 'Segoe UI',Tahoma,Arial,sans-serif;text-shadow:none;border-radius:9px;border:1px solid #3a5583;
+  background:#24324d;color:var(--c-text);box-shadow:none;padding:6px 10px}
+#bm-hud button:hover,#bm-set button:hover{filter:none;background:#2d3e5e}
+#bm-hud button.dark,#bm-set button.dark{background:#1b2740;border-color:var(--c-line2)}
+#bm-hud button.dark:hover,#bm-set button.dark:hover{background:#25344f}
+#bm-hud button.gold,#bm-set button.gold{background:var(--c-gold);border-color:var(--c-gold);color:#2a1d04}
+#bm-hud button.gold:hover,#bm-set button.gold:hover{background:#f2d070}
+#bm-hud button.red,#bm-set button.red{background:var(--c-red);border-color:var(--c-red);color:#fff}
+#bm-hud button.red:hover,#bm-set button.red:hover{background:#e46a5d}
+#bm-hud .bm-hbtns button{width:28px;height:26px;border-radius:8px}
+#bm-hud .bm-hbtns .bm-pacebtn{padding:0 8px!important}
+#bm-hud .bm-icon{width:24px;height:24px;border-radius:7px}
+#bm-hud .bm-more{background:var(--c-bg);border:1px solid var(--c-line2);border-radius:11px;box-shadow:0 8px 22px #000c;padding:6px}
+#bm-hud .bm-more button{background:transparent;border-color:transparent}
+#bm-hud .bm-more button:hover{background:#1f2d47}
+#bm-hud.bm-dock{border-radius:12px}
+#bm-hud.bm-dock .bm-head{border-radius:11px 11px 0 0}
+#bm-hud.bm-min .bm-head{border-radius:13px}
+#bm-hud .bm-btns{padding:8px 10px 10px;border-top:1px solid var(--c-line)}
+/* ---- Bảng cài đặt ---- */
+#bm-set-wrap{background:#02060ecc;backdrop-filter:blur(3px)}
+#bm-set{width:440px;border-radius:16px;background:var(--c-bg);border:1px solid var(--c-line2);box-shadow:0 18px 50px #000d}
+#bm-set .bm-set-head{background:transparent;border-bottom:1px solid var(--c-line);box-shadow:none;padding:12px 14px 10px}
+#bm-set .bm-set-head span{font:700 16px 'Segoe UI',Tahoma,Arial,sans-serif;text-shadow:none}
+#bm-set .bm-set-head button{width:30px;height:30px;border-radius:9px;background:#1b2740;border-color:var(--c-line2)}
+#bm-set .bm-tabs{display:grid;grid-template-columns:repeat(3,1fr);background:transparent;border-bottom:1px solid var(--c-line);padding:8px 12px 10px;gap:6px}
+#bm-set .bm-tabs button{height:auto;line-height:1.3;white-space:nowrap;border-radius:9px!important;border:1px solid transparent;background:transparent;color:var(--c-dim);padding:7px 9px;font-size:12px;box-shadow:none}
+#bm-set .bm-tabs button:hover{background:#1b2740;color:var(--c-text)}
+#bm-set .bm-tabs button.on{background:#24324d;border-color:var(--c-line2);color:var(--c-text)}
+/* Ẩn thanh kéo bên trong (vẫn cuộn bằng chuột / chạm), viền mờ dưới cùng báo còn nội dung */
+#bm-set .bm-scroll{scrollbar-width:none;-ms-overflow-style:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 18px),transparent)}
+#bm-set .bm-scroll::-webkit-scrollbar{width:0;height:0;display:none}
+#bm-set .bm-pane{padding:12px 14px 18px}
+#bm-set .bm-card{background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;margin:0 0 10px}
+#bm-set .bm-card h4{background:transparent;border-bottom:1px solid var(--c-line);color:#f3d98b;font:700 12.5px 'Segoe UI',Tahoma,Arial,sans-serif;
+  padding:9px 12px;cursor:pointer;display:flex;align-items:center;gap:6px;user-select:none}
+#bm-set .bm-card h4::after{content:"▾";margin-left:auto;color:var(--c-dim);font-size:12px;transition:transform .15s}
+#bm-set .bm-card.closed h4{border-bottom:0}
+#bm-set .bm-card.closed h4::after{transform:rotate(-90deg)}
+#bm-set .bm-card.closed .bm-cbody{display:none}
+#bm-set .bm-cbody{padding:6px 12px 12px}
+#bm-set label{color:var(--c-dim);font-size:12px;margin:10px 0 4px}
+#bm-set input[type=text],#bm-set input[type=number],#bm-set select,#bm-set textarea{background:#0b1220;border:1px solid #2a3a57;border-radius:9px;padding:7px 9px;color:var(--c-text);font-size:13px}
+#bm-set input:focus,#bm-set select:focus,#bm-set textarea:focus{border-color:var(--c-blue);box-shadow:0 0 0 3px #4fb3d922}
+#bm-set .bm-note{color:var(--c-dim);font-size:11.5px;line-height:1.5}
+#bm-set .bm-sw{padding:6px 0}
+#bm-set .bm-sw i{background:#2a3954;border-color:#3a5583}
+#bm-set .bm-sw input:checked+i{background:var(--c-green);border-color:var(--c-green)}
+#bm-set .bm-seg button{border-radius:9px;background:#1b2740;border-color:var(--c-line2);color:var(--c-dim)}
+#bm-set .bm-seg button.on{background:var(--c-gold);border-color:var(--c-gold);color:#2a1d04}
+#bm-set .bm-prog div{background:#0b1220;border-color:var(--c-line);border-radius:9px}
+#bm-set .bm-plan-row,#bm-set .bm-skg,#bm-set .bm-preset{background:#0f1828;border-color:var(--c-line);border-radius:10px}
+#bm-set .bm-foot{background:var(--c-bg);border-top:1px solid var(--c-line);padding:10px 14px}
+#bm-set .bm-foot button{min-width:84px}
+
+/* v3.0: mobile settings remain within the viewport and use touch-size controls. */
+#bm-set{max-width:calc(100vw - 16px);max-height:90vh;max-height:90dvh}
+#bm-set .bm-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#bm-set .bm-tabs button{white-space:normal;min-width:0;overflow-wrap:anywhere}
+#bm-hud:not(.bm-dock){max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);overflow-y:auto}
+@media(max-width:720px){
+ #bm-set input[type=text],#bm-set input[type=password],#bm-set input[type=number],#bm-set select,#bm-set textarea{font-size:16px;max-width:100%;min-width:0}
+ #bm-set button,#bm-set select,#bm-set input:not([type=checkbox]){min-height:44px}
+ #bm-set .bm-set-head{gap:8px}#bm-set .bm-set-head span{font-size:14px}
+ #bm-set .bm-row2>div{min-width:0}#bm-set .bm-scroll{overscroll-behavior:contain}
+}
+
+/* v3.1: one set of actions in every HUD size and consistent modal controls. */
+#bm-hud,#bm-set{--c-bg:#0d1422;--c-panel:#131f31;--c-line:#2b3b55;--c-line2:#3b506e;--c-text:#edf2fa;--c-dim:#aab9d0;--c-gold:#e8c783}
+#bm-hud,#bm-hud.bm-min{width:310px;box-sizing:border-box;max-width:calc(100vw - 16px);background:#0d1422;border:1px solid #3b506e;border-radius:14px;box-shadow:0 9px 30px #0008;color:#edf2fa}
+#bm-hud.bm-dock{width:auto;max-width:calc(100vw - 6px)}
+#bm-hud .bm-head,#bm-hud.bm-dock .bm-head,#bm-hud.bm-min .bm-head{padding:10px 12px;background:transparent;border:0;box-shadow:none;gap:10px;border-radius:13px 13px 0 0;touch-action:none}
+#bm-hud .bm-htext,#bm-hud.bm-dock .bm-htext{display:block;min-width:0}
+#bm-hud .bm-title,#bm-hud.bm-dock:not(.bm-min) .bm-title,#bm-hud.bm-dock.bm-min .bm-title{display:block;font:700 10px/1.3 'Segoe UI',Tahoma,Arial,sans-serif;letter-spacing:.1em;color:#aab9d0;text-shadow:none;margin:0 0 5px}
+#bm-hud .bm-chip{font-size:12px;line-height:1.4;letter-spacing:0;color:#edf2fa;background:transparent;border:0;padding:0;margin:0;text-shadow:none;white-space:normal}
+#bm-hud .bm-chip::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#93a5bf;margin-right:6px}
+#bm-hud[data-state=running] .bm-chip{color:#8cceac}#bm-hud[data-state=running] .bm-chip::before{background:#8cceac}
+#bm-hud[data-state=paused] .bm-chip{color:#e8c783}#bm-hud[data-state=paused] .bm-chip::before{background:#e8c783}
+#bm-hud[data-state=attention] .bm-chip{color:#f0a08f}#bm-hud[data-state=attention] .bm-chip::before{background:#f0a08f}
+#bm-hud[data-state=completed] .bm-chip{color:#8cceac}#bm-hud[data-state=completed] .bm-chip::before{background:#8cceac}
+#bm-hud .bm-compact31{display:block;font-size:11px;line-height:1.4;color:#aab9d0;margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#bm-hud .bm-body,#bm-hud.bm-dock .bm-body{padding:0 12px 10px}
+#bm-hud.bm-min .bm-body{display:none}
+#bm-hud .bm-mode31{font-size:10px;color:#aab9d0;display:block;margin:2px 0 5px}
+#bm-hud .bm-task31{font-size:16px;line-height:1.4;display:block;overflow-wrap:anywhere;color:#edf2fa}
+#bm-hud .bm-step31{font-size:12px;color:#aab9d0;line-height:1.45;margin:7px 0}
+#bm-hud .bm-reason31{font-size:12px;line-height:1.5;color:#e8c783;padding:7px 9px;background:#172337;border-radius:7px;margin:7px 0;overflow-wrap:anywhere}
+#bm-hud .bm-metric31{font-size:12px;line-height:1.5;border-top:1px solid #2b3b55;padding-top:8px;color:#edf2fa;overflow-wrap:anywhere}
+#bm-hud .bm-btns,#bm-hud.bm-dock .bm-btns,#bm-hud.bm-min .bm-btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:9px 10px 10px;border-top:1px solid #2b3b55}
+#bm-hud .bm-btns button{width:100%;min-width:0;min-height:44px;padding:8px 4px;font-size:12px;white-space:normal;overflow:visible;text-overflow:clip;border-radius:9px;box-sizing:border-box}
+#bm-hud .bm-btns button.gold{background:#e8c783;color:#142032;border-color:#e8c783}
+#bm-hud .bm-btns .bm-stop31{background:#172337;color:#edf2fa;border-color:#a46d65}
+#bm-hud .bm-icon,#bm-hud.bm-dock [data-a=min].bm-icon{display:inline-block;width:36px;height:36px;flex:none;font-size:20px;line-height:1;border-radius:8px;color:#aab9d0}
+#bm-hud [hidden]{display:none!important}
+#bm-hud button:disabled,#bm-set button:disabled{opacity:.5;cursor:default}
+#bm-hud button:focus-visible,#bm-set button:focus-visible{outline:2px solid #8fdcf2;outline-offset:2px}
+#bm-set .bm-set-head button[data-a=close]{width:auto;min-width:70px;height:auto;min-height:36px;padding:7px 10px;font-size:12px;white-space:nowrap;background:#1b2940;border-color:#3b506e}
+#bm-set #bm-session31{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px;align-items:center;padding:9px 13px;border-bottom:1px solid #2b3b55;background:#101b2d}
+#bm-session31 [data-session31=label]{font-size:12px;color:#edf2fa;line-height:1.4}
+#bm-set #bm-session31 button{min-height:40px;padding:7px 10px;font-size:12px;max-width:120px}
+#bm-set #bm-session31 [data-a=sessionStop]{background:#172337;border-color:#a46d65}
+#bm-session31[data-state=running] [data-session31=label]{color:#8cceac}
+#bm-session31[data-state=attention] [data-session31=label]{color:#f0a08f}
+@media(max-width:720px){#bm-hud .bm-icon,#bm-hud.bm-dock [data-a=min].bm-icon{width:44px;height:44px}#bm-set #bm-session31 button,#bm-set .bm-set-head button[data-a=close]{min-height:44px}#bm-set{border-radius:14px;max-height:calc(100dvh - 16px)}}
+@media(prefers-reduced-motion:reduce){#bm-hud *{animation:none!important;transition:none!important}}
+
+/* Visible-viewport bounds belong to Kenrori only, not the game's page layout. */
+#bm-set-wrap{box-sizing:border-box;padding:8px}
+#bm-set-wrap #bm-set{max-width:calc(var(--kenrori-core-vw,100vw) - 16px);max-height:calc(var(--kenrori-core-vh,100dvh) - 16px)}
+#bm-set .bm-scroll{min-height:0;overflow-y:auto;overscroll-behavior:contain}
+#bm-set .bm-set-head,#bm-set .bm-tabs,#bm-set #bm-session31,#bm-set .bm-foot{flex-shrink:0}
+#bm-set-wrap[data-short=true] #bm-set{display:block;overflow-y:auto;overscroll-behavior:contain}
+#bm-set-wrap[data-short=true] #bm-set .bm-scroll{overflow:visible}
+#bm-set-wrap[data-short=true] #bm-session31{position:sticky;top:0;z-index:4}
+#bm-set-wrap[data-short=true] #bm-set .bm-set-head{padding-top:7px;padding-bottom:7px}
+#bm-set .bm-note311{border-left:2px solid #66839a;padding:7px 9px;background:#101b2d;border-radius:0 6px 6px 0}
+#bm-set .bm-preset{flex-wrap:wrap}
+#bm-set .bm-preset b{flex:1 1 120px;min-width:0}
+#bm-set .bm-preset span{flex:1 1 90px;overflow-wrap:anywhere}
+
+
+/* v3.1.2 Bahamut theme: visual only; retain three fixed session actions. */
+#bm-hud,#bm-set{--c-gold:#eccb80;--c-line2:#8b704b;--bm-gold:#eccb80}
+#bm-hud{background:linear-gradient(165deg,#142441,#0d1422 60%);border:1px solid #a98a52;box-shadow:0 0 0 1px #223c62,0 10px 26px #0009}
+#bm-hud .bm-head{background:linear-gradient(115deg,#192d4c,#0d1729)!important;border-bottom:1px solid #a98a5255!important}
+#bm-hud .kb-brand32{display:block;flex:none;object-fit:contain;width:40px;height:40px;border-radius:10px;pointer-events:none}
+#bm-hud .bm-title{color:#f0d69d!important;letter-spacing:.11em!important}
+#bm-hud .bm-btns{border-top-color:#a98a5255!important}
+#bm-hud .bm-btns button.gold{background:#e8c783!important;color:#142032!important;border-color:#e8c783!important}
+#bm-hud .bm-btns .bm-stop31{border-color:#c18578!important}
+#bm-hud .bm-btns button:focus-visible{outline:2px solid #f6d68d}
+#bm-hud.bm-min .kb-brand32{width:35px;height:35px}
+#bm-set{border-color:#846e4d;background:linear-gradient(#142440,#0d1422)}
+#bm-set .bm-set-head{background:linear-gradient(100deg,#1d3152,#121c2f);border-bottom-color:#8d6c3e}
+@media(max-width:420px){#bm-hud .kb-brand32{width:34px;height:34px}}
+
+
+/* v3.1.3 visual skin: only decoration and touch presentation, never automation logic. */
+body[data-kenrori-ui="bahamut"] #bm-hud,
+body[data-kenrori-ui="bahamut"] #bm-set{
+  --c-gold:#e8c783;--c-line:#4e4860;--c-line2:#a88957;
+  border:1px solid #a88957;
+  background:linear-gradient(165deg,#1b3154 0%,#101d33 40%,#0d1422 100%);
+  box-shadow:0 0 0 1px #30253a,0 12px 34px #0009, inset 0 0 0 1px #e1bf7333;
+}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-head,
+body[data-kenrori-ui="bahamut"] #bm-set .bm-set-head{
+  background:linear-gradient(110deg,#2d4771,#172941 64%,#17223a)!important;
+  border-bottom:1px solid #92794c!important;
+  box-shadow:inset 0 1px 0 #f5d89e33;
+}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-title{color:#f5dda8;text-shadow:0 1px 4px #09101a}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-body{background:linear-gradient(115deg,#121f36aa,transparent 85%)}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-btns button,
+body[data-kenrori-ui="bahamut"] #bm-set button{border-radius:9px;box-shadow:inset 0 1px 0 #fff2,0 1px 2px #0007}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-btns button[data-a="details"]{border-color:#9a805c;color:#f5e9ca}
+body[data-kenrori-ui="bahamut"] #bm-hud .bm-btns button[data-a="stop"]{border:1px solid #c9827d!important;background:#261f2b!important;color:#ffdad6!important}
+body[data-kenrori-ui="bahamut"] #bm-set .bm-card{border-color:#605273}
+body[data-kenrori-ui="bahamut"] #bm-set .bm-card h4{background:linear-gradient(100deg,#2e344b,#1b2740)!important;color:#f3dca4}
+body[data-kenrori-ui="bahamut"] #bm-set .bm-tabs button.on{border-color:#a88957!important;background:#4b3b2d!important;color:#ffe6ad!important}
+body[data-kenrori-ui="minimal"] #bm-hud,
+body[data-kenrori-ui="minimal"] #bm-set{border-color:#3b506e;background:#0d1422;box-shadow:0 9px 30px #0008}
+body[data-kenrori-ui="minimal"] #bm-hud .kb-brand32{display:none!important}
+body[data-kenrori-ui="minimal"] #bm-hud .bm-head,
+body[data-kenrori-ui="minimal"] #bm-set .bm-set-head{background:#18263c!important;border-color:#2b3b55!important;box-shadow:none}
+body[data-kenrori-ui="minimal"] #bm-hud .bm-title{color:#edf2fa}
+body[data-kenrori-ui="minimal"] #bm-set .bm-card{border-color:#2b3b55}
+body[data-kenrori-ui="minimal"] #bm-set .bm-tabs button.on{background:#24324d!important;border-color:#3b506e!important;color:#edf2fa!important}
+#bm-hud .bm-btns button[data-a="pause"],#bm-hud .bm-btns button[data-a="stop"],#bm-hud .bm-btns button[data-a="details"]{min-width:0;min-height:40px;flex:1 1 30%;font-size:12px}
+#bm-hud .bm-btns{flex-wrap:nowrap;gap:5px}
+@media(max-width:480px){#bm-hud:not(.bm-dock) .bm-btns button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){body[data-kenrori-ui] #bm-hud *,body[data-kenrori-ui] #bm-set *{animation:none!important;transition:none!important}}
+
+
+/* 3.2.0 — Compact / Mini / Loot-first. No large raid card. */
+#bm-hud .bm-title{display:none!important}
+#bm-hud .bm-head{padding:6px 9px!important;gap:7px!important}
+#bm-hud .kb-brand32{width:27px!important;height:27px!important;object-fit:contain!important}
+#bm-hud .bm-task31{font-size:12px;font-weight:600;line-height:1.35}
+#bm-hud .bm-step31{font-size:11px;margin:3px 0}
+#bm-hud .bm-body{padding:0 9px 7px!important}
+#bm-hud .bm-raid-secondary320{font-size:10px;color:#a6adbd;padding-top:4px;margin-top:4px}
+#bm-hud .bm-loot320{border-top:1px solid #c4a57d50;padding-top:5px;margin-top:4px}
+#bm-hud .bm-loot320-head{font-size:10px;color:#e2c7a1;font-weight:700;margin-bottom:5px}
+#bm-hud .bm-loot320-head small{font-size:9px;color:#aab9d0;font-weight:400}
+#bm-hud .bm-loot320-rows{display:grid;gap:5px}
+#bm-hud .bm-loot320-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 6px;align-items:center}
+#bm-hud .bm-loot320-name{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bm-hud .bm-loot320-count{font-size:12px;color:#f1d2a4;white-space:nowrap;font-variant-numeric:tabular-nums}
+#bm-hud .bm-loot320-bar{grid-column:1/3;height:3px;border-radius:4px;background:#3e3441;overflow:hidden}
+#bm-hud .bm-loot320-bar i{display:block;height:100%;border-radius:inherit;background:#b35d67}
+#bm-hud .bm-compact31{color:#e6cba8!important;font-size:11px;margin-top:2px;white-space:nowrap;max-width:100%;text-overflow:ellipsis}
+#bm-hud .bm-btns{padding:6px 8px!important;gap:5px!important}
+#bm-hud .bm-btns button{min-height:40px!important;font-size:11px!important}
+#bm-hud.bm-min .bm-head{padding:6px 9px!important}
+/* v3.3: compact HUD, thin fantasy accents, touch-safe controls even when minimized. */
+#bm-hud{border-radius:10px!important;border:1px solid #7e725f!important;box-shadow:0 5px 18px #0008!important}
+#bm-hud .bm-head{border-radius:9px 9px 0 0!important;min-height:34px!important}
+#bm-hud .kb-brand32{width:26px!important;height:26px!important;object-fit:cover!important}
+#bm-hud .bm-htext{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+#bm-hud .bm-chip{font-size:12px!important}
+#bm-hud .bm-btns{border-top:1px solid #a98b6140!important}
+#bm-hud .bm-btns button{border-radius:7px!important;min-height:39px!important}
+#bm-hud.bm-min .bm-btns{display:flex!important;padding:5px 7px!important}
+#bm-hud.bm-min .bm-head{border-radius:9px 9px 0 0!important}
+#bm-hud .bm-loot320-row .bm-loot320-count{font-weight:700}
+#bm-hud .bm-raid-secondary320{font-size:10px!important;opacity:.8}
+@media(max-width:480px){#bm-hud .bm-btns button{min-height:44px!important}#bm-hud .bm-loot320-name{max-width:180px}}
+
+@media(max-width:420px){#bm-hud .bm-loot320-head small{display:none}#bm-hud .bm-btns button{min-height:44px!important}}
+
+
+/* v3.3.1: actual layout corrections from in-game screenshots; settings remains the
+   same macro configuration implementation, now discoverable from Assistant. */
+#bm-set{width:min(560px,calc(100vw - 24px))!important;max-width:calc(100vw - 24px)!important;}
+#bm-set .bm-set-head{gap:8px!important;flex-wrap:wrap;min-height:44px;}
+#bm-set .bm-set-head span{flex:1 1 220px;min-width:150px;font-size:13px!important;line-height:1.35;}
+#bm-set .bm-set-head button{flex:0 0 auto;width:auto!important;height:auto!important;min-height:34px!important;padding:7px 11px!important;border-radius:7px!important;white-space:nowrap!important;font-size:11px!important;}
+#bm-set .bm-set-head button[data-a="assistant"]{border:1px solid #ae9163!important;color:#f1d9a6!important;background:#263449!important;font-weight:700;}
+#bm-set .bm-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px!important;padding:9px!important;}
+#bm-set .bm-tabs button{min-height:38px!important;border-radius:8px!important;padding:7px 4px!important;white-space:normal!important;font-size:11px!important;line-height:1.2!important;}
+#bm-set .bm-pane{padding:10px 12px 16px;}
+#bm-set #bm-session31{gap:7px;}
+#bm-hud{max-width:min(94vw,350px);}
+#bm-hud .bm-head{padding:8px 10px!important;}
+#bm-hud .bm-body{padding:3px 10px 8px!important;}
+#bm-hud .bm-task31{font-size:12px;}
+#bm-hud .bm-btns{padding:7px!important;}
+#bm-hud .bm-btns button{font-size:12px!important;min-height:40px!important;}
+@media(max-width:480px){
+  #bm-set{width:calc(100vw - 16px)!important;max-width:calc(100vw - 16px)!important;}
+  #bm-set .bm-set-head span{flex-basis:100%;}
+  #bm-set .bm-set-head button{min-height:40px!important;}
+  #bm-set .bm-tabs button{min-height:44px!important;}
+  #bm-hud .bm-btns button{min-height:44px!important;}
+}
+
+
+/* v3.4 unified Farm workspace: existing Battle Macros form docked inside Assistant CONTENT region. */
+#bm-set-wrap[data-unified34="true"]{position:fixed!important;inset:auto!important;z-index:2147483647!important;display:block!important;align-items:stretch!important;justify-content:stretch!important;padding:0!important;margin:0!important;background:transparent!important;backdrop-filter:none!important;overflow:hidden!important;box-sizing:border-box!important;border-radius:10px!important;box-shadow:none!important}
+#bm-set-wrap[data-unified34="true"] #bm-set{display:flex!important;width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;border:0!important;border-radius:8px!important;box-shadow:none!important;background:#101b2b!important;overflow:hidden!important}
+#bm-set-wrap[data-unified34="true"] .bm-set-head{padding:6px 9px!important;gap:5px!important;min-height:38px!important;flex-wrap:nowrap!important}
+#bm-set-wrap[data-unified34="true"] .bm-set-head span{flex:1 1 auto!important;min-width:0!important;font-size:12px!important}
+#bm-set-wrap[data-unified34="true"] .bm-set-head button[data-a="assistant"]{display:none!important}
+#bm-set-wrap[data-unified34="true"] #bm-session31{padding:5px 9px!important;min-height:38px!important}
+#bm-set-wrap[data-unified34="true"] .bm-tabs{padding:6px!important;gap:4px!important}
+#bm-set-wrap[data-unified34="true"] .bm-tabs button{font-size:11px!important;min-height:37px!important;padding:6px 3px!important}
+#bm-set-wrap[data-unified34="true"] #bm-session31{display:none!important}
+#bm-set-wrap[data-unified34="true"] #bm-set .bm-scroll{min-height:0!important;overflow-y:auto!important;flex:1!important}
+#bm-set-wrap[data-unified34="true"] .bm-pane{padding:8px!important}
+#bm-set-wrap[data-unified34="true"] .bm-actions{flex-wrap:wrap}
+#bm-set-wrap[data-unified34="true"][data-short="true"] #bm-set{overflow:hidden!important;display:flex!important}
+#bm-set-wrap[data-unified34="true"][data-short="true"] .bm-scroll{overflow-y:auto!important}
+#bm-set-wrap[data-unified34="true"] .bm-set-foot{padding:5px 7px!important}
+#bm-hud .bm-head{padding:5px 8px!important;min-height:32px!important}
+#bm-hud .bm-crest,#bm-hud .kb-brand32{width:27px!important;height:27px!important}
+#bm-hud .bm-btns{padding:5px 7px!important;gap:5px!important}
+#bm-hud .bm-btns button{padding:6px 3px!important;min-height:38px!important;border-radius:6px!important}
+#bm-hud .bm-loot320{margin-top:2px!important;padding-top:3px!important}
+#bm-hud .bm-loot320-rows{gap:3px!important}
+#bm-hud .bm-loot320-bar{height:2px!important}
+#bm-hud .bm-raid-secondary320{font-size:10px!important;opacity:.65!important}
+@media(max-width:480px){#bm-hud .bm-btns button{min-height:44px!important}#bm-set-wrap[data-unified34="true"] .bm-set-head span{flex:1 1 auto!important}}
+
+
+/* v3.5: light Skyfarer HUD, all three densities, 44px mobile touch target. */
+#bm-hud{width:min(326px,calc(100vw - 16px))!important;max-width:calc(100vw - 16px)!important;border:1px solid #8e816d!important;border-radius:12px!important;background:#101b2deF!important;box-shadow:0 8px 25px #050b1680!important;color:#e8eef8!important;overflow:hidden!important;backdrop-filter:blur(9px)}
+#bm-hud .bm-head{min-height:39px!important;padding:6px 9px!important;gap:8px!important;background:linear-gradient(100deg,#213753,#16263b 70%,#122033)!important;border-bottom:1px solid #a9956f45!important;border-radius:0!important}
+#bm-hud .kb-brand32{width:29px!important;height:29px!important;border-radius:7px!important;object-fit:cover!important;flex:0 0 29px}
+#bm-hud .bm-htext{flex:1;display:flex;align-items:center;gap:6px!important;overflow:hidden!important;flex-wrap:nowrap!important}
+#bm-hud .bm-chip{font-weight:700!important;font-size:12px!important;white-space:nowrap!important}
+#bm-hud .bm-compact31{flex:1;min-width:0;margin:0!important;max-width:100%!important;font-size:11px!important;color:#e1c99f!important;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#bm-hud .bm-head [data-a=min]{width:31px!important;height:30px!important;flex:0 0 31px;border:1px solid #72829a!important;border-radius:7px!important;padding:1px!important;font-size:15px!important;box-shadow:none!important}
+#bm-hud .bm-body{padding:6px 10px 7px!important;background:transparent!important}
+#bm-hud .bm-mode31{font-size:10px!important;color:#a4b5ce!important}
+#bm-hud .bm-task31{font-size:12px!important;font-weight:650!important;color:#f1e1c4!important;margin:1px 0!important}
+#bm-hud .bm-step31,#bm-hud .bm-reason31{font-size:10px!important;line-height:1.3!important;margin:2px 0!important}
+#bm-hud .bm-loot320{border-top:1px solid #71819845!important;margin:5px 0 0!important;padding-top:5px!important}
+#bm-hud .bm-loot320-head{font-size:10px!important;color:#b9c7d9!important;margin-bottom:4px!important}
+#bm-hud .bm-loot320-rows{gap:5px!important}
+#bm-hud .bm-loot320-row{border-radius:7px;background:#26364b80;padding:6px 8px;grid-template-columns:minmax(0,1fr) auto!important;gap:4px 8px!important}
+#bm-hud .bm-loot320-name{font-size:11px!important;font-weight:600!important}
+#bm-hud .bm-loot320-count{font-size:13px!important;color:#eace95!important;font-variant-numeric:tabular-nums}
+#bm-hud .bm-loot320-bar{height:4px!important;background:#4a5060!important}
+#bm-hud .bm-loot320-bar i{background:#cca96c!important}
+#bm-hud .bm-raid-secondary320{font-size:10px!important;margin-top:5px!important;color:#aab9cc!important;opacity:.85!important}
+#bm-hud .bm-btns{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important;padding:7px 8px!important;border-top:1px solid #a9956f30!important;background:#111c2dc0!important}
+#bm-hud .bm-btns button{width:100%;min-width:0!important;min-height:39px!important;font-size:12px!important;font-weight:650!important;border-radius:7px!important;box-shadow:none!important;text-shadow:none!important;padding:7px 3px!important}
+#bm-hud .bm-btns button.gold{background:#e6c785!important;border-color:#f0dba9!important;color:#192438!important}
+#bm-hud .bm-btns button.bm-stop31{background:#30212c!important;border:1px solid #a76e75!important;color:#f4d7d8!important}
+#bm-hud .bm-btns button.dark{background:#26374d!important;border:1px solid #5b6f8e!important;color:#e0e9f5!important}
+#bm-hud[data-density=mini] .bm-body{display:none!important}
+#bm-hud[data-density=compact] .bm-step31,#bm-hud[data-density=compact] .bm-reason31{display:none!important}
+#bm-hud[data-density=compact] .bm-mode31{display:none!important}
+#bm-hud[data-density=compact] .bm-loot320-head{display:none!important}
+#bm-hud[data-density=compact] .bm-raid-secondary320{font-size:9px!important;margin-top:2px!important}
+#bm-hud[data-density=expanded] .bm-compact31{display:none!important}
+#bm-hud[data-state=idle] .bm-body{display:none!important}
+#bm-hud.bm-dock{width:auto!important;max-width:100%!important;margin:5px 2px 8px!important}
+@media(max-width:480px){#bm-hud .bm-btns button{min-height:44px!important}#bm-hud .bm-head [data-a=min]{min-width:35px!important;min-height:35px!important}#bm-hud{backdrop-filter:none}}
+
+
+#bm-set-wrap[data-unified34=true] #bm-set{background:#15243a!important;border-radius:9px!important}
+#bm-set-wrap[data-unified34=true] .bm-set-head{background:#192c45!important;min-height:35px!important;border-bottom:1px solid #405370!important}
+#bm-set-wrap[data-unified34=true] .bm-set-head span{font-size:12px!important}
+#bm-set-wrap[data-unified34=true] .bm-set-foot{background:#182841!important}
+#bm-set-wrap[data-unified34=true] .bm-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important;background:#142238!important}
+#bm-set-wrap[data-unified34=true] .bm-tabs button{font-size:11px!important;min-height:40px!important;border-radius:7px!important}
+#bm-set-wrap[data-unified34=true] .bm-pane details,#bm-set-wrap[data-unified34=true] .bm-pane .bm-acc{border-radius:8px!important}
+
+`
+const ensureCss = ()=>{
+  if(!document.head){return}
+  let st = document.querySelector("#bm-css")
+  if(!st){ st = document.createElement("style"); st.id = "bm-css"; document.head.appendChild(st) }
+  if(st.textContent!==BM_CSS){ st.textContent = BM_CSS }
+}
+
+const questLabel = key=>{
+  if(!key){return "—"}
+  if(key==="finder"){return "Raid Finder"}
+  const L = GM_getValue("questLabels") || {}
+  if(L[key]){return L[key]}
+  return String(key).startsWith("enemy:") ? "Sandbox / Arcarum" : "Quest "+key
+}
+const farmMode = ()=>{
+  if(finderActive() && !String(farmingQuest || "").startsWith("enemy:")){return "FINDER"}
+  if(!farmingQuest){return ""}
+  const s = (GM_getValue("autoQuests") || {})[farmingQuest]
+  return sandboxKind(farmingQuest, s) || s?.kind || "HOST"
+}
+
+/* Kenrori 3.1 presentation bridge. Engine flags remain the source of truth.
+ * The terminal record is display-only; it is never read by farm execution.
+ * Snapshots read local state and never call checkHardStop or a game action.
+ */
+var sessionUI31;
+function sessionText31(value, max = 500) {
+  return typeof value === 'string' ? value.slice(0,max) : '';
+}
+function sessionNumber31(value) {
+  const number = Number(value);
+  return Number.isFinite(number) ? Math.max(0,Math.min(Number.MAX_SAFE_INTEGER,number)) : 0;
+}
+function stateUI31() {
+  if (sessionUI31) return sessionUI31;
+  let terminal = null;
+  try {
+    const raw = GM_getValue('kenrori.gbf.session-ui.v1');
+    if (raw && ['stopped','completed'].includes(raw.state) && Number.isFinite(raw.at)) {
+      terminal = {
+        state:raw.state,at:raw.at,reason:sessionText31(raw.reason),
+        task:sessionText31(raw.task),mode:sessionText31(raw.mode,80),
+        counters:Array.isArray(raw.counters) ? raw.counters.slice(0,16).filter(c=>c && typeof c.id==='string').map(c=>({
+          id:sessionText31(c.id,150),label:sessionText31(c.label,250),value:sessionNumber31(c.value),
+          target:c.target===null ? null : sessionNumber31(c.target),unit:sessionText31(c.unit,80),scope:sessionText31(c.scope,250)
+        })) : []
+      };
+    }
+  } catch {}
+  sessionUI31 = {
+    epoch:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10),sequence:0,semantic:'',
+    terminal,lastActive:null,surface:'game',assistantReady:false,settingsReturn:false,pendingSettingsAssistant:false
+  };
+  return sessionUI31;
+}
+function clearTerminal31() {
+  try {
+    const ui=stateUI31();ui.terminal=null;ui.lastActive=null;ui.sequence++;ui.semantic='';
+    GM_setValue('kenrori.gbf.session-ui.v1',null);
+  } catch {}
+}
+function recordTerminal31(state,reason) {
+  if (!['stopped','completed'].includes(state)) return;
+  // A failed presentation write must never prevent the real stop/completion.
+  try {
+    const ui=stateUI31(), current=snapshotSession31();
+    const source=['running','paused'].includes(current.state) ? current
+      : ui.terminal?.state===state && Date.now()-ui.terminal.at<1000 ? ui.terminal
+      : ui.lastActive || current;
+    ui.terminal={state,reason:sessionText31(reason)||'Đã dừng theo yêu cầu.',task:source.task,mode:source.mode,
+      counters:source.counters.map(c=>({...c})),at:Date.now()};
+    ui.sequence++;ui.semantic='';
+    GM_setValue('kenrori.gbf.session-ui.v1',ui.terminal);
+  } catch {}
+}
+function snapshotSession31() {
+  const ui=stateUI31(),now=Date.now(),finder=getFinder();
+  const active=!!armed && (!!farmingQuest || !!finder.active);
+  const hard=!!__bmHardStopReason;
+  const state=hard || halted ? 'attention' : active ? (paused ? 'paused' : 'running') : ui.terminal?.state || 'idle';
+  const terminal=!active && !hard && !halted ? ui.terminal : null;
+  const labels={idle:armed?'Đang chờ tác vụ':'Chưa chạy',running:'Đang chạy',paused:'Tạm dừng',stopped:'Đã dừng',completed:'Đã hoàn thành',attention:'Cần xử lý'};
+  const modeMap={HOST:'Quest / Host Raid',SANDBOX:'Sandbox',ARCARUM:'Arcarum',FINDER:'Raid Finder'};
+  const coreMode=sessionText31(farmMode(),80);
+  let mode=modeMap[coreMode] || coreMode;
+  if(mode && unfOn() && !['SANDBOX','ARCARUM'].includes(coreMode))mode='Unite and Fight · '+mode;
+  let task=finder.active ? sessionText31(finder.nameFilter)||'Raid Finder' : farmingQuest ? sessionText31(questLabel(farmingQuest)) : '';
+  if(terminal){task=terminal.task;mode=terminal.mode;}
+  else if((hard || halted) && !task && ui.lastActive){task=ui.lastActive.task;mode=ui.lastActive.mode;}
+  const reason=hard ? sessionText31(hardStopHint()) : halted ? sessionText31(farmStep.detail)||'Bộ chạy đã dừng vì lỗi. Xem log trước khi thử lại.' : terminal?.reason || '';
+  const step=hard ? sessionText31(hardStopTitle()) : halted ? 'Chờ xử lý' : state==='paused' ? 'Đã tạm dừng phiên' : state==='running' ? sessionText31(farmStep.name) : terminal ? labels[state] : armed ? 'Chọn tác vụ để bắt đầu' : 'Sẵn sàng khi bạn chọn tác vụ';
+  const counters=[];
+  function metric(id,label,value,target,unit,scope) {
+    if(counters.length>=16)return;
+    counters.push({id:sessionText31(id,150),label:sessionText31(label,250),value:sessionNumber31(value),
+      target:target===null ? null : sessionNumber31(target),unit:sessionText31(unit,80),scope:sessionText31(scope,250)});
+  }
+  if(active || halted) {
+    if(finder.active){
+      metric('finder-raids','Raid đã tham gia',finder.joined,finder.targetRaids>0?finder.targetRaids:null,'raid','Bộ đếm Finder · từ lần đặt lại');
+      if(finder.targetHonor>0 || finder.honor>0)metric('finder-honor','Honor Finder',finder.honor,finder.targetHonor>0?finder.targetHonor:null,'','Bộ đếm Finder · từ lần đặt lại');
+      if(finder.targetPoints>0)metric('finder-points','Điểm Finder',finder.points,finder.targetPoints,'','Bộ đếm Finder · từ lần đặt lại');
+      if(finder.perRaidHonor>0 && isBattlePage())metric('raid-honor','Honor raid hiện tại',(GM_getValue('finderRaidHonor')||{}).honor,finder.perRaidHonor,'','Bộ đếm raid hiện tại');
+      if(finder.maxMinutes>0 && finder.startedAt)metric('finder-minutes','Thời gian đã ghi nhận',Math.floor((now-finder.startedAt)/60000),finder.maxMinutes,'phút','Theo mốc bắt đầu đã lưu của Finder');
+      const pending=GM_getValue('finderPendingLeft');
+      if(pending>0)metric('finder-pending','Kết quả chờ nhận',pending,null,'raid','Kết quả Finder đã ghi nhận');
+    }else if(farmingQuest){
+      const cfg=(GM_getValue('autoQuests')||{})[farmingQuest];
+      if(cfg){
+        if(Number.isFinite(cfg.max) && cfg.max>=0)metric('quest-remaining','Trận còn lại',cfg.max,null,'trận','Giới hạn còn lại trong cấu hình tác vụ');
+        if(cfg.maxMinutes>0 && cfg.startedAt)metric('quest-minutes','Thời gian đã ghi nhận',Math.floor((now-cfg.startedAt)/60000),cfg.maxMinutes,'phút','Theo mốc bắt đầu đã lưu của tác vụ');
+      }
+    }
+    if(unfOn()){
+      const u=getUnf();
+      if(u.targetBattles>0)metric('unf-battles','Số trận UnF',u.battles,u.targetBattles,'trận','Bộ đếm Unite and Fight · từ lần đặt lại');
+      if(u.targetHonor>0)metric('unf-honor','Honor UnF',u.honor,u.targetHonor,'','Bộ đếm Unite and Fight · từ lần đặt lại');
+    }
+  }
+  if(!terminal){
+    const counts=lootState().counts||{};
+    for(const [index,target] of parseLootTargets(GM_getValue('lootTargets')).slice(0,8).entries()){
+      metric('loot-'+index,sessionText31(target.name,250),counts[String(target.name).toLowerCase()]||0,target.want,'','Loot Counter · đồ rơi đã ghi nhận từ lần đặt lại');
+    }
+  }
+  if(terminal)counters.push(...terminal.counters);
+  const primary=hard ? {command:'start',label:'Thử bắt đầu',enabled:true}
+    : halted ? {command:'retry',label:'Thử lại',enabled:true}
+    : state==='running' ? {command:'pause',label:'Tạm dừng',enabled:true}
+    : state==='paused' ? {command:'resume',label:'Tiếp tục',enabled:true}
+    : {command:'start',label:'Bắt đầu',enabled:true};
+  const semantic=JSON.stringify([state,farmingQuest||'',!!finder.active,task,mode,primary.command,terminal?.at||0,hard ? __bmHardStopReason : '']);
+  if(semantic!==ui.semantic){ui.sequence++;ui.semantic=semantic;}
+  const snapshot={schema:1,at:now,revision:ui.epoch+':'+ui.sequence,state,label:labels[state],task:task||'Chưa chọn tác vụ',mode,step,
+    detail:terminal ? '' : sessionText31(farmStep.detail),reason,
+    ageSeconds:sessionNumber31(Math.floor((now-(Number(farmStep.t)||now))/1000)),counters:counters.slice(0,16),controls:{primary,stop:true}};
+  if(active)ui.lastActive={...snapshot,counters:snapshot.counters.map(c=>({...c}))};
+  return snapshot;
+}
+function publishSession31() {
+  try {
+    const snapshot=snapshotSession31();
+    document.dispatchEvent(new CustomEvent('kenrori:session',{detail:JSON.stringify(snapshot)}));
+    updateSettingsStatus31(snapshot);
+    return snapshot;
+  }catch(error){return null;}
+}
+function setSurface31(surface) {
+  if(!['game','assistant','settings'].includes(surface))return;
+  const ui=stateUI31();
+  ui.surface=document.querySelector('#bm-set-wrap:not([data-unified34])') ? 'settings' : surface;
+  if(hudEl)hudEl.style.display=ui.surface==='game' ? '' : 'none';
+}
+function openAssistant31() {
+  const ui=stateUI31();
+  // Do not hide configuration when the Assistant has not mounted yet.
+  // In particular, never silently reopen the same settings modal.
+  if(!ui.assistantReady){
+    document.dispatchEvent(new CustomEvent('kenrori:assistant:probe'));
+  }
+  if(!ui.assistantReady){
+    console.warn('[Kenrori] Assistant chưa sẵn sàng trên khung game hiện tại.');
+    toast('Assistant chưa khởi tạo. Xem Console (F12) hoặc thử tải lại trang game.');
+    return;
+  }
+  const wrap=document.querySelector('#bm-set-wrap');
+  if(wrap)closeSettings31(wrap,false);
+  document.dispatchEvent(new CustomEvent('kenrori:assistant:open',{detail:'overview'}));
+  setSurface31('assistant');
+  publishSession31();
+}
+function closeSettings31(wrap,returnToAssistant=true) {
+  const ui=stateUI31(),back=returnToAssistant && ui.settingsReturn && ui.assistantReady;
+  wrap?.remove();ui.settingsReturn=false;ui.pendingSettingsAssistant=false;
+  setSurface31(back ? 'assistant' : 'game');
+  document.dispatchEvent(new CustomEvent('kenrori:settings:closed',{detail:back?'assistant':'game'}));
+  publishSession31();
+}
+function updateSettingsStatus31(snapshot) {
+  const strip=document.querySelector('#bm-session31');
+  if(!strip)return;
+  const label=strip.querySelector('[data-session31="label"]');
+  const primary=strip.querySelector('[data-a="sessionPrimary"]');
+  if(label && label.textContent!==snapshot.label)label.textContent=snapshot.label;
+  if(primary){
+    primary.textContent=snapshot.controls.primary.label;primary.disabled=!snapshot.controls.primary.enabled;
+    primary.dataset.command=snapshot.controls.primary.command;primary.dataset.revision=snapshot.revision;
+  }
+  strip.dataset.state=snapshot.state;
+}
+function handleSessionCommand31(raw) {
+  if(typeof raw!=='string' || raw.length>600)return false;
+  if(raw==='stop'){stopFarm();publishSession31();return true;}
+  if(['pace','macros','log','check','snap','mode'].includes(raw)){
+    if(raw==='log')copyReport();
+    else if(raw==='snap')takeSnapshot();
+    else if(raw==='check')runSelfCheck();
+    else if(raw==='pace'){
+      const key=modeKey(),current=paceSetting(key),index=PACE_LEVELS.findIndex(x=>x[0]===current),next=PACE_LEVELS[(index+1)%PACE_LEVELS.length][0];
+      if(key==='unf'){const u=getUnf();u.pace=next;saveUnf(u);}
+      else{const modes=GM_getValue('paceByMode')||{};modes[key]=next;GM_setValue('paceByMode',modes);}
+      toast('Nhịp '+({quest:'Quest / Raid',sandbox:'Sandbox',finder:'Finder',unf:'Unite and Fight'})[key]+': '+paceLabel(next));
+    }else if(raw==='macros'){
+      const list=document.querySelector('#macros-list');
+      if(!list){toast('Danh sách macro chỉ có khi đang ở trong trận');return false;}
+      document.dispatchEvent(new CustomEvent('kenrori:assistant:close',{detail:'game'}));
+      setSurface31('game');
+      document.body.classList.toggle('bm-show-macros');
+      list.scrollIntoView({block:'nearest'});
+    }else if(raw==='mode'){
+      GM_setValue('hudMode',hudMode()==='dock'?'float':'dock');hudEl?.remove();hudEl=null;
+    }
+    renderHud(true);return true;
+  }
+  let command;
+  try{command=JSON.parse(raw);}catch{return false;}
+  if(!command || Array.isArray(command) || typeof command!=='object' || !['start','pause','resume','retry'].includes(command.command) || typeof command.revision!=='string')return false;
+  const current=snapshotSession31();
+  if(command.revision!==current.revision || command.command!==current.controls.primary.command || !current.controls.primary.enabled){publishSession31();return false;}
+  if(command.command==='start')startFarm();
+  else if(command.command==='pause')pauseFarm();
+  else if(command.command==='resume')resumeFarm();
+  else if(command.command==='retry'){
+    if(checkHardStop() || !halted){publishSession31();return false;}
+    reloadPage('thử lại từ bảng phiên farm');
+  }
+  publishSession31();return true;
+}
+function installSessionBridge31() {
+  document.addEventListener('kenrori:session:request',publishSession31);
+  document.addEventListener('kenrori:session:command',event=>handleSessionCommand31(event.detail));
+  document.addEventListener('kenrori:assistant:ready',()=>{stateUI31().assistantReady=true;publishSession31();});
+  document.addEventListener('kenrori:assistant:init-error',event=>{
+    stateUI31().assistantReady=false;
+    console.error('[Kenrori] Assistant khởi tạo lỗi:',event.detail);
+  });
+  document.addEventListener('kenrori:surface',event=>setSurface31(event.detail));
+}
+
+/* 3.1.1: size only Kenrori surfaces to the visible viewport. No game mutation. */
+var coreViewportPending311=false;
+function viewportCore311() {
+  const positive=(value,fallback)=>typeof value==='number' && Number.isFinite(value) && value>0 ? Math.min(value,100000) : fallback;
+  const layoutWidth=positive(window.innerWidth,320),layoutHeight=positive(window.innerHeight,480);
+  const vv=window.visualViewport;
+  const width=Math.min(layoutWidth,positive(vv?.width,layoutWidth)),height=Math.min(layoutHeight,positive(vv?.height,layoutHeight));
+  const offset=(value,limit)=>typeof value==='number' && Number.isFinite(value) ? Math.max(0,Math.min(value,limit)) : 0;
+  return {width,height,left:offset(vv?.offsetLeft,Math.max(0,layoutWidth-width)),top:offset(vv?.offsetTop,Math.max(0,layoutHeight-height)),
+    scale:positive(vv?.scale,1),layoutWidth,layoutHeight,available:!!vv};
+}
+function revealCoreField311() {
+  const field=document.activeElement;
+  if(!field?.matches?.('input,textarea,select,[contenteditable="true"]'))return;
+  const wrap=field.closest('#bm-set-wrap');if(!wrap)return;
+  const region=wrap.dataset.short==='true'?wrap.querySelector('#bm-set'):field.closest('.bm-scroll');
+  if(!region)return;
+  const area=region.getBoundingClientRect(),rect=field.getBoundingClientRect(),gap=10;
+  if(![area.top,area.bottom,rect.top,rect.bottom].every(Number.isFinite)||area.bottom<=area.top)return;
+  const sticky=wrap.dataset.short==='true'?(wrap.querySelector('#bm-session31')?.offsetHeight || 0):0;
+  const top=area.top+sticky+gap,bottom=area.bottom-gap;
+  const delta=rect.height>bottom-top?rect.top-top:rect.bottom>bottom?rect.bottom-bottom:rect.top<top?rect.top-top:0;
+  if(Math.abs(delta)>1)region.scrollTop=Math.max(0,(Number(region.scrollTop)||0)+delta);
+}
+function syncCoreViewport311() {
+  const v=viewportCore311();
+  for(const id of ['bm-set-wrap','bm-check']){
+    const wrap=document.getElementById(id);if(!wrap)continue;
+    if(id==='bm-set-wrap' && wrap.dataset.unified34==='true'){syncUnifiedFarm34();continue;}
+    wrap.style.left=v.left+'px';wrap.style.top=v.top+'px';wrap.style.right='auto';wrap.style.bottom='auto';
+    wrap.style.width=v.width+'px';wrap.style.height=v.height+'px';
+    wrap.style.setProperty('--kenrori-core-vw',v.width+'px');wrap.style.setProperty('--kenrori-core-vh',v.height+'px');
+    wrap.dataset.short=String(v.height<380);
+    if(id==='bm-check' && wrap.firstElementChild){
+      wrap.firstElementChild.style.maxHeight=Math.max(1,v.height-16)+'px';
+      wrap.firstElementChild.style.maxWidth=Math.max(1,v.width-16)+'px';
+    }
+  }
+  if(hudEl && !hudEl.classList.contains('bm-dock') && stateUI31().surface==='game'){
+    hudEl.style.maxWidth=Math.max(1,v.width-16)+'px';hudEl.style.maxHeight=Math.max(1,v.height-16)+'px';
+    const rect=hudEl.getBoundingClientRect();
+    const margin=Math.min(8,v.width/4,v.height/4);
+    const x=Math.max(v.left+margin,Math.min(rect.left,v.left+v.width-Math.min(rect.width,v.width-2*margin)-margin));
+    const y=Math.max(v.top+margin,Math.min(rect.top,v.top+v.height-Math.min(rect.height,v.height-2*margin)-margin));
+    if(Math.abs(x-rect.left)>1){hudEl.style.left=x+'px';hudEl.style.right='auto';}
+    if(Math.abs(y-rect.top)>1)hudEl.style.top=y+'px';
+  }
+}
+function queueCoreViewport311() {
+  if(coreViewportPending311)return;
+  coreViewportPending311=true;
+  const run=()=>{coreViewportPending311=false;syncCoreViewport311();revealCoreField311();};
+  if(typeof window.requestAnimationFrame==='function')window.requestAnimationFrame(run);else setTimeout(run,16);
+}
+function installCoreViewport311() {
+  window.addEventListener('resize',queueCoreViewport311,{passive:true});
+  window.addEventListener('orientationchange',queueCoreViewport311,{passive:true});
+  window.visualViewport?.addEventListener('resize',queueCoreViewport311,{passive:true});
+  window.visualViewport?.addEventListener('scroll',queueCoreViewport311,{passive:true});
+  document.addEventListener('focusin',event=>{if(event.target?.closest?.('#bm-set-wrap'))queueCoreViewport311();});
+}
+function diagnosticContext311() {
+  // Whitelisted UI context only. No account, inventory, notification or URL data.
+  const v=viewportCore311(),ui=stateUI31();
+  let session;
+  try{const current=snapshotSession31();session={state:current.state,mode:current.mode,revision:current.revision,at:current.at,stepAgeSeconds:current.ageSeconds};}
+  catch{session={state:'unavailable'};}
+  return {version:'3.5.0',manager:typeof GM_info==='undefined'?'unknown':String(GM_info.scriptHandler || 'unknown').slice(0,80),viewport:v,surface:ui.surface,settingsOpen:!!document.getElementById('bm-set-wrap'),
+    hudMode:hudMode(),hudHidden:!!GM_getValue('hudHidden'),session};
+}
+
+/* ---- Tạm dừng / tiếp tục / dừng ---- */
+const pauseFarm = ()=>{
+  paused = true; GM_setValue("farmPaused", true)
+  pendingRun++
+  cancel++
+  setStep("Tạm dừng")
+  log("Tạm dừng auto farm")
+  renderHud(true)
+}
+const resumeFarm = ()=>{
+  if(checkHardStop()){return}
+  paused = false; GM_setValue("farmPaused", false)
+  touchFlow(); markProgress()
+  lastHandledPage = undefined
+  log("Tiếp tục auto farm")
+  if(isBattlePage()){ return reloadPage("tiếp tục sau tạm dừng") }
+  setStep("Tiếp tục")
+  onPage()
+  renderHud(true)
+}
+const stopFarm = ()=>{
+  if(checkHardStop()){publishSession31();return}
+  recordTerminal31("stopped", "Bạn đã dừng phiên farm.")
+  setArmed(false)
+  log("Dừng auto farm bằng HUD:", farmingQuest)
+  const fz = getFinder(); if(fz.active){ fz.active = false; saveFinder(fz) }
+  resetPendingClaim()
+  farmingQuest = undefined
+  paused = false; GM_setValue("farmPaused", false)
+  halted = false
+  cancel++
+  GM_setValue("activeFarm", null); GM_setValue("flowUntil", 0)
+  GM_setValue("sandboxBattle", null)
+  document.querySelector("#guard-banner")?.remove()
+  // Đang trong trận mà script đã bật Full Auto của game → tải lại trang để tắt (sau khi tải lại script không bật lại)
+  if(isBattlePage() && gameAutoRun>=0){
+    gameAutoRun = -1
+    const myCancel = cancel
+    setTimeout(()=>{ if(cancel===myCancel){reloadPage("Dừng: tắt Full Auto của game")} }, 300)
+  }
+  setStep("Đã dừng", "bấm ▶ Bắt đầu để chạy lại")
+  toast("■ Đã dừng hẳn. Script không tự làm gì cho tới khi bấm ▶ Bắt đầu.")
+  renderHud(true)
+}
+const startSandboxFarm = key=>{
+  const settings = (GM_getValue("autoQuests") || {})[key]
+  const route = sandboxRouteFor(key, settings)
+  if(!settings || !route){
+    toast("Mở trang chọn party của đúng boss Sandbox một lần để lưu đường dẫn.")
+    return false
+  }
+  if(settings.max===0){
+    toast("Boss này từng đạt giới hạn số trận. Chỉnh Số trận còn lại trước khi bắt đầu.")
+    return false
+  }
+  if(isBattlePage() && battleCtx?.questKey!==key){
+    toast("Đang ở trong trận khác. Hãy bắt đầu boss này từ trang Sandbox.")
+    return false
+  }
+  if(!armForExplicitStart()){return false}
+  const finder = getFinder()
+  if(finder.active){finder.active = false; saveFinder(finder)}
+  resetPendingClaim()
+  cancel++
+  farmingQuest = key
+  paused = false
+  halted = false
+  GM_setValue("farmPaused", false)
+  GM_setValue("activeFarm", {key, t:Date.now()})
+  GM_setValue("lastFarmKey", key)
+  document.querySelector("#guard-banner")?.remove()
+  lastHandledPage = undefined
+  touchFlow()
+  markProgress()
+  if(isBattlePage()){
+    rememberSandboxBattle(key)
+    reloadPage("bấm Bắt đầu Sandbox trong trận")
+  }else if(SANDBOX_RESULT_RE.test(currentHash()) && sandboxBattle()?.key===key &&
+    sandboxBattle().raidId===currentHash().match(SANDBOX_RESULT_RE)[1]){
+    onPage()
+  }else{
+    GM_setValue("sandboxBattle", null)
+    if(currentHash()===route.hash){onPage()}else{goHash(route.hash)}
+  }
+  return true
+}
+
+// ▶ Bắt đầu: bật công tắc tổng rồi chạy tiếp chế độ hợp với trang đang mở
+const startFarm = ()=>{
+  if(!armForExplicitStart()){return}
+  paused = false; GM_setValue("farmPaused", false)
+  halted = false
+  touchFlow(); markProgress()
+  lastHandledPage = undefined
+  const h = currentHash()
+  const aq = GM_getValue("autoQuests") || {}
+  const fz = GM_getValue("finderFarm") || {}
+  log("▶ Bắt đầu (bấm trên HUD) | trang:", h)
+  if(!finderActive() && farmingQuest && GM_getValue("pendingReturn") &&
+    (isUnclaimedPage(h) || isFinderPage(h) || MULTI_RESULT_RE.test(h))){
+    pendingRun++
+    GM_setValue("pendingClaim", null)
+    return onPage()
+  }
+  if(isBattlePage()){
+    const key = battleCtx?.questKey
+    if(key && aq[key]){
+      if(sandboxKind(key, aq[key]) && sandboxRouteFor(key, aq[key])){return startSandboxFarm(key)}
+      farmingQuest = key
+      if(sandboxKind(key, aq[key])){rememberSandboxBattle(key)}
+      return reloadPage("bấm Bắt đầu trong trận")
+    }
+    if(fz.active || (Date.now()-(fz.lastJoinAt||0) < 15*60*1000 && /^#raid_multi\//.test(h))){ farmingQuest = "finder"; const f = getFinder(); f.active = true; f.lastJoinAt = Date.now(); f.lastRaidId = currentRaidId(); saveFinder(f); return reloadPage("bấm Bắt đầu trong raid Finder") }
+    toast("Trận này chưa bật auto farm: ⚙ → Boss này → bật Auto farm boss này, rồi bấm ▶ lại")
+    return openSettings()
+  }
+  if(isFinderPage(h) || isUnclaimedPage(h)){ return startFinderFarm(false) }
+  const sandbox = sandboxSupporter(h)
+  if(sandbox){
+    if(aq[sandbox.key]){return startSandboxFarm(sandbox.key)}
+    return toast("Vào trận và bật Auto farm boss này trước khi bắt đầu vòng lặp Sandbox.")
+  }
+  const m = h.match(/\/(\d{5,})\//)
+  if(m && aq[m[1]]){ farmingQuest = m[1]; return onPage() }
+  if(fz.active){ return startFinderFarm(false) }
+  const last = GM_getValue("lastFarmKey")
+  if(last && aq[last] && sandboxKind(last, aq[last])){
+    if(isSandboxLanding(h) || SANDBOX_RESULT_RE.test(h)){return startSandboxFarm(last)}
+  }
+  if(last && aq[last]?.returnHash && !sandboxKind(last, aq[last]) && !ASSIST_SUPPORTER_RE.test(aq[last].returnHash)){
+    farmingQuest = last; log("Quay lại farm", last); return goHash(aq[last].returnHash)
+  }
+  toast("Chưa có gì để chạy: mở Finder và bấm ▶ trên ô boss, hoặc vào trận và bật Auto farm boss này")
+  openSettings()
+}
+
+/* ---- HUD ---- */
+/* Exact HUD rendering shared by the userscript and the offline preview. */
+const HUD31_TEMPLATE = `
+  <div class="bm-head">
+    <img class="kb-brand32" alt="" aria-hidden="true" src="${KENRORI_BAHAMUT_ICON}" draggable="false">
+    <div class="bm-htext"><span class="bm-chip" data-f="chip" role="status" aria-live="polite">Chưa chạy</span><small class="bm-compact31" data-f="compact"></small></div>
+    <button class="bm-icon dark" data-a="min" aria-expanded="true" aria-label="Thu gọn HUD; giữ nguyên phiên farm" title="Thu gọn phần thông tin">−</button>
+  </div>
+  <div class="bm-body">
+    <small class="bm-mode31" data-f="mode"></small>
+    <b class="bm-task31" data-f="task">Chưa chọn tác vụ</b>
+    <p class="bm-step31" data-f="step"></p>
+    <p class="bm-reason31" data-f="reason"></p>
+    <div class="bm-loot320" data-f="lootBox" aria-label="Mục tiêu Weapon và Item">
+      <div class="bm-loot320-head">Mục tiêu vật phẩm <small>đã ghi nhận</small></div>
+      <div data-f="lootRows" class="bm-loot320-rows"></div>
+    </div>
+    <div class="bm-metric31 bm-raid-secondary320" data-f="metric"></div>
+  </div>
+  <div class="bm-btns" role="group" aria-label="Điều khiển phiên farm">
+    <button data-a="pause" class="gold">Bắt đầu</button>
+    <button data-a="stop" class="bm-stop31">Dừng</button>
+    <button data-a="details" class="dark">Chi tiết</button>
+  </div>`;
+function updateHud31(node,snapshot,minimized) {
+  const field=name=>node.querySelector('[data-f="'+name+'"]');
+  const put=(name,value)=>{const n=field(name);if(n && n.textContent!==value)n.textContent=value;};
+  node.dataset.state=snapshot.state;
+  put('chip',snapshot.label);put('mode',snapshot.mode);put('task',snapshot.state==='idle'?'Chọn tác vụ trong Farm':snapshot.task);put('step',snapshot.step);
+  field('step').hidden=snapshot.state==='idle';
+  const reason=snapshot.reason || (snapshot.detail!==snapshot.step ? snapshot.detail : '');
+  put('reason',reason);field('reason').hidden=!reason;
+  field('mode').hidden=!snapshot.mode;
+  // Ưu tiên vật phẩm đã đặt, không biến số raid thành bộ đếm nổi bật.
+  const loot=(snapshot.counters||[]).filter(c=>String(c.id).startsWith('loot-')).slice(0,node.dataset.density==='expanded'?3:1);
+  const lootWrap=field('lootBox'),lootRows=field('lootRows');
+  lootWrap.hidden=loot.length===0;
+  if(loot.length){
+    const sig=JSON.stringify(loot.map(c=>[c.label,c.value,c.target]));
+    if(lootRows.dataset.key!==sig){
+      lootRows.replaceChildren();
+      loot.forEach(c=>{
+        const row=document.createElement('div');row.className='bm-loot320-row';
+        const name=document.createElement('span');name.className='bm-loot320-name';name.textContent=c.label;name.title=c.label;
+        const count=document.createElement('strong');count.className='bm-loot320-count';count.textContent=Number(c.value).toLocaleString('vi-VN')+' / '+(c.target===null?'—':Number(c.target).toLocaleString('vi-VN'));
+        const bar=document.createElement('div');bar.className='bm-loot320-bar';
+        const fill=document.createElement('i');fill.style.width=(c.target>0 ? Math.min(100,Math.max(0,100*c.value/c.target)) : 0)+'%';bar.append(fill);
+        row.append(name,count,bar);lootRows.append(row);
+      });
+      lootRows.dataset.key=sig;
+    }
+  }
+  const metric=(snapshot.counters||[]).find(c=>!String(c.id).startsWith('loot-')) || null;
+  let value='';
+  if(metric)value=metric.label+': '+metric.value.toLocaleString('vi-VN')+(metric.target===null?'':' / '+metric.target.toLocaleString('vi-VN'))+(metric.unit?' '+metric.unit:'');
+  put('metric',value);field('metric').hidden=!metric;field('metric').title=metric?.scope || '';
+  put('compact',loot.length ? loot[0].label+' '+loot[0].value+'/'+(loot[0].target===null?'—':loot[0].target) : (snapshot.state==='idle'?'Chọn tác vụ':snapshot.task));
+  field('compact').hidden=!minimized;field('compact').title=loot.length?'Vật phẩm ưu tiên · '+loot[0].label+' (đã ghi nhận từ lần đặt lại)':snapshot.task+(value?' · '+value:'');
+  const primary=node.querySelector('[data-a="pause"]');
+  primary.textContent=snapshot.controls.primary.label;primary.disabled=!snapshot.controls.primary.enabled;
+  primary.dataset.command=snapshot.controls.primary.command;primary.dataset.revision=snapshot.revision;
+  primary.title=snapshot.controls.primary.command==='pause'?'Tạm dừng và giữ tác vụ hiện tại':snapshot.controls.primary.command==='resume'?'Tiếp tục tác vụ đã tạm dừng':snapshot.controls.primary.command==='retry'?'Thử lại luồng đã dừng vì lỗi':'Bắt đầu bằng cấu hình đã chọn';
+  node.querySelector('[data-a="stop"]').title='Dừng phiên farm; giữ cấu hình đã lưu';
+  const collapse=node.querySelector('[data-a="min"]');
+  collapse.textContent=node.dataset.density==='expanded'?'−':node.dataset.density==='mini'?'▣':'▤';collapse.setAttribute('aria-expanded',String(!minimized));
+  collapse.setAttribute('aria-label','Đổi HUD: Gọn / Mở rộng / Mini, giữ nguyên phiên farm');collapse.title='Đổi HUD: '+node.dataset.density+' → '+({compact:'Mở rộng',expanded:'Mini',mini:'Gọn'}[node.dataset.density]);
+}
+
+let hudEl = null
+document.addEventListener('kenrori:hud-density35',event=>{
+  const mode=event.detail?.mode;
+  if(!['mini','compact','expanded'].includes(mode))return;
+  if(hudEl){hudEl.dataset.density=mode;hudEl.classList.toggle('bm-min',mode==='mini');}
+  renderHud(true);
+});
+const barHtml = (label, cur, target, cls, fmt = fmtNum)=>{
+  const pct = Math.max(0, Math.min(100, target>0 ? cur/target*100 : 0))
+  return `<div class="bm-bar"><div class="bm-bl"><span>${label}</span><span>${fmt(cur)} / ${fmt(target)}</span></div>`
+    + `<div class="bm-bt"><div class="bm-bf ${cls}" style="width:${pct.toFixed(1)}%"></div></div></div>`
+}
+const buildHud = ()=>{
+  ensureCss()
+  const el = document.createElement("div")
+  el.id = "bm-hud"
+  el.innerHTML = HUD31_TEMPLATE
+  const pos = GM_getValue("hudPos")
+  if(pos && Number.isFinite(pos.x) && Number.isFinite(pos.y)){ el.style.left = Math.max(0, Math.min(pos.x, innerWidth-310-8))+"px"; el.style.top = Math.max(0, Math.min(pos.y, innerHeight-40))+"px" }
+  else{ el.style.right = "10px"; el.style.top = "70px" }
+  const density35=GM_getValue('hudDensity35',GM_getValue('hudMin')?'mini':'compact');
+  el.dataset.density=['mini','compact','expanded'].includes(density35)?density35:'compact';
+  el.classList.toggle('bm-min',el.dataset.density==='mini');
+  const head = el.querySelector(".bm-head")
+  head.addEventListener("pointerdown", ev=>{
+    if(ev.target.closest("button") || el.classList.contains("bm-dock")){return}
+    const r = el.getBoundingClientRect(); const dx = ev.clientX-r.left; const dy = ev.clientY-r.top
+    head.setPointerCapture(ev.pointerId)
+    const move = e=>{
+      el.style.left = Math.max(0, Math.min(innerWidth-(el.offsetWidth||310)-8, e.clientX-dx))+"px"
+      el.style.top = Math.max(0, Math.min(innerHeight-(el.offsetHeight||40)-8, e.clientY-dy))+"px"; el.style.right = "auto"
+    }
+    const up = ()=>{
+      head.removeEventListener("pointermove", move); head.removeEventListener("pointerup", up); head.removeEventListener("pointercancel", up)
+      const rr = el.getBoundingClientRect(); GM_setValue("hudPos", {x:Math.round(rr.left), y:Math.round(rr.top)})
+    }
+    head.addEventListener("pointermove", move); head.addEventListener("pointerup", up); head.addEventListener("pointercancel", up)
+  })
+  el.addEventListener("click", ev=>{
+    const button = ev.target.closest("button")
+    const a = button?.dataset.a
+    if(!a || button.disabled){return}
+    ev.stopPropagation()
+    if(a==="min"){
+      const order=['compact','expanded','mini'];
+      const next=order[(order.indexOf(el.dataset.density)+1)%order.length];
+      el.dataset.density=next;el.classList.toggle('bm-min',next==='mini');
+      GM_setValue('hudDensity35',next);GM_setValue('hudMin',next==='mini');renderHud(true)
+    }else if(a==="pause"){
+      handleSessionCommand31(JSON.stringify({command:button.dataset.command,revision:button.dataset.revision}))
+    }else if(a==="stop")handleSessionCommand31("stop")
+    else if(a==="details")openAssistant31()
+  })
+  return el
+}
+// Vị trí HUD: "dock" = gắn ngay dưới phần game (mặc định, hợp với chia đôi màn hình), "float" = khung nổi kéo thả
+const hudMode = ()=>GM_getValue("hudMode") || "dock"
+document.addEventListener("click", ev=>{ if(!ev.target.closest?.("#bm-hud")){ document.querySelector("#bm-hud .bm-more.open")?.classList.remove("open") } }, true)
+// Gắn ở CUỐI khung game (#wrapper, sau thanh menu dưới), không nhét vào giữa ".contents":
+// một số trang (chọn party / summon của Sandbox…) có nút bấm đặt cố định ở đáy .contents → HUD từng che mất nút.
+// Bản 02m nhét HUD VÀO TRONG #wrapper → có trang game bị đứng / trống. Giờ đặt HUD NGAY SAU #wrapper (bên ngoài khung
+// game, game không đụng tới), rộng bằng khung game. Chưa có #wrapper thì dùng cách cũ (cuối .contents).
+const placeHud = ()=>{
+  if(hudMode()==="dock"){
+    const wrap = document.querySelector("#wrapper")
+    hudEl.classList.add("bm-dock")
+    if(wrap && wrap.parentElement){
+      if(hudEl.previousElementSibling!==wrap){ wrap.insertAdjacentElement("afterend", hudEl) }
+      const w = wrap.offsetWidth
+      if(w>0 && hudEl.style.width!==(w-6)+"px"){ hudEl.style.width = (w-6)+"px" }
+      return
+    }
+    const host = document.querySelector(".contents")
+    if(host){ hudEl.style.width = ""; if(hudEl.parentElement!==host || host.lastElementChild!==hudEl){ host.appendChild(hudEl) } return }
+    hudEl.classList.remove("bm-dock")   // chưa có khung game: tạm nổi
+  }else{ hudEl.classList.remove("bm-dock") }
+  if(hudEl.style.width){ hudEl.style.width = "" }
+  if(hudEl.parentElement!==document.body){ document.body.appendChild(hudEl) }
+  // giữ khung nổi luôn nằm trong cửa sổ (khi chia đôi màn hình / đổi kích thước)
+  const r = hudEl.getBoundingClientRect()
+  if(r.right > innerWidth || r.left < 0){ hudEl.style.right = "auto"; hudEl.style.left = Math.max(0, innerWidth-r.width-8)+"px" }
+  if(r.bottom > innerHeight && r.height < innerHeight){ hudEl.style.top = Math.max(0, innerHeight-r.height-8)+"px" }
+}
+const renderHud = ()=>{
+  // Keep Assistant telemetry alive even when the HUD is hidden.
+  const snapshot=publishSession31()
+  if(!document.body){return}
+  syncKenroriVisualTheme();
+  if(GM_getValue("hudHidden")){hudEl?.remove();hudEl=null;return}
+  document.body.classList.toggle("bm-clean",!GM_getValue("oldUi"))
+  if(!hudEl)hudEl=buildHud()
+  placeHud()
+  hudEl.style.display=stateUI31().surface==="game" ? "" : "none"
+  if(snapshot)updateHud31(hudEl,snapshot,hudEl.classList.contains("bm-min"))
+  syncCoreViewport311()
+}
+
+/* ---- Xuất / nhập cài đặt ---- */
+const EXPORT_KEYS = ["autoQuests", "macros", "scenarioSpeed", "reloadOnAttack", "keepBackground", "userCfg", "notifyCfg",
+  "questLabels", "sandboxSupporterRoutes", "beepOn", "unlockedExtra", "hudPos", "hudMin", "hudDensity35", "hudMode", "finderFarm", "oldUi", "paceByMode", "unf", "lootTargets", "summonBan", "bpItems", "autoPotion", "skipAnim", "skillBan", "partySkills", "ougiReload", "kenrori.gbf.v1"]
+const exportSettings = ()=>{
+  const data = {_app:"battle-macros", _version:(typeof GM_info!=="undefined" ? GM_info.script.version : "?"), _at:new Date().toISOString()}
+  for(const k of EXPORT_KEYS){ const v = GM_getValue(k); if(v!==undefined){ data[k] = v } }
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type:"application/json"})
+  const a = document.createElement("a")
+  a.href = URL.createObjectURL(blob)
+  a.download = "battle-macros-settings-"+new Date().toISOString().slice(0,10)+".json"
+  document.body.appendChild(a); a.click(); a.remove()
+  setTimeout(()=>URL.revokeObjectURL(a.href), 5000)
+  toast("Đã xuất cài đặt (file có chứa webhook, đừng chia sẻ)")
+}
+/* ---- Preset: lưu trong bộ nhớ của trang game (localStorage), nên GỠ script rồi cài lại vẫn còn ----
+   (chỉ mất khi xóa dữ liệu duyệt web của trang Granblue hoặc đổi trình duyệt / máy → dùng thêm "Xuất cài đặt" ra file cho chắc) */
+const PRESET_LS = "bm_presets_v1", BACKUP_LS = "bm_autobackup_v1"
+const lsGet = k=>{ try{ return JSON.parse(localStorage.getItem(k) || "null") }catch(e){ return null } }
+const lsSet = (k, v)=>{ try{ localStorage.setItem(k, JSON.stringify(v)); return true }catch(e){ log("Không lưu được vào bộ nhớ trang:", String(e).slice(0, 80)); return false } }
+const snapshotSettings = ()=>{ const d = {}; for(const k of EXPORT_KEYS){ const v = GM_getValue(k); if(v!==undefined){ d[k] = v } }; return d }
+const getPresets = ()=>lsGet(PRESET_LS) || {}
+const savePreset = name=>{
+  name = String(name || "").trim().slice(0, 40); if(!name){ return toast("Nhập tên preset trước") }
+  const ps = getPresets()
+  if(ps[name] && !confirm("Ghi đè preset \""+name+"\"?")){return false}
+  ps[name] = {at:Date.now(), data:snapshotSettings()}
+  if(lsSet(PRESET_LS, ps)){ toast("💾 Đã lưu preset \""+name+"\""); log("Lưu preset", name); return true }
+  return false
+}
+const loadPreset = name=>{
+  const p = getPresets()[name]; if(!p){return}
+  if(!confirm("Dùng preset \""+name+"\"? Cài đặt hiện tại sẽ bị thay (nên lưu lại thành preset trước nếu cần).")){return}
+  for(const k of EXPORT_KEYS){ if(k in p.data){ GM_setValue(k, p.data[k]) } }
+  log("Dùng preset", name)
+  reloadPage("dùng preset "+name)
+}
+const deletePreset = name=>{
+  if(!confirm("Xóa preset \""+name+"\"?")){return false}
+  const ps = getPresets(); delete ps[name]; lsSet(PRESET_LS, ps); return true
+}
+// Sao lưu tự động (mỗi lần lưu cài đặt + 10 phút/lần) → cài lại script sẽ được hỏi khôi phục
+const autoBackup = ()=>{ const d = snapshotSettings(); if(Object.keys(d).length){ lsSet(BACKUP_LS, {at:Date.now(), data:d}) } }
+const offerRestore = ()=>{
+  const fresh = GM_getValue("autoQuests")===undefined && GM_getValue("macros")===undefined && GM_getValue("finderFarm")===undefined
+  if(!fresh || GM_getValue("restoreAsked")){return}
+  GM_setValue("restoreAsked", true)
+  const b = lsGet(BACKUP_LS); const n = Object.keys(getPresets()).length
+  if(!b?.data && !n){return}
+  if(b?.data && confirm("Battle macros: tìm thấy cài đặt cũ (sao lưu lúc "+new Date(b.at).toLocaleString()+")"+(n ? " và "+n+" preset" : "")+". Khôi phục lại?")){
+    for(const k of EXPORT_KEYS){ if(k in b.data){ GM_setValue(k, b.data[k]) } }
+    reloadPage("khôi phục cài đặt sau khi cài lại")
+  }else if(n){ toast("Còn "+n+" preset đã lưu: ⚙ → Khác → Preset") }
+}
+const importSettings = file=>{
+  const rd = new FileReader()
+  rd.onload = ()=>{
+    try{
+      const data = JSON.parse(rd.result)
+      if(data._app!=="battle-macros"){ return toast("File không phải cài đặt Battle macros") }
+      const keys = EXPORT_KEYS.filter(k=>k in data)
+      if(!confirm("Nhập "+keys.length+" mục cài đặt từ file? Cài đặt hiện tại sẽ bị ghi đè.")){return}
+      for(const k of keys){ GM_setValue(k, data[k]) }
+      reloadPage("nhập cài đặt từ file")
+    }catch(e){ toast("Không đọc được file: "+String(e).slice(0,60)) }
+  }
+  rd.readAsText(file)
+}
+
+/* ---- Bảng cài đặt ---- */
+/* ---- Tab "Trận này": tốc độ, auto farm, chiến thuật, kế hoạch theo turn (thay menu cũ) ---- */
+const actLabel = a=>{
+  if(a.type==="smart"){ return "🧠 Tự tối ưu" }
+  if(a.type==="skill"){ const ab = listAbilities().find(x=>x.id===String(a.ability)); return ab ? `${ab.charName}: ${ab.name}` : (a.label || "Skill "+a.ability) }
+  if(a.type==="summon"){ const sm = listAllSummons().find(x=>String(x.summon)===String(a.summon)); return "✦ "+(sm ? sm.name : (a.label || "Summon")) }
+  if(a.type==="macro"){ return "▶ "+(battleCtx?.macros?.[a.macro]?.name || "Macro "+a.macro) }
+  return a.type
+}
+const renderBattlePane = box=>{
+  box.innerHTML = ""
+  if(!battleCtx || !isBattlePage()){
+    box.innerHTML = `<div class="bm-card"><h4>Chưa ở trong trận</h4><div class="bm-cbody"><div class="bm-note">Vào một trận rồi mở lại tab này để chỉnh tốc độ, auto farm, chiến thuật và kế hoạch theo turn cho boss đó.</div></div></div>`
+    return
+  }
+  const ctx = battleCtx
+  const items = ctx.speedItems()
+  const autoItem = items.find(i=>i.value==="100")
+  const autoOn = ctx.autoFarmOn()
+  const curSpeed = items.find(i=>i.status==="selected") || items.find(i=>i.status==="selectedDefault") || items.find(i=>i.value==="0")
+  const s = ctx.autoQuests[ctx.questKey]
+  const wrapHtml = `
+    <div class="bm-card"><h4>Boss</h4><div class="bm-cbody">
+      <div class="bm-boss"></div>
+      ${sw('data-b="auto"', "Auto farm boss này")}
+      <label>Tốc độ animation</label><select data-b="speed"></select>
+      <div class="bm-note" data-b="speedNote"></div>
+    </div></div>
+    <div class="bm-card" data-b="tactic"><h4>Chiến thuật</h4><div class="bm-cbody">
+      <label>Khi vào trận, chạy macro</label><select data-b="macro"></select>
+      <label>Sau đó / các turn không có kế hoạch</label>
+      <select data-b="autoGame">
+        <option value="smart">🧠 Tự tối ưu (tự dùng skill + summon)</option>
+        <option value="full">Full auto của game</option>
+        <option value="semi">Semi auto của game</option>
+        <option value="attack">Chỉ bấm Attack</option>
+        <option value="">Không làm gì</option>
+      </select>
+      <div class="bm-note">Tự tối ưu: mỗi turn dùng buff → debuff → summon → skill sát thương đang sẵn sàng (buff ATK nhân theo nhóm, DEF địch tối đa -50%, summon cũng hưởng buff), chỉ hồi máu khi có người dưới 50% HP, rồi Attack.</div>
+      ${sw('data-b="chainBurst"', "Gom ougi để Chain Burst (giữ ougi tối đa 1 turn)")}
+      <div class="bm-note">Chain Burst: 2 ougi +25%, 3 ougi +33%, 4 ougi +50%. Bật khi party có nhiều người gần đầy thanh ougi.</div>
+    </div></div>
+    <div class="bm-card" data-b="planCard"><h4>Kế hoạch chiến đấu theo turn</h4><div class="bm-cbody">
+      <div data-b="rows"></div>
+      <div class="bm-actions"><button data-b="addRow">+ Thêm turn</button></div>
+      <div class="bm-note">Mỗi turn chạy lần lượt các hành động rồi tự Attack. "trở đi" = áp dụng cho turn đó và các turn sau. Turn không có trong kế hoạch dùng chiến thuật ở trên.</div>
+    </div></div>
+    <div class="bm-card" data-b="rulesCard"><h4>Luật theo điều kiện (nâng cao)</h4><div class="bm-cbody">
+      ${sw('data-b="rulesOn"', "Bật luật theo điều kiện")}
+      <div class="bm-note">Mỗi turn, trước kế hoạch theo turn, script xét các luật từ trên xuống. Luật nào khớp thì làm hành động của luật đó, rồi xét luật tiếp theo. Khi bật luật, "Full/Semi auto của game" được thay bằng Tự tối ưu (auto của game không cho chèn luật).</div>
+      <div data-b="ruleRows"></div>
+      <div class="bm-actions">
+        <button data-b="addRule">+ Thêm luật</button>
+        <button class="gold" data-b="belial">Nạp mẫu Belial</button>
+        <button class="dark" data-b="peek">🔍 Đọc trạng thái boss</button>
+      </div>
+      <pre data-b="peekOut" class="bm-note" style="white-space:pre-wrap;display:none;margin:8px 0 0;padding:6px;border-radius:6px;background:#050b17;border:1px solid #2f4b72"></pre>
+    </div></div>
+    <div class="bm-card"><h4>Macro đã ghi</h4><div class="bm-cbody">
+      <div class="bm-note">Ghi / sửa / xóa macro bằng danh sách macro của script.</div>
+      <div class="bm-actions"><button class="dark" data-b="openMacros">🎬 Mở danh sách macro</button></div>
+    </div></div>`
+  box.innerHTML = wrapHtml
+  const q = sel=>box.querySelector(sel)
+  q(".bm-boss").textContent = (ctx.bossName || "—") + "  ·  " + questLabel(ctx.questKey)
+  // Auto farm
+  const autoCb = q('[data-b="auto"]')
+  autoCb.checked = autoOn
+  autoCb.addEventListener("change", ()=>{
+    log("Auto farm boss này:", autoCb.checked ? "BẬT" : "TẮT", ctx.questKey)
+    if(autoCb.checked){ toast(armed ? "Đã bật. Bấm \"Lưu & tải lại\" để script bắt đầu đánh trận này." : "Đã lưu. Bấm ▶ Bắt đầu trên HUD khi muốn script chạy.") }
+    if(autoCb.checked){ autoItem?.el.click() }
+    else{ const def = items.find(i=>i.status==="selectedDefault") || items.find(i=>i.value==="0"); def?.el.click() }
+    setTimeout(()=>renderBattlePane(box), 250)
+    renderHud(true)
+  })
+  // Tốc độ
+  const spSel = q('[data-b="speed"]')
+  for(const it of items.filter(i=>i.value!=="100")){
+    const o = document.createElement("option"); o.value = it.value
+    o.textContent = it.name + (it.status==="selectedDefault" ? " (mặc định)" : "")
+    spSel.appendChild(o)
+  }
+  if(curSpeed && curSpeed.value!=="100"){ spSel.value = curSpeed.value }
+  spSel.disabled = autoOn
+  q('[data-b="speedNote"]').textContent = autoOn ? "Đang auto farm: tốc độ luôn là bỏ qua tối đa. Tắt auto farm để chỉnh tốc độ riêng." : "Áp dụng cho boss này."
+  spSel.addEventListener("change", ()=>{ items.find(i=>i.value===spSel.value)?.el.click(); setTimeout(()=>renderBattlePane(box), 250) })
+  q('[data-b="openMacros"]').addEventListener("click", ()=>{ document.body.classList.add("bm-show-macros"); closeSettings31(document.querySelector("#bm-set-wrap"),false) })
+  // Phần dưới chỉ dùng khi đã bật auto farm
+  if(!s){
+    q('[data-b="tactic"]').style.display = "none"; q('[data-b="planCard"]').style.display = "none"; q('[data-b="rulesCard"]').style.display = "none"
+    return
+  }
+  const save = ()=>{ ctx.saveQuest(); log("Đã lưu chiến thuật / kế hoạch cho", ctx.questKey) }
+  const mSel = q('[data-b="macro"]')
+  mSel.innerHTML = `<option value="">không có</option>`
+  ctx.macros.forEach((m, i)=>{ const o = document.createElement("option"); o.value = i; o.textContent = m.name; mSel.appendChild(o) })
+  mSel.value = s.macro===undefined || s.macro===null ? "" : String(s.macro)
+  mSel.addEventListener("change", ()=>{ s.macro = mSel.value==="" ? undefined : +mSel.value; save() })
+  const gSel = q('[data-b="autoGame"]')
+  gSel.value = s.autoGame ?? "full"
+  gSel.addEventListener("change", ()=>{ s.autoGame = gSel.value; save() })
+  const cbSw = q('[data-b="chainBurst"]')
+  cbSw.checked = !!s.chainBurst
+  cbSw.addEventListener("change", ()=>{ s.chainBurst = cbSw.checked; save() })
+  // Kế hoạch theo turn
+  if(!Array.isArray(s.plan2)){ s.plan2 = [] }
+  const rowsEl = q('[data-b="rows"]')
+  const addOptions = sel=>{
+    sel.innerHTML = `<option value="">+ thêm hành động…</option><option value="smart">🧠 Tự tối ưu (skill + summon)</option>`
+    const byChar = {}
+    for(const ab of listAbilities()){ (byChar[ab.charName] = byChar[ab.charName] || []).push(ab) }
+    for(const [cn, list] of Object.entries(byChar)){
+      const g = document.createElement("optgroup"); g.label = "Skill · "+cn
+      for(const ab of list){ const o = document.createElement("option"); o.value = "skill:"+ab.id; o.textContent = ab.name; g.appendChild(o) }
+      sel.appendChild(g)
+    }
+    const gs = document.createElement("optgroup"); gs.label = "Summon"
+    for(const sm of listAllSummons()){ const o = document.createElement("option"); o.value = "summon:"+sm.summon; o.textContent = sm.name; gs.appendChild(o) }
+    sel.appendChild(gs)
+    if(ctx.macros.length){
+      const gm = document.createElement("optgroup"); gm.label = "Macro đã ghi"
+      ctx.macros.forEach((m, i)=>{ const o = document.createElement("option"); o.value = "macro:"+i; o.textContent = m.name; gm.appendChild(o) })
+      sel.appendChild(gm)
+    }
+  }
+  const drawRows = ()=>{
+    rowsEl.innerHTML = ""
+    s.plan2.sort((a,b)=>a.turn-b.turn)
+    s.plan2.forEach((row, ri)=>{
+      const r = document.createElement("div"); r.className = "bm-plan-row"
+      r.innerHTML = `<div class="bm-plan-head">Turn <input type="number" min="1" class="bm-tn"> <label class="bm-from"><input type="checkbox"> trở đi</label><button class="red bm-del" title="Xóa turn này">✕</button></div>
+        <div class="bm-chips"></div><select class="bm-addact"></select>`
+      r.querySelector(".bm-tn").value = row.turn
+      r.querySelector(".bm-from input").checked = !!row.from
+      const chips = r.querySelector(".bm-chips")
+      row.actions.forEach((a, ai)=>{
+        const c = document.createElement("span"); c.className = "bm-act k-"+a.type
+        c.textContent = actLabel(a)
+        const x = document.createElement("b"); x.textContent = "✕"; x.title = "Bỏ"
+        x.addEventListener("click", ()=>{ row.actions.splice(ai, 1); save(); drawRows() })
+        c.appendChild(x); chips.appendChild(c)
+      })
+      if(!row.actions.length){ chips.innerHTML = `<span class="bm-note">(chưa có hành động — chỉ Attack)</span>` }
+      const add = r.querySelector(".bm-addact"); addOptions(add)
+      add.addEventListener("change", ()=>{
+        const v = add.value; if(!v){return}
+        const [t, id] = [v.split(":")[0], v.slice(v.indexOf(":")+1)]
+        let a
+        if(t==="smart"){ a = {type:"smart"} }
+        else if(t==="skill"){ const ab = listAbilities().find(x=>x.id===id); a = {type:"skill", ability:id, label:ab ? ab.charName+": "+ab.name : undefined} }
+        else if(t==="summon"){ const sm = listAllSummons().find(x=>String(x.summon)===id); a = {type:"summon", summon: sm ? sm.summon : id, label:sm?.name} }
+        else if(t==="macro"){ a = {type:"macro", macro:+id} }
+        if(a){ row.actions.push(a); save(); drawRows() }
+      })
+      r.querySelector(".bm-tn").addEventListener("change", e=>{ row.turn = Math.max(1, +e.target.value || 1); save(); drawRows() })
+      r.querySelector(".bm-from input").addEventListener("change", e=>{ row.from = e.target.checked; save() })
+      r.querySelector(".bm-del").addEventListener("click", ()=>{ s.plan2.splice(ri, 1); save(); drawRows() })
+      rowsEl.appendChild(r)
+    })
+    if(!s.plan2.length){ rowsEl.innerHTML = `<div class="bm-note">Chưa có kế hoạch. Bấm "+ Thêm turn".</div>` }
+  }
+  q('[data-b="addRow"]').addEventListener("click", ()=>{
+    const next = s.plan2.length ? Math.max(...s.plan2.map(r=>+r.turn||1))+1 : 1
+    s.plan2.push({turn:next, from:false, actions:[]}); save(); drawRows()
+  })
+  drawRows()
+  // ---- Luật theo điều kiện ----
+  if(!Array.isArray(s.rules)){ s.rules = [] }
+  const ruleRowsEl = q('[data-b="ruleRows"]')
+  const rulesSw = q('[data-b="rulesOn"]')
+  rulesSw.checked = !!s.rulesOn
+  rulesSw.addEventListener("change", ()=>{ s.rulesOn = rulesSw.checked; save() })
+  const fillCond = (sel, withNone)=>{
+    sel.innerHTML = (withNone ? `<option value="">(không có)</option>` : "") + COND_OPTS.map(([v, t])=>`<option value="${v}">${t}</option>`).join("")
+  }
+  const fillAct = sel=>{
+    sel.innerHTML = ""
+    const grp = (label, items)=>{ if(!items.length){return} const g = document.createElement("optgroup"); g.label = label; for(const [v, t] of items){ const o = document.createElement("option"); o.value = v; o.textContent = t; g.appendChild(o) } sel.appendChild(g) }
+    grp("Skill theo vai trò (tự tìm trong party)", Object.entries(ROLE_LABEL).map(([k, t])=>["role:"+k, t]))
+    grp("Đặc biệt", SPECIAL_ACTS)
+    const byChar = {}
+    for(const ab of listAbilities()){ (byChar[ab.charName] = byChar[ab.charName] || []).push(["skill:"+ab.id, ab.name]) }
+    for(const [cn, list] of Object.entries(byChar)){ grp("Skill · "+cn, list) }
+    grp("Summon", listAllSummons().map(sm=>["summon:"+sm.summon, sm.name]))
+    grp("Macro đã ghi", ctx.macros.map((m, i)=>["macro:"+i, m.name]))
+  }
+  const drawRules = ()=>{
+    ruleRowsEl.innerHTML = ""
+    s.rules.forEach((r, ri)=>{
+      const el = document.createElement("div"); el.className = "bm-plan-row bm-rule"
+      el.innerHTML = `<div class="bm-plan-head"><label class="bm-from"><input type="checkbox" data-r="on"> ${ri+1}.</label><input type="text" data-r="name" placeholder="tên luật (tùy chọn)" style="flex:1;min-width:0;padding:3px 6px"><button class="dark" data-r="up" title="Đưa lên trên" style="width:24px;height:22px;padding:0;border-radius:6px;font-size:11px">↑</button><button class="red" data-r="del" title="Xóa luật" style="width:24px;height:22px;padding:0;border-radius:6px;font-size:11px">✕</button></div>
+        <div class="bm-row2"><div><label>Nếu</label><select data-r="c1t"></select><input type="text" data-r="c1v" placeholder="giá trị"></div>
+        <div><label>và</label><select data-r="c2t"></select><input type="text" data-r="c2v" placeholder="giá trị"></div></div>
+        <label>Thì</label><select data-r="act"></select>
+        <div class="bm-rule-opts">
+          <label><input type="checkbox" data-r="replace"> thay kế hoạch turn này</label>
+          <label><input type="checkbox" data-r="orPause"> làm không được thì dừng + báo</label>
+          <label><input type="checkbox" data-r="once"> mỗi trận 1 lần</label>
+          <label>nghỉ <input type="number" min="0" data-r="cd" style="width:3.5em;padding:2px 4px"> turn sau khi dùng</label>
+        </div>`
+      const g = k=>el.querySelector(`[data-r="${k}"]`)
+      fillCond(g("c1t"), false); fillCond(g("c2t"), true); fillAct(g("act"))
+      g("on").checked = r.on!==false; g("name").value = r.name || ""
+      g("c1t").value = r.c1?.t || "always"; g("c1v").value = r.c1?.v ?? ""
+      g("c2t").value = r.c2?.t || ""; g("c2v").value = r.c2?.v ?? ""
+      if(r.act && ![...g("act").options].some(o=>o.value===r.act)){ const o = document.createElement("option"); o.value = r.act; o.textContent = r.act+" (không có trong trận này)"; g("act").appendChild(o) }
+      g("act").value = r.act || "role:delay"
+      g("replace").checked = !!r.replace; g("orPause").checked = !!r.orPause; g("once").checked = !!r.once; g("cd").value = +r.cd || ""
+      const syncVis = ()=>{
+        g("c1v").style.display = COND_NOVAL.has(g("c1t").value) ? "none" : ""
+        g("c2v").style.display = !g("c2t").value || COND_NOVAL.has(g("c2t").value) ? "none" : ""
+      }
+      syncVis()
+      el.addEventListener("change", ()=>{
+        r.on = g("on").checked; r.name = g("name").value.trim()
+        r.c1 = {t:g("c1t").value, v:g("c1v").value.trim()}
+        r.c2 = g("c2t").value ? {t:g("c2t").value, v:g("c2v").value.trim()} : null
+        r.act = g("act").value; r.replace = g("replace").checked; r.orPause = g("orPause").checked; r.once = g("once").checked
+        r.cd = Math.max(0, +g("cd").value || 0)
+        syncVis(); save()
+      })
+      g("del").addEventListener("click", ()=>{ s.rules.splice(ri, 1); save(); drawRules() })
+      g("up").addEventListener("click", ()=>{ if(ri>0){ [s.rules[ri-1], s.rules[ri]] = [s.rules[ri], s.rules[ri-1]]; save(); drawRules() } })
+      ruleRowsEl.appendChild(el)
+    })
+    if(!s.rules.length){ ruleRowsEl.innerHTML = `<div class="bm-note">Chưa có luật. Bấm "+ Thêm luật" hoặc "Nạp mẫu Belial".</div>` }
+  }
+  q('[data-b="addRule"]').addEventListener("click", ()=>{
+    s.rules.push({id:"r"+Date.now().toString(36), on:true, name:"", c1:{t:"diaAtLeast", v:"4"}, c2:null, act:"role:delay", replace:false, orPause:false, once:false, cd:0})
+    save(); drawRules()
+  })
+  q('[data-b="belial"]').addEventListener("click", ()=>{
+    if(s.rules.length && !confirm("Thay các luật hiện có bằng bộ luật mẫu Belial?")){return}
+    s.rules = BELIAL_RULES(); s.rulesOn = true; rulesSw.checked = true
+    if(s.chainBurst){ s.chainBurst = false; cbSw.checked = false }   // gom ougi dễ làm lệch turn dồn 15M
+    save(); drawRules(); toast("Đã nạp " + s.rules.length + " luật mẫu Belial")
+  })
+  q('[data-b="peek"]').addEventListener("click", ()=>{
+    const out = q('[data-b="peekOut"]')
+    let txt
+    try{
+      const st = readBossState(); const b = st.main
+      const roles = {delay:[], dispel:[], cleanse:[], heal:[]}
+      for(const a of listAbilities()){ for(const r of abilityRoles(a)){ roles[r]?.push(a.charName+"/"+a.name+(abilityAvailable(a.el) ? "" : " (đang hồi)")) } }
+      txt = [
+        "Boss: "+(b ? `${b.name} · HP ${b.hpPct!=null ? b.hpPct.toFixed(1)+"%" : "?"} (${fmtNum(b.hp)} / ${fmtNum(b.hpmax)}) · diamond ${b.dia ?? "?"}/${b.diaMax ?? "?"} · buff ${b.buffs ?? "?"}` : "không đọc được"),
+        "Omen / đòn chuẩn bị: "+(st.omen || "(không thấy)"),
+        "Party: "+st.party.map(p=>`${p.name || "?"} ${p.hpPct!=null ? Math.round(p.hpPct)+"%" : "?"}${p.debuffs ? " · "+p.debuffs+" debuff" : ""}`).join(" | "),
+        "Skill Delay: "+(roles.delay.join(", ") || "KHÔNG CÓ"),
+        "Skill Dispel: "+(roles.dispel.join(", ") || "KHÔNG CÓ"),
+        "Gỡ debuff: "+(roles.cleanse.join(", ") || "không có"),
+        "Hồi máu: "+(roles.heal.join(", ") || "không có"),
+        "Theo dõi trận: "+bossTrackSummary(),
+      ].join("\n")
+    }catch(err){ txt = "Lỗi khi đọc: "+String(err).slice(0, 200) }
+    out.style.display = ""; out.textContent = txt
+    log("Đọc trạng thái boss:\n"+txt)
+  })
+  drawRules()
+}
+
+const sw = (attr, text)=>`<label class="bm-sw"><span>${text}</span><input type="checkbox" ${attr}><i></i></label>`
+
+/* v3.4 unified surface: position the real Battle Macros settings UI in the Assistant main viewport.
+   This preserves existing input/save handlers, GM storage, and battle logic unchanged. */
+function syncUnifiedFarm34() {
+  const wrap=document.querySelector('#bm-set-wrap[data-unified34="true"]');
+  if(!wrap)return false;
+  const host=document.getElementById('kenrori-assistant');
+  const panel=host?.shadowRoot?.querySelector('#panel');
+  const content=host?.shadowRoot?.querySelector('#panel main');
+  if(!panel || panel.hidden || !content){return false;}
+  const r=content.getBoundingClientRect();
+  if(r.width<80 || r.height<80)return false;
+  wrap.style.setProperty('inset','auto','important');
+  wrap.style.setProperty('left',Math.round(r.left)+'px','important');
+  wrap.style.setProperty('top',Math.round(r.top)+'px','important');
+  wrap.style.setProperty('width',Math.round(r.width)+'px','important');
+  wrap.style.setProperty('height',Math.round(r.height)+'px','important');
+  return true;
+}
+function closeUnifiedFarm34() {
+  const wrap=document.querySelector('#bm-set-wrap[data-unified34="true"]');
+  if(!wrap)return false;
+  closeSettings31(wrap,true);
+  return true;
+}
+document.addEventListener('kenrori:unified:close',closeUnifiedFarm34);
+
+const openSettings = (tab)=>{
+  tab = tab || (battleCtx && isBattlePage() ? "battle" : "farm")
+  if(!document.body){return}
+  ensureCss()
+  const ui31=stateUI31(),existing31=document.querySelector("#bm-set-wrap")
+  if(ui31.assistantReady){
+    document.dispatchEvent(new CustomEvent('kenrori:assistant:farm'));
+    ui31.pendingSettingsAssistant=true;
+  }
+  ui31.settingsReturn=ui31.pendingSettingsAssistant || ui31.surface==="assistant" || (!!existing31 && ui31.settingsReturn)
+  ui31.pendingSettingsAssistant=false
+  existing31?.remove()
+  const n = notifyCfg()
+  const aq = GM_getValue("autoQuests") || {}
+  const fz = getFinder()
+  const wrap = document.createElement("div")
+  wrap.id = "bm-set-wrap"
+  wrap.addEventListener("click", ev=>{if(ev.target.closest?.('[data-a="assistant"]')){ev.stopPropagation();openAssistant31();}},true);
+  wrap.innerHTML = `
+  <div id="bm-set">
+    <div class="bm-set-head"><span>Skyfarer · Farm 3.5.0</span><button class="dark" data-a="assistant" type="button">Mở Assistant</button><button class="dark" data-a="close">Đóng</button></div>
+    <div id="bm-session31" role="group" aria-label="Điều khiển phiên farm"><strong data-session31="label" role="status" aria-live="polite">Chưa chạy</strong><button class="gold" data-a="sessionPrimary" title="Điều khiển phiên với cấu hình đã lưu">Bắt đầu</button><button data-a="sessionStop">Dừng phiên</button></div>
+    <div class="bm-tabs">
+      <button data-tab="battle">⚔ Chiến đấu</button><button data-tab="farm">🔁 Quest · Sandbox</button><button data-tab="finder">🔎 Raid Finder</button>
+      <button data-tab="speed">⚡ Nâng cao</button><button data-tab="notify">🔔 Thông báo</button><button data-tab="adv">🛠 Dữ liệu</button>
+    </div>
+    <div class="bm-scroll">
+    <div class="bm-pane" data-pane="battle"><div data-k="battleBody"></div></div>
+    <div class="bm-pane" data-pane="farm">
+      <div class="bm-card"><h4>🏆 Chế độ Unite and Fight</h4><div class="bm-cbody">
+        ${sw('data-unf="on"', "Bật khi đang có Unite and Fight")}
+        <div class="bm-note">Khi bật, Finder nhận Pending ngay khi có <b>một</b> kết quả đã sẵn sàng. Nếu game yêu cầu nhận kết quả ngay, script xử lý trước khi thử vào raid lại. Quest tự nhận Pending rồi quay về trang chọn summon. Chế độ này dùng nhịp riêng và đếm honor, số trận UnF.</div>
+        <div class="bm-row2">
+          <div><label>Dừng khi đủ honor</label><input type="number" min="0" data-unf="targetHonor" placeholder="không giới hạn"></div>
+          <div><label>Dừng sau số trận</label><input type="number" min="0" data-unf="targetBattles" placeholder="không giới hạn"></div>
+        </div>
+        <label>Nhịp mỗi turn trong UnF</label><select data-unf="pace">${PACE_OPTS}</select>
+        <div class="bm-note">Đã đánh: <b data-p="unfProg"></b></div>
+        <div class="bm-actions"><button class="dark" data-a="unfReset">Đặt lại bộ đếm UnF</button></div>
+        <div class="bm-note">Horde / EX / NM: vào trận → ⚔ Chiến đấu → bật Auto farm, kiểu đánh "Full auto của game". Meat: ghi vào ô Vật phẩm cần farm bên dưới (vd <code>Meat = 400</code>).</div>
+      </div></div>
+      <div class="bm-card"><h4>Farm lặp lại 1 boss</h4><div class="bm-cbody">
+        <div class="bm-seg" data-k="farmKind"><button data-kind="quest">⚔ Quest / Raid tự host</button><button data-kind="sandbox">🏝 Sandbox / Arcarum</button></div>
+        <div class="bm-note" data-kindnote="quest">Vào quest hoặc raid tự host rồi bật <b>Auto farm boss này</b> ở tab <b>⚔ Chiến đấu</b>. Với raid hỗ trợ, dùng <b>▶</b> trên ô boss trong Finder để tiếp tục sang raid kế tiếp.</div>
+        <div class="bm-note" data-kindnote="sandbox">Mở boss trong game rồi bật <b>Auto farm boss này</b> ở tab <b>⚔ Chiến đấu</b>. Khi đã lưu trang chuẩn bị, bạn có thể chọn boss ở đây và bấm <b>▶ Bắt đầu boss này</b>.</div>
+        <label>Boss đã bật auto farm</label>
+        <select data-k="questSel"></select>
+        <div data-k="questFields">
+          <div class="bm-row2">
+            <div><label>Số trận còn lại</label><input type="number" min="0" data-q="max" placeholder="không giới hạn"></div>
+            <div><label>Dừng sau (phút)</label><input type="number" min="0" data-q="maxMinutes" placeholder="không giới hạn"></div>
+          </div>
+          <div data-only="quest">
+          <label class="bm-chk"><input type="checkbox" data-q="skipResult"> ⏭ Bỏ qua / nhận nhanh màn kết quả</label>
+          <div class="bm-note"><b>Quest solo:</b> thắng xong vào thẳng trang chọn summon, phần thưởng vẫn nhận bình thường.<br><b>Raid tự host (kể cả raid solo của UnF / event):</b> vẫn mở trang kết quả để nhận thưởng (bỏ qua thì kết quả dồn vào Pending, sau vẫn phải mở từng trận, UnF còn chặn ngay), nhưng tải xong là quay lại trang chọn summon luôn, không chờ đóng từng popup. Honor UnF và vật phẩm cần farm vẫn được đếm.</div>
+          <label>Số half elixir được dùng</label><input type="number" min="0" data-q="maxHalfElixirs" placeholder="không giới hạn">
+          <div class="bm-note">0 = không dùng, hết AP thì dừng và báo.</div>
+          <label>Ưu tiên summon bạn bè</label><input type="text" data-q="summonPrefs" placeholder="vd: bahamut; 6:hades">
+          <div class="bm-note">Cách nhau bằng dấu ; — số trước dấu : là tab (1 lửa, 2 nước, 3 đất, 4 gió, 5 sáng, 6 tối, 0 misc).</div>
+          </div>
+          <label>Party khi bắt đầu</label>
+          <select data-q="partySet"><option value="">giữ nguyên</option><option>Set A</option><option>Set B</option><option>Ex A</option><option>Ex B</option></select>
+          <div class="bm-actions">
+            <button class="gold" data-a="sandboxStart" data-only="sandbox">▶ Bắt đầu boss này</button>
+            <button class="red" data-a="delQuest">Xóa cấu hình boss này</button>
+          </div>
+        </div>
+      </div></div>
+      <div class="bm-card"><h4>🎯 Vật phẩm / weapon cần farm (mọi chế độ)</h4><div class="bm-cbody">
+        <label>Mỗi dòng: tên = số lượng (đủ hết thì dừng)</label>
+        <textarea data-x="lootTargets" rows="3" placeholder="vd:
+Tiamat Bolt Omega = 4
+Tiamat Omega Anima = 30"></textarea>
+        <div class="bm-note">Tên chỉ cần khớp 1 phần (không phân biệt hoa thường). Đếm theo đồ rơi ở màn kết quả từ lúc đặt. Tiến độ: <b data-p="lootProg"></b></div>
+        <div class="bm-actions"><button class="dark" data-a="lootReset">Đặt lại bộ đếm vật phẩm</button></div>
+      </div></div>
+      <div class="bm-card"><h4>🚫 Summon không được call (mọi chế độ)</h4><div class="bm-cbody">
+        <label>Tên summon, cách nhau dấu phẩy</label>
+        <input type="text" data-x="summonBan" placeholder="vd: Michael, Red Hare">
+        <div class="bm-note">Áp dụng cho Tự tối ưu, luật và kế hoạch. Full Auto của game chỉ call summon đặt làm Quick Summon: chỉ khi Quick Summon bị cấm thì script mới đổi sang Tự tối ưu (chậm hơn). Nên đặt Quick Summon là summon bạn muốn dùng.</div>
+      </div></div>
+      <div class="bm-card"><h4>⛔ Skill không được dùng (mọi chế độ)</h4><div class="bm-cbody">
+        <div data-p="skillPick"></div>
+        <label>Hoặc gõ tên skill, cách nhau dấu phẩy</label>
+        <input type="text" data-x="skillBan" placeholder="vd: Exsecutio, Diva Satanica, Sariel: Ascending Shadow">
+        <div class="bm-note">Chỉ cần gõ 1 phần tên. Muốn cấm skill của riêng 1 nhân vật thì viết "Tên nhân vật: tên skill". Áp dụng cho Tự tối ưu và luật. <b>Full Auto của game không nghe script</b>: muốn Full Auto bỏ skill nào thì tắt skill đó trong cài đặt Full Auto của game.</div>
+      </div></div>
+      <div class="bm-card"><h4>💚 Tự uống thuốc (mọi chế độ)</h4><div class="bm-cbody">
+        <div class="bm-row2">
+          <div><label>Bật</label><select data-pt="on"><option value="1">Bật</option><option value="0">Tắt</option></select></div>
+          <div><label>Khi có người dưới (% máu)</label><input type="number" min="5" max="95" data-pt="below"></div>
+        </div>
+        <label>Được dùng loại nào</label>
+        <div class="bm-row2">
+          <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-pt="green"> Green Potion (1 người)</label>
+          <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-pt="blue"> Blue Potion (cả đội)</label>
+          <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-pt="elixir"> Full Elixir (cả đội)</label>
+        </div>
+        <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-pt="sticker"> Hết Blue Potion thì gửi 1 sticker trong raid để game tặng Blue Potion (mỗi raid 1 lần)</label>
+        <div class="bm-note">2 người trở lên thấp máu → Blue, rồi Full Elixir, rồi Green. 1 người → Green, rồi Blue, rồi Full Elixir. Chỉ dùng loại đã tick. Full Elixir mặc định tắt vì nó lấy từ kho Full Elixir (thứ dùng để hồi AP), trận raid lại giới hạn số lần. Mỗi turn tối đa 1 lần, chạy cả khi đang Full Auto của game.</div>
+      </div></div>
+    </div>
+    <div class="bm-pane" data-pane="finder">
+      <div class="bm-card"><h4>Cách dùng nhanh</h4><div class="bm-cbody">
+        <div class="bm-note">Mở <b>Backup Requests → Finder</b> trong game, bấm nút <b>▶</b> trên ô boss 1st–4th muốn farm (rê chuột vào ô để xem tên). Ô đang farm hiện <b>●</b>. Khi bấm ▶, script tìm raid ở ô đó trước. Pending được xử lý theo ngưỡng của lượt farm hoặc khi game báo cần nhận kết quả.</div>
+      </div></div>
+      <div class="bm-card"><h4>Tiến độ</h4><div class="bm-cbody">
+        <div class="bm-prog"><div><span>Raid</span><b data-p="joined"></b></div><div><span>Honor</span><b data-p="honor"></b></div><div><span>Điểm</span><b data-p="points"></b></div></div>
+        <label>Ô boss trong Finder</label><select data-f2="finderSlot"><option value="0">Giữ ô đang mở</option><option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option></select>
+        <div class="bm-actions">
+          <button class="gold" data-a="finderStart">▶ Bắt đầu farm Finder</button>
+          <button class="red" data-a="finderStop">■ Dừng</button>
+          <button class="dark" data-a="finderReset">Đặt lại tiến độ</button>
+        </div>
+      </div></div>
+      <div class="bm-card"><h4>Mỗi raid</h4><div class="bm-cbody">
+        <label>Honor mỗi raid (đủ thì rời raid, sang raid khác)</label>
+        <input type="number" min="0" data-f2="perRaidHonor" placeholder="để trống = đánh tới khi raid kết thúc">
+        <label>Khi đủ 3 raid hoặc Finder chưa vào được raid mới</label>
+        <select data-f2="fullSlots"><option value="wait">Chờ ở Finder rồi thử lại (không đánh thêm)</option><option value="fight">Vào lại 1 raid đã tham gia đánh thêm (giúp raid xong sớm để có slot)</option></select>
+        <label>Thời gian chờ / đánh thêm (giây)</label><input type="number" min="5" max="180" data-f2="revisitSec" placeholder="20">
+        <div class="bm-note">Chờ ở Finder: bao lâu thì thử vào raid mới lại. Đánh thêm: đánh raid cũ bao lâu rồi quay về Finder. Từ 5 đến 180 giây, mặc định 20.</div>
+        <div class="bm-note">Raid đã rời vẫn chiếm slot cho tới khi boss bị hạ. Nếu chọn đánh thêm, script kiểm tra Recent khi Finder chưa vào được raid mới và chỉ mở raid đang tham gia.</div>
+        <label>Tên nhân vật của bạn trong game</label><input type="text" data-f2="myName" placeholder="vd: Ken">
+        <div class="bm-note">Dùng để tìm đúng dòng honor (số …pt) của bạn trong danh sách người chơi.</div>
+      </div></div>
+      <div class="bm-card"><h4>Hết BP</h4><div class="bm-cbody">
+        <label>Khi game báo không đủ BP để vào raid</label>
+        <select data-bp="mode"><option value="off">Dừng và báo (không dùng item)</option><option value="berry">Dùng Soul Berry</option><option value="balm">Dùng Soul Balm</option></select>
+        <div class="bm-row2">
+          <div><label>Dùng tối đa (cái)</label><input type="number" min="0" data-bp="max" placeholder="0 = không dùng"></div>
+          <div><label>Đã dùng</label><input type="text" data-bp="used" disabled></div>
+        </div>
+        <div class="bm-note">Nếu game của bạn đã tự hồi BP khi vào raid thì cứ để "Dừng và báo". Đổi số tối đa hoặc bấm nút dưới để đếm lại từ 0.</div>
+        <div class="bm-actions"><button class="dark" data-a="bpReset">Đếm lại từ 0</button></div>
+      </div></div>
+      <div class="bm-card"><h4>Dừng hẳn khi (đạt 1 cái là dừng)</h4><div class="bm-cbody">
+        <div class="bm-row2">
+          <div><label>Số raid</label><input type="number" min="0" data-f2="targetRaids" placeholder="không giới hạn"></div>
+          <div><label>Tổng honor</label><input type="number" min="0" data-f2="targetHonor" placeholder="không giới hạn"></div>
+          <div><label>Điểm event</label><input type="number" min="0" data-f2="targetPoints" placeholder="không giới hạn"></div>
+          <div><label>Thời gian (phút)</label><input type="number" min="0" data-f2="maxMinutes" placeholder="không giới hạn"></div>
+        </div>
+      </div></div>
+      <div class="bm-card"><h4>Chọn raid</h4><div class="bm-cbody">
+        <label>Chỉ vào raid có tên chứa (thường để trống khi dùng nút ▶)</label><input type="text" data-f2="nameFilter" placeholder="để trống = mọi raid trong ô boss đang chọn">
+        <div class="bm-row2">
+          <div><label>HP raid từ (%)</label><input type="number" min="0" max="100" data-f2="minHp"></div>
+          <div><label>đến (%)</label><input type="number" min="0" max="100" data-f2="maxHp"></div>
+        </div>
+        <label>Ưu tiên</label>
+        <select data-f2="prefer"><option value="hp">Còn nhiều HP nhất (honor cao)</option><option value="few">Ít người nhất</option><option value="first">Đầu danh sách (mới nhất)</option></select>
+        <label>Làm mới mỗi (giây)</label><input type="number" min="3" data-f2="refreshSec">
+        <label>Nhận Pending sớm từ … kết quả đã sẵn sàng</label><input type="number" min="1" max="4" data-f2="claimEvery">
+        <div class="bm-note">Nhập từ 1 đến 4. Finder dùng số kết quả game hiển thị hoặc raid đã xác nhận hoàn tất. Nếu game yêu cầu nhận kết quả để vào raid, script xử lý ngay.</div>
+        <div class="bm-note">Raid vào từ Finder dùng Full Auto nếu boss chưa có macro. Thẻ bấm chưa phản hồi được thử lại sau 8 giây. Raid game báo đầy hoặc đã kết thúc được bỏ qua 10 phút.</div>
+        <details><summary>Nâng cao</summary>
+          <label>Trang danh sách raid (tự nhớ khi bấm ▶)</label><input type="text" data-f2="url" placeholder="#quest/assist">
+          <label>Nhãn honor (cách nhau dấu phẩy)</label><input type="text" data-f2="honorLabels">
+          <label>Nhãn điểm (cách nhau dấu phẩy)</label><input type="text" data-f2="pointLabels">
+          <div class="bm-note">Nhãn honor / điểm ở màn kết quả — nếu tiến độ không tăng, bấm 📋 gửi log để chỉnh.</div>
+        </details>
+      </div></div>
+    </div>
+    <div class="bm-pane" data-pane="speed">
+      <div class="bm-card"><h4>Tốc độ</h4><div class="bm-cbody">
+        ${sw('data-u="fastLoop"', "Vòng lặp nhanh (thấy nút là bấm)")}
+        <div class="bm-note">Tắt nếu bị bấm hụt / kẹt. Cần tải lại trang.</div>
+        ${sw('data-g="reloadOnAttack"', "Reload sau khi Attack")}
+        <div class="bm-note bm-note311">Tải lại trang sau thao tác Attack. Lựa chọn Ougi bên dưới chỉ chỉnh cách chờ khi nhân vật chính dùng Charge Attack / 奥義. Khi cần chẩn đoán, Copy log có lý do reload gần nhất.</div>
+        <div class="bm-row2">
+          <div><label>Turn có ougi của nhân vật chính</label><select data-ou="mode"><option value="auto">Chờ ougi xong rồi reload (tự học thời gian)</option><option value="off">Reload ngay như mọi turn</option></select></div>
+          <div><label>Thời gian chờ hiện tại (giây)</label><input type="number" min="0" max="8" step="0.25" data-ou="wait"></div>
+        </div>
+        <div class="bm-note">Thử nghiệm: reload ngay sau ougi hay bị lockout ở turn sau. Chế độ "chờ" sẽ đợi thêm vài giây (coi như hoạt cảnh ougi của nhân vật chính đã chạy xong) rồi mới reload. Bị lockout thì tự chờ lâu hơn 0.5s, 5 lần liền không bị thì thử ngắn bớt. Log ghi "Reload sau ougi: …" để bạn so sánh.</div>
+        ${sw('data-g="skipAnim"', "Bỏ qua hoạt cảnh khi auto farm")}
+        <div class="bm-note">Tắt: game chạy đủ hoạt cảnh như khi bạn tự chơi (chậm hơn nhiều, và nhịp bên dưới không còn tác dụng). Bật: bỏ hoạt cảnh, nhịp dưới đây là thời gian tối thiểu mỗi turn, chỉnh riêng cho từng chế độ (đổi nhanh tại Chi tiết → Công cụ phiên & chẩn đoán).</div>
+        <div class="bm-row2">
+          <div><label>⚔ Quest / Raid tự host</label><select data-pace="quest">${PACE_OPTS}</select></div>
+          <div><label>🏝 Sandbox / Arcarum</label><select data-pace="sandbox">${PACE_OPTS}</select></div>
+          <div><label>🔎 Raid Finder</label><select data-pace="finder">${PACE_OPTS}</select></div>
+        </div>
+        <div class="bm-note">Quá nhanh máy chủ sẽ báo "lockout" và bắt chờ; script tự chậm lại khi gặp. Log hay có "Lockout" thì chọn Bình thường. Nhịp chỉ để tránh lockout, không làm script khó bị phát hiện hơn.</div>
+      </div></div>
+      <div class="bm-card"><h4>Chạy nền</h4><div class="bm-cbody">
+        ${sw('data-g="keepBackground"', "Hỗ trợ chạy khi tab bị ẩn")}
+        <div class="bm-note bm-note311">Cần tải lại trang. Sau khi chuyển ứng dụng, mở Tự kiểm tra để xem cơ chế đang hoạt động. Việc tiếp tục chạy khi khóa màn hình hoặc ứng dụng bị hệ điều hành đóng cần kiểm tra trên thiết bị của bạn.</div>
+      </div></div>
+    </div>
+    <div class="bm-pane" data-pane="notify">
+      <div class="bm-card"><h4>Discord / Telegram</h4><div class="bm-cbody"><div class="bm-note bm-note311">Tùy chọn nhận thông báo từ công cụ. Để trống nếu không dùng; chỉ bấm Gửi thử khi đã nhập kênh nhận của bạn.</div>
+        <label>Discord webhook</label><input type="password" data-n="discord" placeholder="https://discord.com/api/webhooks/...">
+        <div class="bm-row2">
+          <div><label>Telegram bot token</label><input type="password" data-n="tgToken" autocomplete="off"></div>
+          <div><label>Telegram chat id</label><input type="text" data-n="tgChat"></div>
+        </div>
+        <div class="bm-actions"><button data-a="testNotify">Gửi thử</button></div>
+        ${sw('data-g="beepOn"', "Âm báo trên máy")}
+      </div></div>
+      <div class="bm-card"><h4>Dừng khi game chặn</h4><div class="bm-cbody">
+        <div class="bm-note">Tool dừng hẳn khi game hiện Access Verification hoặc hộp thoại có tiêu đề エラー. Xử lý hộp thoại trong game rồi bấm ▶ để bắt đầu lại.</div>
+      </div></div>
+    </div>
+    <div class="bm-pane" data-pane="adv">
+      <div class="bm-card"><h4>Hiển thị</h4><div class="bm-cbody">
+        <label>Vị trí HUD</label>
+        <select data-k="hudMode"><option value="dock">Gắn ngay dưới game (hợp chia đôi màn hình)</option><option value="float">Khung nổi, kéo thả được</option></select>
+      </div></div>
+      <div class="bm-card"><h4>Quét party / kho đồ (để phân tích)</h4><div class="bm-cbody">
+        <div class="bm-note" data-p="scanStatus"></div>
+        <div class="bm-actions">
+          <button class="gold" data-a="scanOn">▶ Bật quét</button>
+          <button class="dark" data-a="scanOff">⏹ Tắt quét</button>
+          <button data-a="scanExport">📤 Xuất file</button>
+          <button class="red" data-a="scanClear">🗑 Xóa</button>
+        </div>
+        <div class="bm-note">Khi đang bật, hãy mở lần lượt: <b>Party</b> của từng element (tab Character, Weapon, Summon), danh sách <b>Weapons</b>, <b>Summons</b>, <b>Characters</b> (lật hết các trang), và màn <b>Class</b>. Xong bấm Xuất file rồi gửi file đó. File chứa dữ liệu game của tài khoản bạn (ID người chơi, đồ đang có), không có mật khẩu.</div>
+      </div></div>
+      <div class="bm-card"><h4>Chống treo</h4><div class="bm-cbody">
+        ${sw('data-u="debug"', "Ghi log ra Console (F12)")}
+        <div class="bm-row2">
+          <div><label>Treo (giây) thì reload</label><input type="number" min="30" data-u="stuckSec"></div>
+          <div><label>Lỗi mạng: thử lại (lần)</label><input type="number" min="0" data-u="maxErrorRetries"></div>
+        </div>
+      </div></div>
+      <div class="bm-card"><h4>Hồ sơ chạy (Preset)</h4><div class="bm-cbody">
+        <div class="bm-row2">
+          <div><label>Tên hồ sơ chạy</label><input type="text" data-k="presetName" placeholder="vd: Finder Martial, Sandbox lửa"></div>
+          <div><label>&nbsp;</label><div class="bm-actions" style="margin:0"><button class="gold" data-a="presetSave">Lưu cài đặt hiện tại</button></div></div>
+        </div>
+        <div data-p="presetList"></div>
+        <div class="bm-note bm-note311">Hồ sơ chạy (Preset) lưu một bộ cấu hình để dùng lại. Khi bấm Dùng, các cài đặt có trong hồ sơ được áp dụng. Preset gồm các cài đặt: boss đã bật auto farm, macro, luật, kế hoạch, Finder, tốc độ, thuốc, skill/summon cấm… Lưu trong trình duyệt ở trang Granblue nên gỡ script rồi cài lại vẫn còn (lần đầu cài lại, script sẽ hỏi khôi phục). Chỉ mất khi xóa dữ liệu duyệt web hoặc đổi trình duyệt / máy, nên thỉnh thoảng bấm thêm <b>Xuất cài đặt</b> ra file để giữ cho chắc.</div>
+      </div></div>
+      <div class="bm-card"><h4>Dữ liệu</h4><div class="bm-cbody">
+        <div class="bm-actions">
+          <button class="gold" data-a="selfCheck">🩺 Tự kiểm tra</button>
+          <button data-a="copyLog">📋 Copy log</button>
+          <button data-a="export">Xuất cài đặt</button>
+          <button data-a="import">Nhập cài đặt</button>
+          <button class="dark" data-a="resetStats">Reset thống kê</button>
+          <button class="red" data-a="resetCfg">Về mặc định</button>
+        </div>
+        <input type="file" accept=".json,application/json" data-k="importFile" style="display:none">
+        <div class="bm-note">Xuất/nhập gồm macro, cài đặt farm, Finder, thông báo. Dùng để sao lưu hoặc chuyển máy.</div>
+      </div></div>
+    </div>
+    </div>
+    <div class="bm-foot"><button class="dark" data-a="close">Đóng</button><button data-a="save">Lưu</button><button class="gold" data-a="saveReload">Lưu & tải lại</button></div>
+  </div>`
+  const q = sel=>wrap.querySelector(sel)
+  const qa = sel=>[...wrap.querySelectorAll(sel)]
+  const showTab = t=>{
+    qa(".bm-tabs button").forEach(b=>b.classList.toggle("on", b.dataset.tab===t))
+    qa(".bm-pane").forEach(p=>p.classList.toggle("on", p.dataset.pane===t))
+  }
+  qa(".bm-tabs button").forEach(b=>b.addEventListener("click", ()=>showTab(b.dataset.tab)))
+  // Thẻ thu gọn được: bấm tiêu đề để mở / đóng, script nhớ lựa chọn. Thẻ ít dùng mặc định đóng cho đỡ dài.
+  {
+    const saved = GM_getValue("setCollapsed") || {}
+    const defClosed = /Kế hoạch chiến đấu|Luật theo điều kiện|Unite and Fight|Hết BP|Dừng hẳn khi|Quét party|Chống treo|Chạy nền|Dừng khi game chặn|Macro đã ghi/
+    for(const card of qa(".bm-card")){
+      const h = card.querySelector(":scope > h4"); if(!h){continue}
+      const key = h.textContent.trim()
+      let closed = key in saved ? saved[key] : defClosed.test(key)
+      if(/Unite and Fight/.test(key) && getUnf().on){ closed = false }   // đang bật UnF thì luôn mở
+      card.classList.toggle("closed", !!closed)
+      h.addEventListener("click", ()=>{
+        card.classList.toggle("closed")
+        const m = GM_getValue("setCollapsed") || {}; m[key] = card.classList.contains("closed"); GM_setValue("setCollapsed", m)
+      })
+    }
+  }
+  showTab(tab)
+  try{ renderBattlePane(q('[data-k="battleBody"]')) }catch(e){ console.error("[Battle macros] tab Trận này lỗi:", e) }
+  // Farm
+  const sel = q('[data-k="questSel"]')
+  const isSandboxKey = k=>!!sandboxKind(k, aq[k])
+  let farmKind = (battleCtx && isSandboxKey(battleCtx.questKey)) || isSandboxKey(farmingQuest) ||
+    SANDBOX_AREA_RE.test(currentHash()) ? "sandbox" : "quest"
+  let keys = []
+  const fillKeys = ()=>{
+    sel.innerHTML = ""; sel.disabled = false
+    keys = Object.keys(aq).filter(k=>aq[k] && k!=="finder" && !aq[k].fromFinder && (farmKind==="sandbox")===isSandboxKey(k))
+    for(const k of keys){
+      const o = document.createElement("option"); o.value = k
+      o.textContent = questLabel(k) + (k===farmingQuest ? " (đang farm)" : "")
+      sel.appendChild(o)
+    }
+    q('[data-k="questFields"]').style.display = keys.length ? "" : "none"
+    if(!keys.length){ const o = document.createElement("option"); o.textContent = "(chưa bật auto farm boss nào)"; sel.appendChild(o); sel.disabled = true }
+    if(farmingQuest && keys.includes(String(farmingQuest))){ sel.value = String(farmingQuest) }
+    qa("[data-kind]").forEach(b=>b.classList.toggle("on", b.dataset.kind===farmKind))
+    qa("[data-kindnote]").forEach(n=>{ n.style.display = n.dataset.kindnote===farmKind ? "" : "none" })
+    qa("[data-only]").forEach(n=>{ n.style.display = n.dataset.only===farmKind ? "" : "none" })
+    fillQuest()
+  }
+  qa("[data-kind]").forEach(b=>b.addEventListener("click", ()=>{ farmKind = b.dataset.kind; fillKeys() }))
+  // Compare against the values loaded into this form, not against live counters.
+  const questFieldBaseline311 = new Map()
+  const rememberQuestFields311 = ()=>{
+    questFieldBaseline311.clear()
+    qa("[data-q]").forEach(e=>questFieldBaseline311.set(e.dataset.q, e.type==="checkbox" ? !!e.checked : String(e.value)))
+  }
+  const fillQuest = ()=>{
+    const s = (GM_getValue("autoQuests") || {})[sel.value]
+    questFieldBaseline311.clear()
+    if(!s){return}
+    qa("[data-q]").forEach(e=>{
+      const v = s[e.dataset.q]
+      if(e.type==="checkbox"){ e.checked = !!v; return }
+      e.value = (v===undefined || v===null || (e.type==="number" && v<0)) ? "" : v
+    })
+    rememberQuestFields311()
+  }
+  sel.addEventListener("change", fillQuest); fillKeys()
+  // Finder
+  const fillProg = f=>{ q('[data-p="joined"]').textContent = String(f.joined); q('[data-p="honor"]').textContent = fmtNum(f.honor); q('[data-p="points"]').textContent = fmtNum(f.points) }
+  fillProg(fz)
+  const fillScan = ()=>{ const st = scanState(); q('[data-p="scanStatus"]').textContent = (st.on ? "🟢 Đang quét" : "⚪ Đang tắt") + " · đã lưu "+(st.count||0)+" mục (" + Math.round((st.bytes||0)/1024) + " KB)" }
+  fillScan()
+  q('[data-x="lootTargets"]').value = GM_getValue("lootTargets") || ""
+  q('[data-p="lootProg"]').textContent = lootProgressText()
+  q('[data-x="summonBan"]').value = GM_getValue("summonBan") || ""
+  q('[data-x="skillBan"]').value = GM_getValue("skillBan") || ""
+  // Danh sách skill của party (lấy từ trận gần nhất) → tick để cấm
+  {
+    const box = q('[data-p="skillPick"]'); const inp = q('[data-x="skillBan"]')
+    const ps = GM_getValue("partySkills")
+    const esc = t=>String(t).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c])
+    const entries = ()=>inp.value.split(/[,;\n]/).map(x=>x.trim()).filter(Boolean)
+    const isOn = (ch, sk)=>entries().some(e=>e.toLowerCase()===(ch+": "+sk).toLowerCase() || e.toLowerCase()===sk.toLowerCase())
+    if(!ps?.groups?.length){
+      box.innerHTML = `<div class="bm-note">Vào 1 trận với party muốn dùng, script sẽ hiện danh sách skill ở đây để tick chọn.</div>`
+    }else{
+      box.innerHTML = `<label>Tick skill KHÔNG cho dùng (party của trận gần nhất)</label>` + ps.groups.map(g=>
+        `<div class="bm-skg"><div class="bm-skc">${esc(g.ch)}</div>` + g.skills.map(sk=>
+          `<label class="bm-skl"><input type="checkbox" data-ch="${esc(g.ch)}" data-sk="${esc(sk)}"> ${esc(sk)}</label>`).join("") + `</div>`).join("")
+      const sync = ()=>{ for(const cb of box.querySelectorAll("input[data-sk]")){ cb.checked = isOn(cb.dataset.ch, cb.dataset.sk) } }
+      sync()
+      box.addEventListener("change", ev=>{
+        const cb = ev.target.closest("input[data-sk]"); if(!cb){return}
+        const key = cb.dataset.ch+": "+cb.dataset.sk
+        let list = entries().filter(e=>e.toLowerCase()!==key.toLowerCase() && e.toLowerCase()!==cb.dataset.sk.toLowerCase())
+        if(cb.checked){ list.push(key) }
+        inp.value = list.join(", ")
+      })
+      inp.addEventListener("input", sync)
+    }
+  }
+  { const pc = getPotionCfg(); q('[data-pt="on"]').value = pc.on ? "1" : "0"; q('[data-pt="below"]').value = String(pc.below); ["green","blue","elixir"].forEach(k=>{ q('[data-pt="'+k+'"]').checked = !!pc[k] }); q('[data-pt="sticker"]').checked = pc.sticker!==false }
+  q('[data-g="skipAnim"]').checked = GM_getValue("skipAnim")!==false
+  { const ou = getOugiReload(); q('[data-ou="mode"]').value = ou.mode; q('[data-ou="wait"]').value = String(ou.wait) }
+  qa("[data-f2]").forEach(e=>{
+    const v = fz[e.dataset.f2]
+    e.value = (e.type==="number" && !(v>0) && !["minHp","maxHp"].includes(e.dataset.f2)) ? "" : String(v ?? "")
+  })
+  // Chung
+  q('[data-u="fastLoop"]').checked = CFG.fastLoop!==false
+  q('[data-u="debug"]').checked = !!CFG.debug
+  q('[data-u="stuckSec"]').value = Math.round(CFG.stuckMs/1000)
+  q('[data-u="maxErrorRetries"]').value = CFG.maxErrorRetries
+  q('[data-g="reloadOnAttack"]').checked = !!GM_getValue("reloadOnAttack")
+  q('[data-g="keepBackground"]').checked = GM_getValue("keepBackground")!==false
+  q('[data-g="beepOn"]').checked = GM_getValue("beepOn")!==false
+  q('[data-k="hudMode"]').value = hudMode()
+  qa("[data-pace]").forEach(e=>{ e.value = String(paceSetting(e.dataset.pace)) })
+  { const b = getBpCfg(); q('[data-bp="mode"]').value = b.mode; q('[data-bp="max"]').value = b.max>0 ? b.max : ""; q('[data-bp="used"]').value = b.used+" / "+(b.max||0) }
+  {
+    const u = getUnf()
+    q('[data-unf="on"]').checked = !!u.on
+    q('[data-unf="targetHonor"]').value = u.targetHonor>0 ? u.targetHonor : ""
+    q('[data-unf="targetBattles"]').value = u.targetBattles>0 ? u.targetBattles : ""
+    q('[data-unf="pace"]').value = String(paceSetting("unf"))
+    q('[data-p="unfProg"]').textContent = u.battles+" trận · "+fmtNum(u.honor)+" honor"
+  }
+  q('[data-n="discord"]').value = n.discord || ""
+  q('[data-n="tgToken"]').value = n.tgToken || ""
+  q('[data-n="tgChat"]').value = n.tgChat || ""
+
+  const saveFinderFields = ()=>{
+    const f = getFinder()
+    qa("[data-f2]").forEach(e=>{
+      const k = e.dataset.f2
+      if(e.tagName==="SELECT" && k==="finderSlot"){ f[k] = +e.value || 0 }
+      else if(e.type==="number"){ f[k] = e.value==="" ? (k==="minHp" ? 0 : k==="maxHp" ? 100 : k==="claimEvery" ? 3 : k==="revisitSec" ? 20 : 0) : Math.max(0, +e.value)
+        if(k==="revisitSec"){ f[k] = Math.min(180, Math.max(5, f[k] || 20)) } }
+      else{ f[k] = e.value.trim() || FINDER_DEFAULT[k] }
+    })
+    if(f.minHp>f.maxHp){ [f.minHp, f.maxHp] = [f.maxHp, f.minHp] }
+    saveFinder(f)
+    return f
+  }
+  const save = ()=>{
+    // Validate before the first config write: a rejected Save must not partly apply.
+    const disc = q('[data-n="discord"]').value.trim()
+    if(disc && !/^https:\/\/(discord|discordapp)\.com\/api\/webhooks\//.test(disc)){ showTab("notify"); toast("URL không phải Discord webhook; chưa lưu thay đổi."); return false }
+    const fresh = GM_getValue("autoQuests") || {}
+    const selectedQuest311 = keys.length && aq[sel.value]
+    if(selectedQuest311 && !fresh[sel.value]){ showTab("farm"); toast("Tác vụ này đã bị xóa. Đóng rồi mở lại cấu hình; chưa lưu thay đổi."); return false }
+    if(selectedQuest311){
+      const s = fresh[sel.value]
+      qa("[data-q]").forEach(e=>{
+        const k = e.dataset.q
+        const value = e.type==="checkbox" ? !!e.checked : String(e.value)
+        if(questFieldBaseline311.has(k) && questFieldBaseline311.get(k)===value){return}
+        if(e.type==="checkbox"){ if(e.checked){ s[k] = true }else{ delete s[k] } }
+        else if(e.type==="number"){ if(e.value===""){ delete s[k] }else{ s[k] = Math.max(0, +e.value) } }
+        else{ s[k] = e.value.trim() }
+      })
+      if(!(s.maxMinutes>0)){ delete s.startedAt }
+      fresh[sel.value] = s
+      GM_setValue("autoQuests", fresh)
+      if(battleCtx && battleCtx.questKey===sel.value && battleCtx.autoQuests[sel.value]){
+        const current = battleCtx.autoQuests[sel.value]
+        for(const k of Object.keys(current)){ if(!Object.prototype.hasOwnProperty.call(s,k)){delete current[k]} }
+        Object.assign(current,s)
+      }
+    }
+    saveFinderFields()
+    {
+      const lt = q('[data-x="lootTargets"]').value.trim()
+      if(lt!==(GM_getValue("lootTargets") || "")){ GM_setValue("lootTargets", lt) }
+      GM_setValue("summonBan", q('[data-x="summonBan"]').value.trim())
+      GM_setValue("skillBan", q('[data-x="skillBan"]').value.trim())
+      { const b = +q('[data-pt="below"]').value; GM_setValue("autoPotion", {on: q('[data-pt="on"]').value==="1", below: b>=5 && b<=95 ? b : 40, green: q('[data-pt="green"]').checked, blue: q('[data-pt="blue"]').checked, elixir: q('[data-pt="elixir"]').checked, sticker: q('[data-pt="sticker"]').checked}) }
+    }
+    GM_setValue("notifyCfg", {discord:disc, tgToken:q('[data-n="tgToken"]').value.trim(), tgChat:q('[data-n="tgChat"]').value.trim()})
+    const num = (sel2, def)=>{ const v = q(sel2).value; return v==="" ? def : +v }
+    const nu = Object.assign({}, GM_getValue("userCfg") || {}, {
+      fastLoop: q('[data-u="fastLoop"]').checked,
+      debug: q('[data-u="debug"]').checked,
+      stuckMs: Math.max(30, num('[data-u="stuckSec"]', 90))*1000,
+      maxErrorRetries: Math.max(0, num('[data-u="maxErrorRetries"]', 5)),
+    })
+    delete nu.captchaReloadWaitMs
+    delete nu.captchaMaxReloads
+    GM_setValue("userCfg", nu)
+    CFG.debug = nu.debug
+    CFG.stuckMs = nu.stuckMs; CFG.maxErrorRetries = nu.maxErrorRetries
+    reloadOnAttack = q('[data-g="reloadOnAttack"]').checked; GM_setValue("reloadOnAttack", reloadOnAttack)
+    GM_setValue("keepBackground", q('[data-g="keepBackground"]').checked)
+    GM_setValue("skipAnim", q('[data-g="skipAnim"]').checked)
+    { const ou = getOugiReload(); const w = +q('[data-ou="wait"]').value; ou.mode = q('[data-ou="mode"]').value; if(w>=0 && w<=8 && w!==ou.wait){ ou.wait = w; ou.ok = 0 }; GM_setValue("ougiReload", ou) }
+    GM_setValue("beepOn", q('[data-g="beepOn"]').checked)
+    { const pm = {}; qa("[data-pace]").forEach(e=>{ const v = +e.value; pm[e.dataset.pace] = v===0 ? 0 : (v || 1) }); GM_setValue("paceByMode", pm) }
+    { const b = getBpCfg(); const nm = Math.max(0, +q('[data-bp="max"]').value || 0); if(nm!==b.max){ b.used = 0 } b.mode = q('[data-bp="mode"]').value; b.max = nm; GM_setValue("bpItems", b) }
+    {
+      const u = getUnf()
+      const wasOn = u.on
+      u.on = q('[data-unf="on"]').checked
+      u.targetHonor = Math.max(0, +q('[data-unf="targetHonor"]').value || 0)
+      u.targetBattles = Math.max(0, +q('[data-unf="targetBattles"]').value || 0)
+      { const v = +q('[data-unf="pace"]').value; u.pace = v===0 ? 0 : (v || 0.75) }
+      if(u.on && !wasOn){ log("Bật chế độ Unite and Fight") }
+      saveUnf(u)
+    }
+    if(q('[data-k="hudMode"]').value!==hudMode()){ GM_setValue("hudMode", q('[data-k="hudMode"]').value); hudEl?.remove(); hudEl = null }
+    rememberQuestFields311()
+    log("Đã lưu cài đặt", JSON.stringify(nu))
+    try{ autoBackup() }catch(e){}
+    renderHud(true)
+    return true
+  }
+  wrap.addEventListener("click", ev=>{
+    if(ev.target===wrap){ return closeSettings31(wrap) }
+    const a = ev.target.closest("button")?.dataset.a
+    if(!a){return}
+    if(a==="close"){ closeSettings31(wrap) }
+    else if(a==="sessionPrimary"){const button=ev.target.closest("button");handleSessionCommand31(JSON.stringify({command:button.dataset.command,revision:button.dataset.revision}))}
+    else if(a==="sessionStop"){handleSessionCommand31("stop")}
+    else if(a==="save"){ if(save()){ toast("Đã lưu (mục ghi \"cần tải lại\" áp dụng khi tải lại trang)"); closeSettings31(wrap) } }
+    else if(a==="saveReload"){ if(save()){ reloadPage("lưu cài đặt") } }
+    else if(a==="sandboxStart"){
+      if(save() && startSandboxFarm(sel.value)){closeSettings31(wrap,false)}
+    }
+    else if(a==="finderStart"){
+      if(!save()){return}
+      const reset = getFinder().joined>0 && confirm("Đặt lại tiến độ (raid / honor / điểm) về 0 trước khi bắt đầu?\nOK = đặt lại, Cancel = cộng tiếp.")
+      closeSettings31(wrap,false); startFinderFarm(reset)
+    }
+    else if(a==="scanOn"){ const st = scanState(); st.on = true; GM_setValue("scanState", st); installScanHook(); fillScan(); toast("Đã bật quét. Giờ mở các màn Party / danh sách đồ.") }
+    else if(a==="scanOff"){ const st = scanState(); st.on = false; GM_setValue("scanState", st); fillScan() }
+    else if(a==="scanExport"){ exportScan() }
+    else if(a==="scanClear"){ if(confirm("Xóa toàn bộ dữ liệu đã quét?")){ GM_setValue("scanData", {}); GM_setValue("scanState", {on:scanState().on, count:0, bytes:0}); fillScan() } }
+    else if(a==="selfCheck"){ closeSettings31(wrap,false); runSelfCheck() }
+    else if(a==="bpReset"){ const b = getBpCfg(); b.used = 0; GM_setValue("bpItems", b); q('[data-bp="used"]').value = "0 / "+(b.max||0) }
+    else if(a==="unfReset"){ if(confirm("Đặt bộ đếm Unite and Fight về 0?")){ const u = getUnf(); u.honor = 0; u.battles = 0; u.startedAt = 0; saveUnf(u); q('[data-p="unfProg"]').textContent = "0 trận · 0 honor" } }
+    else if(a==="lootReset"){ if(confirm("Đặt bộ đếm vật phẩm về 0?")){ GM_setValue("lootCount", {counts:{}, seen:{}}); q('[data-p="lootProg"]').textContent = lootProgressText() } }
+    else if(a==="finderStop"){
+      if(getFinder().active || farmingQuest==="finder"){ stopFarm() }
+      else{ toast("Finder hiện không chạy."); renderHud(true) }
+    }
+    else if(a==="finderReset"){ if(confirm("Đặt lại tiến độ Finder về 0?")){ const f = saveFinderFields(); f.joined = 0; f.honor = 0; f.points = 0; f.startedAt = f.active ? Date.now() : 0; saveFinder(f); fillProg(f); renderHud(true) } }
+    else if(a==="delQuest"){
+      const k = sel.value
+      if(!aq[k] || !confirm("Xóa cấu hình auto farm của \""+questLabel(k)+"\"?")){return}
+      // Preserve progress and configs changed since this modal was opened.
+      const currentQuests311 = GM_getValue("autoQuests") || {}
+      delete currentQuests311[k]; GM_setValue("autoQuests", currentQuests311)
+      if(String(farmingQuest)===k){ farmingQuest = undefined; cancel++ }
+      ui31.pendingSettingsAssistant=ui31.settingsReturn; wrap.remove(); openSettings("farm")
+    }
+    else if(a==="testNotify"){ if(save()){ sendRemote("Thông báo thử từ Battle macros"); toast("Đã gửi thử (kiểm tra Discord / Telegram)") } }
+    else if(a==="copyLog"){ copyReport() }
+    else if(a==="resetStats"){ if(confirm("Reset thống kê?")){ saveStats(freshStats()); renderHud(true); toast("Đã reset thống kê") } }
+    else if(a==="export"){ exportSettings() }
+    else if(a==="presetSave"){ if(save()){ if(savePreset(q('[data-k="presetName"]').value)){ q('[data-k="presetName"]').value = ""; renderPresets() } } }
+    else if(a==="presetLoad"){ loadPreset(ev.target.closest("button").dataset.n) }
+    else if(a==="presetDel"){ if(deletePreset(ev.target.closest("button").dataset.n)){ renderPresets() } }
+    else if(a==="import"){ q('[data-k="importFile"]').click() }
+    else if(a==="resetCfg"){ if(confirm("Đưa phần Tốc độ / Nâng cao về mặc định?")){ GM_setValue("userCfg", {}); reloadPage("về cài đặt mặc định") } }
+  })
+  const renderPresets = ()=>{
+    const box = q('[data-p="presetList"]'); const ps = getPresets(); const names = Object.keys(ps).sort((a, b)=>ps[b].at-ps[a].at)
+    const esc = t=>String(t).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c])
+    box.innerHTML = names.length ? names.map(n=>`<div class="bm-preset"><b>${esc(n)}</b><span>${new Date(ps[n].at).toLocaleString()}</span>
+      <button class="dark" data-a="presetLoad" data-n="${esc(n)}">Dùng</button><button class="red" data-a="presetDel" data-n="${esc(n)}">Xóa</button></div>`).join("")
+      : `<div class="bm-note">Chưa có hồ sơ chạy. Đặt tên rồi lưu cấu hình đang dùng.</div>`
+  }
+  renderPresets()
+  q('[data-k="importFile"]').addEventListener("change", ev=>{ const fl = ev.target.files?.[0]; if(fl){importSettings(fl)} })
+  document.body.appendChild(wrap)
+  const assistantHost=document.getElementById('kenrori-assistant');
+  const assistantPanel=assistantHost?.shadowRoot?.querySelector('#panel');
+  const unified=!!ui31.assistantReady && !!assistantPanel && !assistantPanel.hidden;
+  if(unified){
+    wrap.dataset.unified34='true';
+    // Legacy input events remain on the same DOM nodes; only their positioning changes.
+    syncUnifiedFarm34();
+  }else syncCoreViewport311();
+  const close31=wrap.querySelector('[data-a="close"]')
+  close31.textContent=unified ? 'Về Farm' : ui31.settingsReturn ? 'Quay lại' : 'Đóng'
+  close31.title="Đóng cấu hình; thay đổi chưa lưu sẽ không được áp dụng"
+  setSurface31(unified?'assistant':'settings')
+  document.dispatchEvent(new CustomEvent("kenrori:settings:opened"))
+  publishSession31()
+}
+
+// ===================== BỘ ĐIỀU PHỐI (1 vòng lặp duy nhất cho luồng farm + HUD) =====================
+// Gộp các vòng lặp lẻ trước đây: lưu trạng thái farm, thử lại trang, bấm OK popup bắt đầu trận, cập nhật HUD/thống kê.
+let lastConfirmDiag = 0; let popupSince = 0; let tickN = 0; let tickBusy = false
+const everyMs = ms=>tickN % Math.max(1, Math.round(ms/T.watcher))===0
+const watchStartPopup = async ()=>{
+  if(!farmPageOk() || halted || sandboxResultBusy || pendingBusy || finderBusy || isFinderPage() || isUnclaimedPage() || isBattlePage() || CFG.resultHashRe.test(currentHash())){return}
+  const settings = (GM_getValue("autoQuests") || {})[farmingQuest]
+  if(sandboxKind(farmingQuest, settings) && !sandboxSupporter(currentHash())){return}
+  const pops = startPopups()
+  if(!pops.length){popupSince = 0; return}
+  if(!popupSince){popupSince = Date.now()}
+  // Popup mới mở = đang đi đúng luồng, đừng để watchdog reload; nhưng nếu kẹt quá 30s thì để watchdog xử lý
+  if(Date.now()-popupSince < 30000){markProgress()}
+  const r = await confirmStart()
+  if(r===false && Date.now()-lastConfirmDiag > 5000){
+    lastConfirmDiag = Date.now()
+    log("Thấy popup bắt đầu trận nhưng không tìm được nút OK. Các nút trong popup:",
+      [...pops[pops.length-1].querySelectorAll("[class*='btn']")].filter(isVisible).map(e=>e.className+" | "+(e.innerText||"").trim().slice(0,15)))
+  }
+}
+setInterval(async ()=>{
+  tickN++
+  if(tickBusy){return}
+  tickBusy = true
+  try{
+    if(checkHardStop()){
+      if(everyMs(1000)){renderHud()}
+      return
+    }
+    if(everyMs(1000)){
+      GM_setValue("activeFarm", farmingQuest ? {key:farmingQuest, t:Date.now()} : null)
+      if(!farmingQuest){ GM_setValue("flowUntil", 0); if(farmStep.name!=="Đã dừng"){setStep("Rảnh")} }
+      renderHud()
+    }
+    if(everyMs(2000)){ renderStatsEls() }
+    if(!scanHooked){ try{ installScanHook() }catch(e){} }
+    if(everyMs(600)){ try{ trackFinderHonor() }catch(e){ console.error(e) } }
+    hookAjaxCount()
+    if(everyMs(300)){ try{ learnSlotName(); decorateFinderSlots() }catch(e){ console.error(e) } }
+    if(everyMs(1000)){ try{ finderWatchdog() }catch(e){ console.error(e) } }
+    if(everyMs(5000) && farmingQuest && !paused && !halted && isBattlePage() && flowActive()){ touchFlow() }
+    if(everyMs(1000)){ try{ checkRevisitTimeout() }catch(e){ console.error(e) } }
+    if(everyMs(1000)){ try{ battleStuckWatchdog() }catch(e){ console.error(e) } }
+    if(everyMs(1000)){ potionWatch() }
+    if(everyMs(500)){ try{ ougiProbeCheck() }catch(e){} }
+    if(everyMs(600000)){ try{ autoBackup() }catch(e){} }
+    if(everyMs(500)){ try{ battlePopupSweep() }catch(e){ console.error(e) } }
+    if(everyMs(T.onPageRetry) && farmingQuest && !halted && !paused && flowActive()){ onPage() }
+    await watchStartPopup()
+  }catch(e){ console.error("[Battle macros] tick lỗi:", e) }
+  finally{ tickBusy = false }
+}, T.watcher)
+
+setTimeout(async ()=>{ // Don't refresh page when entering battle
+  await waitFor(()=>requirejs.s.contexts._.defined["util/navigate"], {interval:500})
+  const nav = requirejs.s.contexts._.defined["util/navigate"]
+  const original = nav.hash
+  nav.hash = (...args)=>{
+    if(checkHardStop()){return original.apply(nav, args)}
+    const path = String(args[0] || "").replace(/^#/, "")
+    const assist = ASSIST_HASH_RE.test("#"+path)
+    if(!assist || currentHash()!=="#"+path){
+      cancel++
+      waitingForSkillEnd[0].catch(()=>{})
+      waitingForSkillEnd[2]()
+    }
+    if(["quest/", "raid/", "mypage", "event/", "raid_multi/", "arcarum/", "sandbox/", "replicard/"].some(e=>path.startsWith(e))){
+      // Finder / Recent / Pending và trang summon cần để game tự làm mới dữ liệu.
+      if(args[1]?.refresh && !assist && !path.startsWith("quest/supporter") && !sandboxSupporter("#"+path)){delete args[1].refresh}
+    }else{
+      if(originalUnloader){originalUnloader.apply(requirejs.s.contexts._.defined["model/cjs-loader"], [])}
+    }
+    return original.apply(nav, args)
+  }
+}, 1000)
+
+// Quan sát popup vừa xuất hiện. Các hàm bấm, chuyển trang và reload còn kiểm tra ngay trước khi chạy.
+// Trước đây kiểm tra NGAY sau mọi thay đổi trang (trong trận là hàng trăm lần/giây vì hoạt cảnh đổi style liên tục) → nặng máy.
+// Giờ gom lại: tối đa 1 lần mỗi 300ms, vẫn đủ nhanh để dừng trước thao tác kế tiếp (mọi lần bấm cũng tự kiểm tra).
+let hardStopCheckQueued = false
+new MutationObserver(()=>{
+  if(__bmHardStopReason || hardStopCheckQueued){return}
+  hardStopCheckQueued = true
+  setTimeout(()=>{
+    hardStopCheckQueued = false
+    checkHardStop(true)
+  }, 300)
+}).observe(document.body, {subtree:true, childList:true, characterData:true, attributes:true,
+  attributeFilter:["class", "style", "hidden", "aria-hidden", "src"]})
+
+// Explicit UI bridge: opening a surface never starts a battle.
+installSessionBridge31();
+installCoreViewport311();
+document.addEventListener("kenrori:settings",e=>{
+  const t=e.detail;
+  if(["battle","farm","finder","speed","notify","adv"].includes(t)){
+    stateUI31().pendingSettingsAssistant=true;openSettings(t)
+  }
+});
+/* ===================== MENU TAMPERMONKEY ===================== */
+if(typeof GM_registerMenuCommand!=="undefined"){
+  GM_registerMenuCommand("📚 Mở Assistant / Modules", ()=>openAssistant31())
+  GM_registerMenuCommand("⚙ Mở cài đặt", ()=>openSettings())
+  GM_registerMenuCommand("🎯 Raid Finder", ()=>openSettings("finder"))
+  GM_registerMenuCommand("👁 Hiện / ẩn HUD", ()=>{ GM_setValue("hudHidden", !GM_getValue("hudHidden")); renderHud(true) })
+  GM_registerMenuCommand("🎨 Giao diện Bahamut / Tối giản", ()=>setKenroriVisualTheme(kenroriVisualTheme()==="bahamut"?"minimal":"bahamut"))
+  GM_registerMenuCommand("📋 Copy log + trạng thái", copyReport)
+  GM_registerMenuCommand("📸 Chụp cấu trúc màn này", takeSnapshot)
+  GM_registerMenuCommand("🩺 Tự kiểm tra", runSelfCheck)
+  GM_registerMenuCommand("🔔 Cài Discord webhook", ()=>{
+    const c = notifyCfg()
+    const v = prompt("Dán Discord webhook URL (để trống = tắt):", c.discord || "")
+    if(v===null){return}
+    const url = v.trim()
+    if(url && !/^https:\/\/(discord|discordapp)\.com\/api\/webhooks\//.test(url)){toast("URL không phải Discord webhook"); return}
+    c.discord = url; GM_setValue("notifyCfg", c)
+    toast(url ? "Đã lưu Discord webhook" : "Đã tắt Discord")
+  })
+  GM_registerMenuCommand("🔔 Cài Telegram bot", ()=>{
+    const c = notifyCfg()
+    const tok = prompt("Telegram bot token (để trống = tắt):", c.tgToken || "")
+    if(tok===null){return}
+    const chat = tok.trim() ? prompt("Telegram chat id:", c.tgChat || "") : ""
+    if(chat===null){return}
+    c.tgToken = tok.trim(); c.tgChat = (chat||"").trim(); GM_setValue("notifyCfg", c)
+    toast(c.tgToken ? "Đã lưu Telegram" : "Đã tắt Telegram")
+  })
+  GM_registerMenuCommand("🔔 Gửi thử thông báo", ()=>{ sendRemote("Thông báo thử từ Battle macros"); toast("Đã gửi (nếu đã cài webhook)") })
+}
+}
+if(document.readyState==="loading"){ document.addEventListener("DOMContentLoaded", __bmMain) }else{ __bmMain() }
+;(()=>{const start=()=>{try{
+
+(() => {
+'use strict';
+/*
+ * Kenrori GBF Ultimate 3.0 — portable data boundary.
+ * Pure functions only: no GM reads/writes, DOM, network, or mutations of inputs.
+ * Insert this block before Assistant state initialization.
+ */
+const KenroriDataV3 = (() => {
+  'use strict';
+
+  const FORMAT = 'kenrori-gbf-backup';
+  const VERSION = '3.1.1'; // Backup schema version is intentionally unchanged for compatibility.
+  const MAX_BYTES = 12 * 1024 * 1024;
+  const ELEMENTS = ['Fire', 'Water', 'Earth', 'Wind', 'Light', 'Dark'];
+  const GOALS = ['Full Auto', 'Burst / OTK', 'High Difficulty', 'Unite and Fight', 'Beginner'];
+  const ROLES = ['DPS', 'Support', 'Healer', 'Tank', 'Debuffer', 'Unknown'];
+  const DEFAULT_TASKS = ['Nhận quà đăng nhập', 'Kiểm tra sự kiện', 'Farm Raid theo mục tiêu', 'Kiểm tra Arcarum', 'Kiểm tra cửa hàng'];
+  const FORBIDDEN_KEYS = new Set(['__proto__', 'prototype', 'constructor']);
+  const own = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+  const fail = (path, message) => { throw new Error(path + ': ' + message); };
+  const today = () => new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10);
+
+  function object(value, path) {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) fail(path, 'cần một object');
+    const prototype = Object.getPrototypeOf(value);
+    if (prototype !== Object.prototype && prototype !== null) fail(path, 'object không hợp lệ');
+    return value;
+  }
+
+  function text(value, path, max = 300, nonempty = false) {
+    if (typeof value !== 'string' || value.length > max) fail(path, 'văn bản không hợp lệ hoặc quá dài');
+    if (nonempty && !value.trim()) fail(path, 'không được để trống');
+    return value;
+  }
+
+  function bool(value, path) {
+    if (typeof value !== 'boolean') fail(path, 'cần true hoặc false');
+    return value;
+  }
+
+  function number(value, path, min = 0, max = Number.MAX_SAFE_INTEGER, integer = true) {
+    if (typeof value !== 'number' || !Number.isFinite(value) || value < min || value > max || (integer && !Number.isSafeInteger(value))) {
+      fail(path, integer ? 'cần số nguyên trong giới hạn cho phép' : 'cần số hữu hạn trong giới hạn cho phép');
+    }
+    return value;
+  }
+
+  function array(value, path, max = 1000) {
+    if (!Array.isArray(value) || value.length > max) fail(path, 'danh sách không hợp lệ hoặc quá dài');
+    return value;
+  }
+
+  function enumeration(value, choices, path) {
+    if (!choices.includes(value)) fail(path, 'giá trị không được hỗ trợ');
+    return value;
+  }
+
+  function date(value, path) {
+    text(value, path, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().slice(0, 10) !== value) {
+      fail(path, 'ngày không hợp lệ');
+    }
+    return value;
+  }
+
+  function https(value, path, optional = false) {
+    text(value, path, 2000);
+    if (optional && !value) return '';
+    let url;
+    try { url = new URL(value); } catch { fail(path, 'URL không hợp lệ'); }
+    if (url.protocol !== 'https:' || url.username || url.password) fail(path, 'chỉ nhận URL HTTPS không chứa thông tin đăng nhập');
+    return url.href;
+  }
+
+  function token(value, path, optional = false) {
+    text(value, path, 160);
+    if (optional && value === '') return '';
+    if (!/^[a-zA-Z0-9_.:-]+$/.test(value) || FORBIDDEN_KEYS.has(value)) fail(path, 'ID không hợp lệ');
+    return value;
+  }
+
+  let fallbackSequence = 0;
+  function newId(prefix = 'item') {
+    token(prefix, 'ID prefix');
+    let random;
+    if (typeof globalThis.crypto?.randomUUID === 'function') {
+      random = globalThis.crypto.randomUUID();
+    } else if (typeof globalThis.crypto?.getRandomValues === 'function') {
+      const bytes = new Uint8Array(16);
+      globalThis.crypto.getRandomValues(bytes);
+      random = Array.from(bytes, value => value.toString(16).padStart(2, '0')).join('');
+    } else {
+      fallbackSequence += 1;
+      random = Date.now().toString(36) + '-' + fallbackSequence.toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+    }
+    return prefix + '-' + random;
+  }
+
+  function id(value, prefix, used, path) {
+    const result = value === undefined ? newId(prefix) : token(value, path);
+    if (used.has(result)) fail(path, 'ID bị trùng');
+    used.add(result);
+    return result;
+  }
+
+  // Reject non-JSON values, cycles, unsafe keys, excessive depth and payloads
+  // before creating any objects that can be persisted by the caller.
+  function assertSafeTree(value, path = 'Dữ liệu') {
+    const visiting = new Set();
+    let nodes = 0;
+    function visit(item, current, depth) {
+      if (++nodes > 500000 || depth > 32) fail(current, 'cấu trúc quá lớn hoặc quá sâu');
+      if (item === null || typeof item === 'string' || typeof item === 'boolean') return;
+      if (typeof item === 'number') {
+        if (!Number.isFinite(item)) fail(current, 'số không hữu hạn');
+        return;
+      }
+      if (typeof item !== 'object') fail(current, 'chỉ nhận dữ liệu JSON');
+      if (visiting.has(item)) fail(current, 'tham chiếu vòng');
+      visiting.add(item);
+      if (!Array.isArray(item)) object(item, current);
+      if (Object.getOwnPropertySymbols(item).length) fail(current, 'không nhận khóa Symbol');
+      for (const key of Object.keys(item)) {
+        if (FORBIDDEN_KEYS.has(key)) fail(current, 'khóa dữ liệu không an toàn');
+        visit(item[key], current + '.' + key, depth + 1);
+      }
+      visiting.delete(item);
+    }
+    visit(value, path, 0);
+    // UTF-8 byte length, not just UTF-16 characters (Vietnamese/JP names matter).
+    const json = JSON.stringify(value);
+    const bytes = typeof TextEncoder === 'function' ? new TextEncoder().encode(json).length : unescape(encodeURIComponent(json)).length;
+    if (bytes > MAX_BYTES) fail(path, 'vượt giới hạn 12 MiB');
+    return value;
+  }
+
+  function normalizeAssistant(raw = {}, options = {}) {
+    assertSafeTree(raw, 'Assistant');
+    object(raw, 'Assistant');
+    if (own(raw, 'schemaVersion') && raw.schemaVersion !== 3) fail('Assistant.schemaVersion', 'phiên bản dữ liệu chưa được hỗ trợ');
+    const get = (key, fallback) => own(raw, key) ? raw[key] : fallback;
+    const legacy = options.legacy === true;
+    const out = {
+      schemaVersion: 3,
+      date: date(get('date', options.date || today()), 'date'),
+      tasks: array(get('tasks', DEFAULT_TASKS), 'tasks', 2000).map((value, index) => text(value, 'tasks[' + index + ']', 1000)),
+      done: [],
+      crystal: number(get('crystal', 0), 'crystal', 0, 1e9),
+      single: number(get('single', 0), 'single', 0, 1e9),
+      ten: number(get('ten', 0), 'ten', 0, 1e9),
+      spark: number(get('spark', 0), 'spark', 0, 300),
+      notes: text(get('notes', ''), 'notes', 200000),
+      dark: bool(get('dark', true), 'dark'),
+      showAssets: bool(get('showAssets', true), 'showAssets'),
+      links: [],
+      x: null,
+      y: null,
+      combatBoss: text(get('combatBoss', ''), 'combatBoss', 1000),
+      combatNote: text(get('combatNote', ''), 'combatNote', 200000),
+      inventory: [],
+      parties: [],
+      grids: [],
+      teams: [],
+      materials: [],
+      farmPlans: [],
+      preparationTasks: []
+    };
+
+    const done = array(get('done', []), 'done', 2000).map((value, index) => number(value, 'done[' + index + ']', 0, 1999));
+    if (!legacy && done.some(value => value >= out.tasks.length)) fail('done', 'chỉ số nhiệm vụ không tồn tại');
+    out.done = [...new Set(done.filter(value => value < out.tasks.length))];
+    for (const coordinate of ['x', 'y']) {
+      if (own(raw, coordinate) && raw[coordinate] !== null) number(raw[coordinate], coordinate, -1e7, 1e7, false);
+    }
+    out.links = array(get('links', []), 'links', 1000).map((item, index) => {
+      const path = 'links[' + index + ']'; object(item, path);
+      return {name: text(item.name, path + '.name', 1000, true), url: https(item.url, path + '.url')};
+    });
+
+    for (const key of ['inventory', 'parties']) {
+      out[key] = array(get(key, []), key, 10000).map((item, index) => {
+        const path = key + '[' + index + ']'; object(item, path);
+        return {
+          en: text(item.en, path + '.en', 1000, true),
+          jp: text(item.jp, path + '.jp', 1000),
+          kind: text(item.kind, path + '.kind', 300),
+          qty: number(item.qty, path + '.qty', 0, 1e9),
+          note: text(item.note, path + '.note', 20000)
+        };
+      });
+    }
+
+    const gridIds = new Set();
+    out.grids = array(get('grids', []), 'grids', 1000).map((item, index) => {
+      const path = 'grids[' + index + ']'; object(item, path);
+      const weapons = array(item.weapons, path + '.weapons', 13);
+      if (![10, 13].includes(weapons.length)) fail(path + '.weapons', 'cần 10 hoặc 13 ô');
+      return {
+        id: id(item.id, 'grid', gridIds, path + '.id'),
+        name: text(item.name, path + '.name', 1000, true),
+        element: enumeration(item.element, ELEMENTS, path + '.element'),
+        style: enumeration(item.style, ['Magna', 'Primal', 'Hybrid'], path + '.style'),
+        goal: enumeration(item.goal, GOALS, path + '.goal'),
+        cls: text(item.cls, path + '.cls', 1000),
+        weapons: weapons.map((weapon, slot) => {
+          const p = path + '.weapons[' + slot + ']'; object(weapon, p);
+          return {
+            en: text(weapon.en, p + '.en', 1000),
+            jp: text(weapon.jp, p + '.jp', 1000),
+            group: enumeration(weapon.group, ['Unknown', 'Omega', 'Normal', 'EX', 'Other'], p + '.group'),
+            sl: number(weapon.sl, p + '.sl', 0, 99)
+          };
+        })
+      };
+    });
+
+    const teamIds = new Set();
+    out.teams = array(get('teams', []), 'teams', 1000).map((item, index) => {
+      const path = 'teams[' + index + ']'; object(item, path);
+      const characters = array(item.characters, path + '.characters', 5);
+      if (characters.length !== 5) fail(path + '.characters', 'cần 5 ô (3 Frontline + 2 Backline)');
+      const result = {
+        id: id(item.id, 'team', teamIds, path + '.id'),
+        name: text(item.name, path + '.name', 1000, true),
+        element: enumeration(item.element, ELEMENTS, path + '.element'),
+        goal: enumeration(item.goal, GOALS, path + '.goal'),
+        cls: text(item.cls, path + '.cls', 1000),
+        summon: text(item.summon, path + '.summon', 1000),
+        support: text(item.support, path + '.support', 1000),
+        gridId: own(item, 'gridId') ? token(item.gridId, path + '.gridId', true) : '',
+        gridName: text(item.gridName, path + '.gridName', 1000),
+        gridElement: enumeration(item.gridElement, ['', ...ELEMENTS], path + '.gridElement'),
+        advisorTags: [...new Set(array(own(item, 'advisorTags') ? item.advisorTags : [], path + '.advisorTags', 100).map((tag, tagIndex) => text(tag, path + '.advisorTags[' + tagIndex + ']', 200).trim()).filter(Boolean))],
+        characters: characters.map((character, slot) => {
+          const p = path + '.characters[' + slot + ']'; object(character, p);
+          return {
+            en: text(character.en, p + '.en', 1000),
+            jp: text(character.jp, p + '.jp', 1000),
+            role: enumeration(character.role, ROLES, p + '.role'),
+            element: enumeration(character.element, ['Unknown', ...ELEMENTS], p + '.element'),
+            note: text(character.note, p + '.note', 20000)
+          };
+        })
+      };
+      // Never retarget an explicit dangling ID to a similarly named new grid.
+      // Legacy links are migrated only when exactly one candidate exists.
+      if (!result.gridId && result.gridName) {
+        const candidates = out.grids.filter(grid => grid.name === result.gridName && grid.element === result.gridElement);
+        if (candidates.length === 1) result.gridId = candidates[0].id;
+      }
+      const linked = out.grids.find(grid => grid.id === result.gridId);
+      if (linked) { result.gridName = linked.name; result.gridElement = linked.element; }
+      return result;
+    });
+
+    const materialIds = new Set();
+    out.materials = array(get('materials', []), 'materials', 5000).map((item, index) => {
+      const path = 'materials[' + index + ']'; object(item, path);
+      const result = {
+        id: id(item.id, 'material', materialIds, path + '.id'),
+        en: text(item.en, path + '.en', 1000, true),
+        jp: text(item.jp, path + '.jp', 1000),
+        target: number(item.target, path + '.target', 1, 1e12),
+        current: number(item.current, path + '.current', 0, 1e12)
+      };
+      if (own(item, 'owner')) result.owner = text(item.owner, path + '.owner', 1000);
+      if (own(item, 'stage')) result.stage = text(item.stage, path + '.stage', 300);
+      return result;
+    });
+
+    const farmIds = new Set();
+    out.farmPlans = array(get('farmPlans', []), 'farmPlans', 1000).map((item, index) => {
+      const path = 'farmPlans[' + index + ']'; object(item, path);
+      return {
+        id: id(item.id, 'farm', farmIds, path + '.id'),
+        materialId: token(item.materialId, path + '.materialId', true),
+        en: text(item.en, path + '.en', 1000, true),
+        jp: text(item.jp, path + '.jp', 1000),
+        quest: text(item.quest, path + '.quest', 1000),
+        yieldPerRun: number(item.yieldPerRun, path + '.yieldPerRun', Number.MIN_VALUE, 1e9, false),
+        apPerRun: number(item.apPerRun, path + '.apPerRun', 0, 1e9, false),
+        notes: text(item.notes, path + '.notes', 20000),
+        sourceUrl: https(item.sourceUrl, path + '.sourceUrl', true)
+      };
+    });
+
+    const preparationIds = new Set();
+    out.preparationTasks = array(get('preparationTasks', []), 'preparationTasks', 1000).map((item, index) => {
+      const path = 'preparationTasks[' + index + ']'; object(item, path);
+      return {
+        id: id(item.id, 'prep', preparationIds, path + '.id'),
+        guideId: token(item.guideId, path + '.guideId'),
+        teamId: token(item.teamId, path + '.teamId', true),
+        checkId: token(item.checkId, path + '.checkId'),
+        title: text(item.title, path + '.title', 1000, true),
+        done: bool(item.done, path + '.done'),
+        note: text(item.note, path + '.note', 20000)
+      };
+    });
+    return out;
+  }
+
+  function cleanAcademyState(raw = {}) {
+    assertSafeTree(raw, 'Academy');
+    object(raw, 'Academy');
+    const get = (key, fallback) => own(raw, key) ? raw[key] : fallback;
+    const result = {
+      selectedGuide: token(get('selectedGuide', ''), 'Academy.selectedGuide', true),
+      selectedTeamId: token(get('selectedTeamId', ''), 'Academy.selectedTeamId', true),
+      completedLessons: [...new Set(array(get('completedLessons', []), 'Academy.completedLessons', 5000).map((value, index) => token(value, 'Academy.completedLessons[' + index + ']')))],
+      answers: {},
+      reviewed: {}
+    };
+    const answers = object(get('answers', {}), 'Academy.answers');
+    if (Object.keys(answers).length > 5000) fail('Academy.answers', 'quá nhiều câu trả lời');
+    for (const [questionId, answer] of Object.entries(answers)) {
+      token(questionId, 'Academy.answers ID'); object(answer, 'Academy.answers.' + questionId);
+      result.answers[questionId] = {
+        choice: number(answer.choice, 'Academy.answers.' + questionId + '.choice', 0, 99),
+        correct: bool(answer.correct, 'Academy.answers.' + questionId + '.correct')
+      };
+    }
+    const reviewed = object(get('reviewed', {}), 'Academy.reviewed');
+    if (Object.keys(reviewed).length > 500) fail('Academy.reviewed', 'quá nhiều hướng dẫn');
+    let totalChecks = 0;
+    for (const [guideId, teams] of Object.entries(reviewed)) {
+      token(guideId, 'Academy.reviewed guide ID'); object(teams, 'Academy.reviewed.' + guideId);
+      if (Object.keys(teams).length > 1000) fail('Academy.reviewed.' + guideId, 'quá nhiều đội');
+      result.reviewed[guideId] = {};
+      for (const [teamId, checks] of Object.entries(teams)) {
+        token(teamId, 'Academy.reviewed team ID'); object(checks, 'Academy.reviewed checks');
+        if (Object.keys(checks).length > 500) fail('Academy.reviewed checks', 'quá nhiều điều kiện');
+        result.reviewed[guideId][teamId] = {};
+        for (const [checkId, checked] of Object.entries(checks)) {
+          if (++totalChecks > 50000) fail('Academy.reviewed', 'quá nhiều xác nhận');
+          token(checkId, 'Academy.reviewed check ID');
+          result.reviewed[guideId][teamId][checkId] = bool(checked, 'Academy.reviewed.' + checkId);
+        }
+      }
+    }
+    return result;
+  }
+
+  function externalValidator(validators, name) {
+    if (typeof validators?.[name] !== 'function') fail('Backup', 'thiếu bộ kiểm tra ' + name);
+    return validators[name];
+  }
+
+  function cleanSections(sections, validators) {
+    object(sections, 'Backup.sections');
+    for (const key of ['assistant', 'progression', 'database', 'academy']) {
+      if (!own(sections, key)) fail('Backup.sections', 'thiếu ' + key);
+    }
+    return {
+      assistant: normalizeAssistant(sections.assistant),
+      progression: externalValidator(validators, 'cleanProgression')(sections.progression),
+      database: externalValidator(validators, 'validateDB')(sections.database),
+      academy: cleanAcademyState(sections.academy)
+    };
+  }
+
+  function summarize(sections) {
+    const assistant = sections.assistant;
+    return {
+      grids: assistant.grids.length,
+      teams: assistant.teams.length,
+      materials: assistant.materials.length,
+      farmPlans: assistant.farmPlans.length,
+      preparationTasks: assistant.preparationTasks.length,
+      lessons: sections.academy?.completedLessons.length ?? null,
+      answers: sections.academy ? Object.keys(sections.academy.answers).length : null,
+      databaseRecords: sections.database?.records.length ?? null
+    };
+  }
+
+  function makeBackup(sections, validators) {
+    assertSafeTree(sections, 'Backup');
+    const result = {
+      format: FORMAT,
+      schema: 3,
+      version: VERSION,
+      exportedAt: new Date().toISOString(),
+      sections: cleanSections(sections, validators)
+    };
+    assertSafeTree(result, 'Backup');
+    return result;
+  }
+
+  function decodeBackup(raw, validators) {
+    assertSafeTree(raw, 'Backup');
+    object(raw, 'Backup');
+    if (own(raw, 'format') || own(raw, 'sections') || own(raw, 'schema')) {
+      if (raw.format !== FORMAT || raw.schema !== 3) fail('Backup', 'định dạng hoặc phiên bản chưa được hỗ trợ');
+      text(raw.version, 'Backup.version', 40, true);
+      text(raw.exportedAt, 'Backup.exportedAt', 40, true);
+      if (!Number.isFinite(Date.parse(raw.exportedAt))) fail('Backup.exportedAt', 'thời gian không hợp lệ');
+      const sections = cleanSections(raw.sections, validators);
+      return {format: 'v3', sections, included: ['assistant', 'progression', 'database', 'academy'], summary: summarize(sections)};
+    }
+    // Require the recognisable legacy backup fields; an empty JSON object must
+    // never become a replacement backup that silently clears user data.
+    for (const key of ['tasks', 'done', 'links', 'notes']) {
+      if (!own(raw, key)) fail('Backup cũ', 'thiếu trường ' + key);
+    }
+    const sections = {assistant: normalizeAssistant(raw, {legacy: true})};
+    const included = ['assistant'];
+    if (own(raw, 'characterProgression')) {
+      sections.progression = externalValidator(validators, 'cleanProgression')(raw.characterProgression);
+      included.push('progression');
+    }
+    return {format: 'legacy', sections, included, summary: summarize(sections)};
+  }
+
+  return Object.freeze({FORMAT, VERSION, MAX_BYTES, newId, normalizeAssistant, cleanAcademyState, makeBackup, decodeBackup, assertSafeTree});
+})();
+
+const key='kenrori.gbf.v1';
+const day=()=>new Date(Date.now()+4*3600000).toISOString().slice(0,10); // JST minus 5h
+const defaults=()=>({date:day(),done:[],tasks:['Nhận quà đăng nhập','Kiểm tra sự kiện','Farm Raid theo mục tiêu','Kiểm tra Arcarum','Kiểm tra cửa hàng'],crystal:0,single:0,ten:0,spark:0,notes:'',links:[],dark:true,x:null,y:null});
+const storageIssues=new Map();
+const rawAssistant=GM_getValue(key,null);let s;
+try{
+ s=KenroriDataV3.normalizeAssistant(rawAssistant??defaults(),{legacy:true,date:day()});
+ if(rawAssistant && rawAssistant.schemaVersion!==3)GM_setValue('kenrori.gbf.before-v3',{createdAt:new Date().toISOString(),assistant:rawAssistant});
+ if(!rawAssistant || JSON.stringify(rawAssistant)!==JSON.stringify(s))GM_setValue(key,s);
+}catch(error){storageIssues.set(key,error.message);s=KenroriDataV3.normalizeAssistant(defaults(),{legacy:true,date:day()});}
+const save=()=>{
+ if(storageIssues.has(key)){announce('Hồ sơ đang có lỗi. Xuất bản gốc hoặc nhập bản sao lưu trong Cài đặt.',true);return false;}
+ try{KenroriDataV3.normalizeAssistant(s,{legacy:false,date:day()});GM_setValue(key,s);return true;}
+ catch(error){announce('Chưa lưu: '+error.message,true);return false;}
+};
+const reset=()=>{if(s.date!==day()){s.date=day();s.done=[];if(!storageIssues.has(key)){try{KenroriDataV3.normalizeAssistant(s,{legacy:false,date:day()});GM_setValue(key,s);}catch(error){console.warn('[Kenrori] Chưa lưu reset ngày:',error.message);}}}};reset();
+/* 3.3.3: GBF sometimes runs inside a game iframe. The Battle Macro/HUD
+   surfaces run there, so the Assistant must initialize in that same frame.
+   Guard against duplicate mounts in one document, not against iframes. */
+if(document.getElementById('kenrori-assistant')){document.dispatchEvent(new CustomEvent('kenrori:assistant:ready'));return;}
+const host=document.createElement('div');host.style.cssText='position:fixed;z-index:2147483646;right:12px;bottom:12px';document.documentElement.append(host);
+const root=host.attachShadow({mode:'open'});
+host.dataset.visual=kenroriVisualTheme();
+document.addEventListener('kenrori:visual-theme', event=>{host.dataset.visual=event.detail?.theme==='minimal'?'minimal':'bahamut';});
+root.innerHTML=`<style>:host{font:14px system-ui;color:#eee}*{box-sizing:border-box}button,input,textarea{font:inherit}button{cursor:pointer;border:1px solid #64748b;border-radius:7px;padding:7px;background:var(--btn);color:inherit}button:hover{filter:brightness(1.2)}input,textarea{width:100%;background:var(--btn);color:inherit;border:1px solid #64748b;border-radius:6px;padding:8px}a{color:var(--link)}#panel{width:min(370px,calc(100vw - 24px));max-height:85vh;max-height:85dvh;overflow:auto;background:var(--bg);color:var(--fg);border:1px solid #64748b;border-radius:12px;box-shadow:0 8px 30px #0006;padding:12px}header{display:flex;align-items:center;justify-content:space-between;cursor:move;touch-action:none}nav,.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}nav button.active{border-color:#e8c35a}label{display:block;margin:8px 0}label input[type=checkbox]{width:auto}small{opacity:.8}h3{margin:10px 0}#launch{background:#172554;color:white}progress{width:100%;accent-color:#d9b765}.entry{border:1px solid #64748b;border-radius:8px;padding:10px;margin:8px 0}.entry button{margin-right:5px}#panel.wide{width:min(760px,calc(100vw - 24px))}#panel.mini nav,#panel.mini main{display:none}nav button{flex:1 0 auto}button:focus-visible{outline:2px solid #e8c35a}header{gap:8px}header strong{color:var(--link)}textarea{min-height:100px} [hidden]{display:none!important}#panel{padding:12px;max-height:88dvh}nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:2}nav button{min-width:0;font-size:11px;padding:10px 2px;white-space:normal}nav button.active{background:var(--link);color:var(--bg)}.subnav{display:flex;align-items:center;gap:8px;margin:8px 0 14px}.subnav select{min-width:0;flex:1;padding:10px;border-radius:8px;background:var(--btn);color:var(--fg);border:1px solid #64748b;font:inherit}main>button{margin:3px 4px 3px 0}main input,main select{min-height:40px}.entry{background:var(--btn)}.summary{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.summary>div{padding:12px;border:1px solid #64748b;border-radius:10px}.summary strong{display:block;font-size:22px;color:var(--link)}@media(max-width:480px){#panel{width:min(420px,calc(100vw - 24px))}header strong{font-size:12px}header button{font-size:12px}main input,main textarea,main select{font-size:16px}} main>select{width:100%;padding:10px;background:var(--btn);color:var(--fg);border-radius:8px}details summary{cursor:pointer;padding:8px 0;font-weight:600}details textarea{margin:8px 0}#panel.mini .subnav{display:none}nav button{min-height:44px}  .visual-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}.visual-slots.team-slots{grid-template-columns:repeat(2,minmax(0,1fr))}.slot-tile{min-width:0;min-height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;overflow-wrap:anywhere;padding:6px;border-top:3px solid var(--slot-color,#64748b)}.slot-tile[aria-expanded=true]{outline:2px solid var(--link)}.slot-tile .glyph{font-size:21px;line-height:1}.slot-tile strong{font-size:12px;max-width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.slot-tile small{font-size:10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.slot-editor{grid-column:1/-1;margin:0;padding:12px}.visual-slots .slot-editor label{font-size:12px}.visual-slots .slot-editor input,.visual-slots .slot-editor select{font-size:16px}.team-summary{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0}.team-summary>div{padding:8px;border:1px solid #64748b;border-radius:8px;overflow-wrap:anywhere}.team-summary strong{display:block;font-size:13px}.compact-actions{margin:10px 0}.compact-actions button{margin:4px 4px 0 0}.progress-goal{border-left:3px solid var(--link);padding:6px 10px;margin:8px 0;background:var(--btn);border-radius:6px}.progress-goal button{margin:5px 0}.subnav{margin:4px 0 10px}
+/* Responsive shell: same features, device-specific layout, independent scroll. */
+#panel:not([hidden]){display:grid;gap:8px;overflow:hidden;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);min-width:0}
+#panel header{min-width:0;grid-area:head;align-items:center;flex-wrap:wrap;padding-bottom:5px;border-bottom:1px solid #64748b55}
+#panel header strong{font-size:13px;white-space:normal}
+#panel header .layout-controls{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+#layout{max-width:145px;padding:8px 5px;border:1px solid #64748b;border-radius:7px;color:var(--fg);background:var(--btn);font:inherit}
+#panel nav{grid-area:nav;position:static;margin:0;padding:0;align-self:start}
+#panel main{grid-area:body;overflow:auto;overscroll-behavior:contain;min-height:0;min-width:0;overflow-wrap:anywhere;scrollbar-width:thin;padding:0 3px 4px}
+#panel.desktop{width:min(650px,calc(100vw - 24px));grid-template-columns:132px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:'head head' 'nav body';max-height:min(800px,calc(100dvh - 24px))}
+#panel.desktop nav{grid-template-columns:1fr;gap:6px}
+#panel.desktop nav button{font-size:13px;text-align:left;padding:10px;min-height:40px}
+#panel.desktop .visual-slots{grid-template-columns:repeat(4,minmax(0,1fr))}
+#panel.desktop .visual-slots.team-slots{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel.mobile{width:min(440px,calc(100vw - 16px));grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:'head' 'body' 'nav';max-height: min(78vh,calc(100vh - 16px));max-height:min(78dvh,calc(100dvh - 16px));padding:10px}
+#panel.mobile header{cursor:default;touch-action:auto}
+#panel.mobile nav{border-top:1px solid #64748b55;padding-top:6px;grid-template-columns:repeat(5,minmax(0,1fr))}
+#panel.mobile nav button{font-size:11px;min-height:44px}
+#panel.mobile main input,#panel.mobile main textarea,#panel.mobile main select{font-size:16px}
+#panel.mini{width:min(360px,calc(100vw - 16px));grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:'head';padding:8px;gap:0}
+#panel.mini header{border:0;padding:0;cursor:default;touch-action:auto}
+#panel.mini nav,#panel.mini main{display:none}
+#close{min-width:36px;min-height:36px}
+@media(max-width:360px){#panel.mobile nav button{font-size:10px}#panel header strong{font-size:11px}#layout{max-width:125px;font-size:12px}}
+
+.asset-thumb{display:block;width:100%;max-width:104px;height:52px;object-fit:contain;border-radius:4px;margin:3px auto}.asset-preview{max-width:150px;height:68px}.team-summary .asset-thumb{margin:4px 0}.asset-card{border-bottom:1px solid #64748b55;padding:8px 0}.asset-card h4{margin:4px 0}.asset-thumb[hidden]{display:none!important}
+/* 3.0 shell: five destinations, one main scroll region, deliberate disclosure. */
+:host{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+#panel{border-color:var(--border);border-radius:16px;box-shadow:0 20px 72px #0007}
+#panel.desktop{width:min(680px,calc(100vw - 24px));grid-template-columns:118px minmax(0,1fr);max-height:min(850px,calc(100dvh - 24px));padding:14px;gap:14px}
+#panel.mobile{width:min(460px,calc(100vw - 16px));max-height:min(84dvh,calc(100dvh - 16px));padding:10px;gap:8px}
+#panel header{padding:0 0 9px;border-color:var(--border)}
+#panel header strong{font-size:13px;letter-spacing:.025em}
+#panel header .layout-controls{gap:6px}
+#panel main{scrollbar-gutter:stable;padding-right:4px}
+h2{font-size:24px;line-height:1.25;margin:8px 0 12px}
+h3{font-size:19px;line-height:1.3;margin:10px 0 12px}
+h4{font-size:14px;margin:12px 0 6px}
+p{margin:8px 0 12px}
+small{display:block;opacity:1;color:var(--muted);line-height:1.5}
+button{border-color:var(--border);padding:9px 12px;min-height:40px;transition:background .12s ease}
+button:disabled{opacity:.55;cursor:default}
+button.primary{background:var(--link);color:var(--primaryfg);border-color:var(--link);font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+input,textarea,select{font:inherit;border:1px solid var(--border);color:var(--fg);background:var(--input);border-radius:8px;min-width:0;max-width:100%}
+input:not([type=checkbox]):not([type=radio]),select{width:100%;min-height:42px;padding:9px 10px}
+input[readonly]{opacity:.8}
+input[type=checkbox],input[type=radio]{accent-color:var(--link);width:18px;min-height:18px;flex:0 0 18px;margin:3px 0}
+input[type=file]{font-size:13px}
+input[type=file]::file-selector-button{padding:8px;border:0;border-radius:6px;margin-right:6px;cursor:pointer}
+textarea{padding:10px;min-height:72px;resize:vertical}
+label{font-size:13px;color:var(--muted);margin:12px 0}
+label>input,label>select{margin-top:5px;color:var(--fg)}
+.entry{border-color:var(--border);background:var(--card);padding:14px;margin:12px 0;border-radius:12px}
+.entry button{margin-top:6px}
+.entry>summary{padding:2px 0;line-height:1.45;color:var(--fg)}
+.entry[open]>summary{margin-bottom:10px}
+.subnav{margin:0 0 14px}
+.subnav small{font-size:11px;flex:0 0 auto}
+.subnav select{font-size:13px;border-color:var(--border);background:var(--input);padding:8px;min-height:38px}
+#panel.desktop nav{gap:7px}
+#panel.desktop nav button{border-color:transparent;border-radius:9px;color:var(--muted);background:transparent;font-size:13px;min-height:46px}
+#panel nav button.active{background:var(--active);color:var(--link);border-color:var(--border)}
+#panel.mobile nav{border-color:var(--border);gap:3px}
+#panel.mobile nav button{border:0;background:transparent;padding:8px 2px;font-weight:600}
+.hero{border:1px solid var(--border);border-radius:13px;padding:18px;background:linear-gradient(135deg,var(--card),var(--active));margin-bottom:12px}
+.hero>small:first-child{font-size:10px;letter-spacing:.08em;color:var(--link)}
+.hero .primary{margin-top:14px}
+.summary.v3-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.summary>div{padding:12px 8px;border-color:var(--border);background:var(--card);text-align:center}
+.summary strong{font-size:22px;line-height:1.3;margin-bottom:4px}
+.summary small{font-size:11px}
+.lead{font-size:14px;color:var(--fg)}
+.hint{font-size:12px;line-height:1.6;color:var(--muted);margin:10px 0}
+.hint.error,.recovery-banner{border-left:3px solid #f3947d;padding:10px 12px;background:var(--card);font-size:12px}
+.step-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:16px 0 12px}
+.step-nav button{padding:8px 3px;font-size:12px;min-width:0;background:var(--card)}
+.step-nav button.active{border-color:var(--link);color:var(--link);background:var(--active)}
+.mechanic-card{border-left:3px solid #64b5c7}
+.mechanic-card.danger-card{border-left-color:#f3947d}
+.mechanic-key{font-weight:700;color:var(--link)}
+.source-links{display:flex;flex-direction:column;gap:7px;border-top:1px solid var(--border);padding-top:10px;margin-top:12px;font-size:11px}
+.source-links a{overflow-wrap:anywhere;text-underline-offset:3px}
+.check-row{display:flex;align-items:flex-start;gap:9px;color:var(--fg);line-height:1.5;min-height:36px}
+.check-row input{margin-top:3px}
+.check-card{display:flex;gap:12px;border:1px solid var(--border);padding:12px;border-radius:10px;background:var(--card);color:var(--fg)}
+.check-card>span{min-width:0}
+.check-card strong{font-size:13px}
+.check-card small{font-size:12px;margin-top:5px}
+.tag-hint{color:#70bac4}
+.status-line{background:var(--active);padding:9px 12px;color:var(--link);border-radius:8px;font-size:13px}
+.check-list{list-style:none;padding:0;margin:6px 0 12px}
+.check-list li{padding:9px 0;border-bottom:1px solid var(--border);font-size:12px}
+.check-list strong,.check-list span{display:block}
+.check-list span{margin-top:3px;color:var(--muted)}
+.check-ok strong{color:var(--success)}
+.check-needed strong{color:var(--link)}
+.quiz-card{min-width:0;border:1px solid var(--border);border-radius:12px;padding:13px;margin:18px 0;background:var(--card)}
+.quiz-card legend{font-weight:600;font-size:14px;color:var(--fg);padding:0 5px;max-width:100%;white-space:normal}
+.quiz-card button{margin:4px 4px 0 0;font-size:12px}
+.feedback-ok{color:var(--success);font-size:13px}
+.feedback-review{color:var(--link);font-size:13px}
+.compact-entry{padding:12px 0;border-bottom:1px solid var(--border)}
+.compact-entry:last-child{border:0}
+.compact-entry>small{font-size:12px}
+.compact-entry p{font-size:13px}
+.compact-entry textarea{font-size:13px}
+.form-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.estimate:not(:empty){padding:14px;background:var(--active);border-radius:10px;margin:12px 0}
+.estimate strong{display:block;font-size:21px;color:var(--link)}
+.estimate small{margin-top:5px}
+.import-preview:not(:empty){border:1px solid var(--link);padding:12px;border-radius:8px;margin-top:12px}
+.import-preview p{font-size:12px}
+.team-summary>div{border-color:var(--border);background:var(--card)}
+.slot-tile{border-color:var(--border);background:var(--card)}
+#notice{position:absolute;bottom:14px;left:14px;right:14px;padding:12px;background:var(--fg);color:var(--bg);font-size:13px;box-shadow:0 6px 24px #0006;border-radius:10px;z-index:10;pointer-events:none}
+#notice.error{border-left:4px solid #ea644d}
+#launch{font:600 13px system-ui;border:1px solid #687b9c;border-radius:22px;background:#17253c;padding:10px 16px;min-height:44px}
+@media(max-width:480px){#panel.mobile main input,#panel.mobile main select,#panel.mobile main textarea{font-size:16px}#panel.mobile .subnav select{font-size:14px}#panel.mobile h2{font-size:22px}.hero{padding:14px}.entry{padding:12px}.step-nav button{font-size:11px;min-height:44px}.check-row{min-height:44px}#panel.mobile button{min-height:44px}#panel.mobile .layout-controls select{font-size:12px;min-height:36px}#panel.mobile #close{min-height:36px}.source-links a{padding:5px 0}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Session-first Assistant surface. Core HUD styling lives in the core module. */
+#panel header{row-gap:8px}
+#session31-strip{width:100%;flex:1 0 100%;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:7px;padding:9px 0 0;border-top:1px solid var(--border);cursor:default;touch-action:auto}
+.session31-strip-status{min-width:0}
+.session31-strip-status strong{display:block!important;font-size:12px!important;line-height:1.35;letter-spacing:0!important;color:var(--fg)!important}
+.session31-strip-status small{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px;max-width:100%}
+#session31-strip button{font-size:12px;padding:8px 10px;white-space:normal;max-width:140px;min-height:42px}
+#session31-strip .session31-primary{border-color:var(--link);background:var(--link);color:var(--primaryfg);font-weight:700}
+#session31-strip .session31-stop{color:var(--fg);border-color:#b26b62;background:var(--card);font-weight:600}
+#session31-strip[data-state=running] .session31-strip-status strong{color:var(--success)!important}
+#session31-strip[data-state=attention] .session31-strip-status strong{color:#f0a08f!important}
+#session31-strip[data-state=paused] .session31-strip-status strong{color:var(--link)!important}
+#session31-strip[data-state=unavailable] .session31-strip-status strong{color:var(--muted)!important}
+#session31-expand{display:none}
+#panel.mobile #session31-expand{display:inline-block;padding:7px 9px;font-size:11px;min-height:36px}
+#panel.mobile.session31-expanded{max-height:calc(100dvh - 16px);height:calc(100dvh - 16px)}
+#panel.mini #session31-strip{grid-template-columns:minmax(0,1fr) auto auto;padding-top:6px}
+#panel.mini #session31-strip button{min-height:40px;padding:7px;font-size:11px}
+.session31-card{background:linear-gradient(145deg,var(--card),var(--active));border:1px solid var(--border);border-radius:13px;padding:17px;margin:0 0 14px}
+.session31-eyebrow{font-size:10px;letter-spacing:.07em;color:var(--link);margin-bottom:8px}
+.session31-card h2{font-size:23px;margin:7px 0 11px;line-height:1.35;overflow-wrap:anywhere}
+.session31-meta{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:0 0 12px;font-size:11px;color:var(--muted)}
+.session31-badge{border:1px solid var(--border);border-radius:20px;padding:4px 10px;background:var(--card);color:var(--fg);font-weight:600}
+.session31-card[data-state=running] .session31-badge{color:var(--success);border-color:#477e68}
+.session31-card[data-state=paused] .session31-badge{color:var(--link);border-color:#8d794e}
+.session31-card[data-state=attention] .session31-badge{color:#f0a08f;border-color:#a6675e}
+.session31-card[data-state=completed] .session31-badge{color:var(--success);border-color:#477e68}
+.session31-step{font-size:15px;font-weight:600;color:var(--fg);margin:10px 0}
+.session31-reason{border-left:3px solid var(--link);padding:8px 10px;background:var(--card);border-radius:0 7px 7px 0;font-size:13px;margin:8px 0}
+.session31-card[data-state=attention] .session31-reason{border-left-color:#e38e7b}
+.session31-detail{font-size:12px;color:var(--muted);margin:8px 0}
+.session31-counters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.session31-counters:empty{display:none}
+.session31-counter{padding:11px;background:var(--card);border:1px solid var(--border);border-radius:9px;min-width:0}
+.session31-counter strong{display:block;font-size:18px;line-height:1.4;color:var(--fg);overflow-wrap:anywhere;margin:4px 0}
+.session31-counter small{font-size:11px}
+.session31-counter progress{height:7px;margin:5px 0}
+.session31-scope{font-size:10px!important;color:var(--muted);margin-top:5px}
+.session31-refresh{margin-top:10px!important;font-size:12px}
+.session31-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.session31-tools button{min-width:0;margin:0!important;font-size:12px;text-align:left}
+@media(max-width:480px){#session31-strip{grid-template-columns:minmax(0,1fr) auto auto;gap:5px}#session31-strip button{font-size:11px;max-width:95px;min-height:44px;padding:7px 8px}.session31-card{padding:13px}.session31-card h2{font-size:21px}.session31-counter{padding:9px}.session31-counter strong{font-size:17px}#panel.mobile .layout-controls{gap:4px}#panel.mobile #layout{max-width:115px}.session31-tools button{min-height:44px}}
+@media(max-width:340px){#session31-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.session31-strip-status{grid-column:1/-1}#session31-strip button{max-width:none}.session31-counters{grid-template-columns:1fr}}
+
+/* 3.1.1: fit the visible viewport without changing the game's viewport. */
+#panel:not([hidden]){max-width:calc(var(--kenrori-vw,100vw) - 16px);max-height:calc(var(--kenrori-vh,100dvh) - 16px)}
+#panel.desktop{width:min(650px,calc(var(--kenrori-vw,100vw) - 24px));max-height:min(800px,calc(var(--kenrori-vh,100dvh) - 24px))}
+#panel.mobile{width:min(440px,calc(var(--kenrori-vw,100vw) - 16px));max-height:min(var(--kenrori-sheet-h,78dvh),calc(var(--kenrori-vh,100dvh) - 16px))}
+#panel.mobile.session31-expanded{height:calc(var(--kenrori-vh,100dvh) - 16px);max-height:calc(var(--kenrori-vh,100dvh) - 16px)}
+#panel.mini{width:min(360px,calc(var(--kenrori-vw,100vw) - 16px));max-height:calc(var(--kenrori-vh,100dvh) - 16px);overflow-y:auto}
+#panel main{scroll-padding-block:10px}
+#panel main input,#panel main select,#panel main textarea{max-width:100%;min-width:0}
+#panel.mobile.viewport-tight311{gap:5px}
+#panel.mobile.viewport-tight311 header{padding-bottom:3px;row-gap:3px}
+#panel.mobile.viewport-tight311 header .layout-controls select,#panel.mobile.viewport-tight311 #session31-expand{display:none}
+#panel.mobile.viewport-tight311 #session31-strip{padding-top:5px}
+#panel.mobile.viewport-tight311 nav{padding-top:3px}
+#panel.mobile #close,#panel.mobile .layout-controls select,#panel.mobile #session31-expand{min-height:44px}
+#panel.mobile #close{min-width:44px}
+
+/* v3.1.2 Bahamut: image-only brand treatments inside the existing Shadow DOM. */
+#panel{border-color:#927546;background:linear-gradient(160deg,#142440,#0d1422 42%);color:var(--fg)}
+#panel header{background:linear-gradient(100deg,#1e365a,#121e33);border-radius:8px;padding:8px;column-gap:7px}
+#panel header>.kb-brand32{width:42px;height:42px;object-fit:contain;flex:none;pointer-events:none}
+#panel header strong{color:#f0d69d!important;letter-spacing:.02em}
+#panel nav button.active{background:#e8c783!important;color:#182640!important}
+#panel button:focus-visible,#launch:focus-visible{outline-color:#f0d69d}
+#launch{background:#152744 url("data:image/webp;base64,UklGRswuAABXRUJQVlA4WAoAAAAQAAAA/wAA/wAAQUxQSDkGAAABCUduGzkS7K4Ju+X/f7ije+Mxov8TACtJeiJIlGJAhAtBkhb8RbCJOpkNtXKgn8mqOyYAgmTSDrDMvx/SJdy22RFt0BaiwQ462Um0s1V6q7ewM9S0bcCk/KHPNyIUtG2AnAyACQBdI/9obsUSgNkNS9v/FFVRTmPbdpX9M5pfwavhSXyWKCQ1oHDgcgZHuXF7QsQEJAVsmwxJ0h+5tm3btm3bto2zbdu2bdv22t5Rnjq7OqIy43wRMQHEB4UNKIof+5vgpviwCHeKAwvdWyjQSrJQopVioUgrwkL3Fuq0zCyUb6F7C7VaLn/rJw1Rav7iT3qiqP7sJ11RFOonbVFyf/pbfdlk/vS3GrNuf/pbnVmXv/1brdlE//v/7//f/7//PwdJRr4n2ghKn3eFS6NHynCyx5wgw8bRhXMh+WizjxPlfKMBWNtuz4rIiqECYyE616LZiXo3AG9afqYIK6MxhLegRM3BvdnbgVBWWhmHcuxK7s4IAysNDgIJYSCe1AcHCgEjwooziQSaGCIR8ikR8aNAGH5tbAgsnBEI18QG8SsSCO0fFrbZYQu77dUQBvl/MLLedXiX3RPDAwFnThd19BKHJz+uy8sOfCGGjIy89zYXlL76c5MoY/adJTnZ005HDJMMZJvdv0EeGT+9ffb7BMeP2j7PZ9s7F72EcHAu+TGL65YlAEBwHlE6Jeec5BTbMcCVXJxTcxmIjBU3QjuVK5gD056BIgiRNt3AbB73ETQBiiI4g/l43GZ40niCoohmYJ6fsR++JF8g+b5jMLetzEA4WR6gpKY3hznrHHg0BrgmY45BKjOW3wV9ENwbjmD2z3gZCgE51a5gNk36HBohuAZbMB9O3QbPGk/AOERTMM/OPwTfkicIifuOwNx8bCaUAkowrSGEPfMyeNgXhN81G5DKtJUPQS+g3+Q5E6ncO+dNhJllVDuA+WHGNwg0pgQgWIB5f85OeNr4ghBNwDy14gh8TZ4A9RmCufG0LGhnWm2IrDOvh8d90bc2xNHVT0I/+ZHC3Qveh4JS+d28H6C6dxftheeNPCvriQ1p8D3Jk33rmRa6e3t+mvLwzOos5eGeU7SHqy7XHs6803PGf1nHPOU38h/Sl78ZdlYeDi34LOhicc+cH5WHzXN3Kg9fLTioPLy3Is1XJhTw4rFZnqJgwENnaw83XaM9XHSv9uzJzwWZjRFkrH8nxOL18KrP/WPCAnuXbfIOBQa2Lt+lPHy76qDy8NHGNOXhtVOylIcnLlTIJssKd97oEyPP8vjwCl646iGPkDyuj93Gy577ojaI7niUFTJPfk8ZINDitpxw5Lgv1YHsqxtywv4Nm1RBAJD7mKqcsH3Dbk2AAKDAcWU54YdjD3rBeIJ+B8WPLcoJn52S5gPyBH4P5Tfm44S3z8kKIcuDkLDGGlZ47ooQ4koJ0IgXHrhdCwTHdjOJE256TAkgB/QZzcpe9oo+MLIvJ2Se+0HMGU+QG6a254Sjp38Tb+QLuJt5jTnhwClbFAByQ46lNThh1ym71YE8K8tzwqbTDoWM5UFIutCq4pzw5TnpAcOVkkLJlQU44f1LsgKPEGGFZbk54ZXrYst4AiYC1JyfnROeuCeuyBOESBtPJ064+6mgA0WCdmNY2evfiBGSZzo3rJCTVfvRCXZ/99iPDujdj5Oj3fHNwzuFUCJnITnnQHDmHS87YHhHCQCOXvehjGiFDILojDO2ONDEpjJw8JT9XsvVTFb2ds87INsMIflaU2wYEeUhvNIPLsiZVwYqGWHkQCIKSiu43wk5c8soRBLIxVWGlQZyo5y5REBExDLkJ0O5c/iIvEZIhnLn8AO5Ocqw0kBJUV7jhahlyI+A8hl2FB9GBIkzbvctA9xgYoO8RFGgrRM3kkeSDkjbFw2GNOO1nx8ll1DGZkuyNkVkRtdhtYlflCQo7Y2WojJejQjZJ1ZmdOhtdhTF78vAE5PKC8p8ZHtUyD2iOpu0ew+yi5YEpV/duk7pHDL2/vTCZkLk1LxemVwM7O4fn9lNYE7RgAAYGcCrEGwQhwbMCSkkKVokLVF0IB0RUkkaIqRWQ6nWn1Ef/ePfEherCuKTpFUDQa5VAUG2DT5CDNqAI8SmDTJC7NqAot/8UyIAVlA4IGwoAACQiQCdASoAAQABPl0mkEWjoiGUbB5EOAXEsjdxYFrMgGQLt3AvrR1Gd//vvpF8f9pfwD7h7A191jLyuOdv/D/j/aX/rf2J9x/6I9gD9Weln+7/qG/Zz9yfee/3f7Le7D/K/7L9lfgA/tv+59Nv2PfQb8uz2Vv7Z/4P3W9rr//+wB///UA6g/r5/bvxA8M/9l4P/jP0P+I/Yr/j/3b3J8o/XdqWfLvwh++/xvn7/z/Dn4q/5nqF/kX8z/1fij/3fed7p/ov9P6h3tV9Z/4n+H8gD/d9F/s9/z/cA/WX/l+V54U/4r/iewF/QP7h/4f8J7sn9p/7P9d+a/t3/Pv83/5/9J8A/80/s3/W/wntzeyz9yf//7rv7c/+hBGqjlekOEhoU93ab7KmOl0eW2tN1493PMwlE2jRoLYDNadgTaBmU9H/wgy3pg7aUlT5F63u0jEDqvJJz55oXYHjEf+6Cr37TKOFWmU2QERbrXA+z8unIjdqa7zVN13WLMpDv8tl4s/8XvCLywgO5c/Ccw6Q3MqpXeO0VZh/ktJVsArHa7HCJOXEVTBqO5sMWeWqZEdon6zjWDc8+2EVABOBThsMwE51PcMIFTQrAccekILUvA0lx7IKyUlMzAJHxtdthfETE9FsgHtI5g42iTOZNdVMOAtbrmnFfiaXYfI+HWrMNKZDwMFGh56o7c04qhVsq3ICVxG62/t5oLc6Rua0dQ+eg09wBIem8MY19bznHwRZRlLHcFLuyE5P7tYLO9MPD1T9hfseDtItfqL//rQlJ/LEE5LH9QKABij+2Go+5JY9oZln8rjI4j6Re8Xf2phUIToXuAr0XX9SEFlDiw0lCK2usvicaBWZL4LddyZ1mvRnZvs/zYRnqWX8qxiC7d05lyYpFV5V0uaW3y7cc7ljNkR0jj1J1TuK0xNsbOSKhxEuDOvcjkjB1K8fBIUu1kiG4KjHUOf/8BFQd7m/tHuiqW1grpvLkHs5QdSWt4kHSWy81sPy+O4tY8tuvBZ+o+VIwEv3uLeHkeX4hWWL0/GE86PvhvDW0GN3R3qauRemheCNdq54qcPe+ssKUupiTB6tPa46Z8yai6z9cLGstVfg5G8KWN602wrMi3qILXCdui8fHZ+hwaBQptnxRZL9mCCRpd7k8brerapnCDgwid1CoW9DB/gVz5pYhQ0Dx5RKxBw7wHLNIjujs2gbbrzvVubEHbnFVy4/ljNEUGIR8w2zLy4b4HVB2j0WDyFrnj5nv8QGGzxEca/vV38/0J/Cf/g7NioyQ6Nf8HDro15l/IqwqCHWVqT2agufvQ69LVFTPoP4qQGH6kbKxCsShlDsttFVqgCfTqr1XTs3vEu0ET2oH8JDvoYv1jn1XPYcIrBKRQSRrf1ZpGmn2GUBkwS5HfySsj1tLITI0TtilqNgB1B7IeaPbJbgCpPPL5Wjuf3SJvVslGzYXRu+qhmmBve0ajISURwLCzqWqfb4gAD+47eZ/xxOJNNCf66qD+IYwESswTCHwZOgQya6AU9XXuu6dy39u3AYH8hTL6Hy5BPkhiCj5fdgPTTkYdhmIqsk7ooeZz7K0BJK8HN7iIrd/bQnjMZqHcXdtmXhbOH4r0nHbNJPsqhXDpA1geKIfkjzAl7EQARRuDcyCxOpFsKD6dLONUpUb7+mQlP1G+zPa3+H7C61NFl60TmU6/sb1OS2t6gyqodNtxsIhkcpbewLfHGOrvTOrOLBp2iYpLNykjz24w5Jpekru8ZK8GkJE44H4MQCi6KgKMHqgKM+zWmV3SgjmidUwzBOqbXqt7qyhDsNipquIQQIFRAq+xU7f1PmD6CyYn2izIf2Ap/+HcQWyam5y2BHFEnxZ6elNz//MAhXETBhlsy89+AE2va8T9/5nW/+XidyOdtuQuNN/3DIWWIaVg600sSllCo8aeJjtA6xs8TwTuf+UO9ym5mP/HEVoVjVGZyk0a2EVb0/hNHCR36zLeY3lC9i22xs0f4f1XXKlEgYtqo5rRKxBYQQq1mTwLonly37DpMfdkD6FetNBuLIfw/tRYmSu8XYzVMD19osBORPIoJvZpdPtB2f7yd5pNLkj0UuBIbTi1d/VLirZEbNy8TIoCBUSiNRwdW5po8DosRBUQ4jLT1tQWNudvk2u2FCUB3bBRa0udegMZFk+gZN7hfTQIZ2f7YyD6+ZZOggHtbnIM297KBfGaLoC0gvGqQtIQgjKc2e8GQtWCtuMvKMqDvoPocO3BT7PScretJglaqd/NndFs82uwuzPCtPJlYr4pfBtNT7MyDxyodXfQbrH25va+QUWdL1I5V+SOIkpQH3OG7hea6UXFjMKctXuYI7MztW7c5JL8516VJMOzRyzaCdxXI0JwpGQd62ZjgXsUD6o+3ACzrR/TFVcxP1cNg8p+CjQfSL043NZ3UGPyZgHP1KBrlJNyacrtRkG0vs6MDw+Uinn+4F6rbaGKPJiWi3BaphtFLz+uvLEHmLRBL7iaVKp3YgqdObQfEGPbs9aq7t5Fje5aQARCE0zXi7ezpyTGeKsyOI8cun9f3GNRKW/4HNDpWOFuVFcs15Rg7bFEPmwAll3VpJA6asnfm4ETnZLDqQSMxg+AAYiZKL5NGP4Zg0L7GdroYMe1IjRs5hB7h+PtJmCe3p6By1qIhAKJX6Sv1UdThJSO68OCk+eRDBe5ZssEvp4bgCav7jPJueqzvuaq4gLLvgWy9iifMesBtbEcswwKz7un2RX7ELKjHPdzJC0WsfR6vtSAZIpwgp93nFOlbITTgoZ6RgpO3+I19nLLjiHIz4YKkZPL5zxhLqTBIFlGA7KPOPsISHWSsa+fmVEjoG/9Czhu8nV02W5ws8504v3NGWqW0FMQdOJn+ky8r6E/SkygRANC+OzrBphhh2I3G9YVDD73FpPpkrybIaGvNfHQKGSLt5OTFe9mYlnIlLQ+OBCOlO6YKvSe2UmjgDVAfocQ8C5s7W+QfXvlbwlV0RgJ2PqYD/r95Hz5yZTALFlxs0I/quqMH5sdUxFIBcU6FLkOgLM4ZYt/wftNdWoi6xUmpIjyUxQLN0eT7oO0MB9DlBwhlppvzcran/PhiDM3KLfmABtO1YnSpiQ2Ui41tSP4cftOfT3JJqUI853/eXfPBozoNhSDfS5k7ci6WGNP/wPysNOqA17o/9k3VYrfRENqkOCBQvzEWhXAgnv6wQPOlnIEdBK3SNwywSk1B5yPrkVsHKa3bdkYELS6KZcsH2BaSaEqrTcoNom3NHGCpxmuh15gqPejeq1qJM/NWiwMSefDftXRcqABp4d6f3UWBv5m0ZMu2caHMeEzqLVBlEeAuHpoWqJUkU6jXG40uz0npExY/j/LrJQOleT5++1YW4Q2hy8XViF29fErig0aP6/C4gLm6hf3a64MRxxZBvgQE1D7l9bqNUgPT07JkynhaKxm+VFu3L447dOhbMjKLHsPxKEVj5ie9IPBcCRO+SUBwzmllqCu0Uw0ZKlHiOHxOLK7JXvTXgMq65aoy5mU4M4lWzF9RQETORZMKqOy/e+p7rfv953ooiEhSRcl3raQC9DZnTK7bZQJ26GRMbnW8HHt46/hTNXxX4+TiEXLTKs7gr+JP6w2P7G0Dg7/AShQs8ZS4IFjPJ18H7Wjd4b5ZNSGLjNqh76lzevPscFmbw9NoOvEjeoJEU5xPS4JsMxgtdahDvD39Kt+6804143dpEo+SLI5wvOfi4DXJkjEURpYvvIeaK3LeIKsF+gGrQxilUA3K5vfkcxYKNAAE1myj0Do2G8ZALyjaRSl/DNtLwHeRclh3Sio2mdJH/BlIA+PtOMA3VrA/oz1twgytInSTCD3ACM6XmMK4uC5u9ltKodLdV7kGwTRrQggeAcGpa1Oe92mv4WqV32YPH9erNvlql46R0h80MYxbRR984KIzwrFhdkC5O396mdaDG2kFoI2+XJVpwsNkAFFjfgq3v9uzL2yb0XjWSH8mM2vBfWo3rKsKenGlqUNZedgHLJ2mcN4x+Tlk2efC+dPR9vQ3q9EEe16836W6TpK/+kL643iE+FxhIADh3NDKkP61aZqv/sEeMO8bOCTaPnpdXUF3vbqer6HRE/g+DWqGMm7e81lo8r5gZlkkVbLxjk2x0I7aIVXP66r/E6ShlOULKCTI12SqsH0QZF2sGseFVg6nHeYuyYLNwZK+r5WKPeMsYDD+Oy7ewsJ8nn//qDmPv099cQU02CAKETqIIhENWEjs7kVlCBjp3P2ME85mUebmdJL3ECr29vZJMbSqtzkqxGXhJOCmqcYSqLfBIrsFMun0Oafa8Jcov60FukdHMbMtbPtCZzA0nfQ3jZjt4O5ARBrvwYP2F5GemT3qvqwMDAKDeuvB8uMgflFw77hBDYOYdm8c+HWEgfEbmFgxAbRF4Gmu4fg1pXFM8mkDu8GwqWaw7O2n2mstl2QdJ9nxh9FEi4ksaGCHkBjGV3z5cJNJwWfNsnzl/jvPyqK2cIoL+mRgId5xldGm14FhfOVqwN1UMmmdD3aCLuYPaTGEKsPm9/a25fvfkLbQycGB+ONHn9myAMcMIXvOC+ce30rTyOJ/nXwgqu6+rIFVXHc+z4B7Au8KW0mLMijyPZaWgFqj+bUm0ba/KCoVRjiKdwHFTHdck9R2kBv5rBtuVXcYwikbJPh82/b4urKsRtQZfz85ktqQZRBFJ6FiSCIlV3f+Wol74cXpIG0IjXBnZkXWBhRuqLL1YOy8FFHx3mOgeRzQy8r2jJU0A2x4mRUs6feRTFhXIf42qzmu4sMvksxJ6DhwltaqHqz0nFW6rfeuSdcUPixN4NVYgdtjyzer0i6NKHgHx7X/Ergo9Cfn7KpleWhXD+W67yEeHGCSftZRMFcggvrxym00ar6J04Y0o1ZD8YB3MXf4EprvRu79P8/qdR86bd48+fnhzibhdT+r7O3dnMAXDmnC9f2tZuC4M0aN0mqJtkfUNwRwOJvjtfPXNXPr37JK9bRIb/pP/Ne1qkbu4L1+0yoOJ09YXDfqBIUTa2s5yVU+pe/lMgAtfOpLIF0pZlNvb+33VoJtDCGN1skKkJ/W0kDn5x5a6ND92Pi3cYO4Ndd53CDPIgBY+7gYRy2q6qmoAmPV3W1IPPNGUOxGhmZaVIgEnnqEzKlNmOpzEIKVqOlJIv639p7Xq50uw/dU+k2Hi0N5g/2p8R+1PYLDsN7bRr9dOAiulzr7zCuFxpQEbpPv1bBZHgV2I0stFGT+4qdDpGIcvCImNZ9meU4neOXwIsUKD+UFVz9/kHewEHttmV3UXY6SyW0eFksm4cMBlBfgUmrV8utYXwEgg8HeHTtujeUJ6NSrliAPwMnnh5sSzVIRoWwrIcoys+awqHIaqcZRywIBGfZzFf9A/0sRSjNDqudTJcgbZrkuKWUqeWUBbYHG4ioWGmArEDmsjAC7xIVIlygRFgY6KiB8omQ+AZDEHmzUen141VqQizjFoATLjbA5o8pGu/lnKFoHeTipqUMEUDR8xlXFShnZ6QSNYYzWDFAXvMpZvN/rTF+hs0nWnR72SR1UPENR8/UEP7URdNHhNioU8EQcIkn3JUFcJYjmsnpYE+41lBlL7n9R5iFvIloDIum1gBrmQyRkzcDzt1eGer6iECo1j6iLVxSXQDpSiejy/xRQqL04z7QwuGj+zpl/BaWxnoaAR8DccGwaOBRulftsTM+DItDu1P514cKw9NqBxM/wHEx2mdDH1UoiRxoS1mtZPxioh/AfrB8eQoW8U1oBlj5+kMA+Ds+hO1gJPlnNZssLYhFUpQlxuATqOyMKaXCv8U7WsPBJttKgaRHfz0p8vGF/8gMLzDd7jNP7zw/755F1zriDBqrplToXds4sL4Aw3cZyWRQu2+FQJTN4EBni2tzaH/kMerJhQ9bQIZw5sG64gosqsBLApGw75gmMS2c/0VhVZ0rnEQXHUQ8yHcbYU3IHyVcMKrC3p2WY8YKEjuusE7dbm5m3AdiikawpMTjqxn+71Rct2IGxgN+QzCboHTgIHuCy1YGEFOtNs69tfgvkBMmILS41LA0Mn773v0fXAt/3MdOQw/2cYMoOiEOmaGkhow8oqlkX8lvaoIi/ekMNsznR+gnfX3uhSsSZoeeG5MrEW9cSEFTPtttcqAYef+ldKt9NYGh9oO0fxvNkbwtpL0TY15LXj4MgxZww5swCbU29NpbOTrIbnWNthePig4ZSYfJAAXX8+Jbfbf9sL1dOeHb5DlUyHIT1StTJCHlEctRZzpbRQXydS0lkX1RLz/vWyctE3GUuy3+hiV9iZpKV3eDCW8GGQFX7dyXCZloZtxaHM6RE517Gg/rlGZjEvA40IKWOxanTCLatTN2gAASLyIzfsFS561zCLYhzi2kgj/nemxclI6WCLywZ+sen4U3xSvH5Nqrc7rwa10V/KFtPl/6bneHRsrZXTaLvnupc5Y/ZNhZcg1mX3/Oz2ZLc+3tLhm8v5pqmLjqh6eXU+ri2unkt4pIBxtqmswp7ysrUH87WupCLYHsRSP/ouk40is4YB5UARNuDy5o6xOVz3YqXRc77ov2l6J1z/7x1hx8mtOkfi7DgRS4fJEgr05oWRSV5q4sKmpHTv9cBMwXQ2lW22G33mH3MKTLK2qUaS21jVNVFsyje5xeDTHWcLLZen+nllxqZI4Op9qggf5jEhXYjWj5ch1n3Uh6RSv8PbAfb6ic5Qa6rb4o5U27JaEMr9RDGHl5hazQ2qBUGwj1a8aFTI3BsINdfUsqbBXZQq+pRi4MWg7uFrq46c1s0praRcuPTVAfKt0bycsA9WvQleEHRilWNv8M7/C+wTt7/1V7l0fHI1FobV/8pFwrFAvJ9cSwvtkphI08vCFK8XzmWSZT+AdfcUAcHKr0U2U/eUqeXqwQqx5yz8mHHzBqdmGI7PAfVefQJrMcdnicq7CcJrYml+u+teQgtBioFQgRDetIIeiltjinVfuTwe0R2I8bjbBUCu1YPY+T6/SMdsb94lGy6ue/qqJPJkjCOXLGpZemRoyTr6/6dsdkNzrusrSrd0PzGvzWNguCsDSi01CF2XyWDt5CZKNjYrCGHv5iUmE3g7Sb6QopEIYMHvo+gTKEusKAAgL1b9jTrMpmTe2UimF+HsgGIdKSLfyikJchhWeWjFFWFzj3vH18SwZ+uIzSRDEYgqhp9aiN7HfPmjd7wQumpO7mAlLnGH9QnwxyG8epX1s2j70A/S15kOuHNFUzGLVzEX9183jluyo/7zJ2uT1rINhXAndpSiotKWWc/pZOSGOsiPKRnk1u5ol0U4BzSTjXSK8IV1YXYJCLEtlCPQCNZD65o+QWvF3wVY2Itb8SQWPU1OoGAzsx4RH89miUlpRwIay6yQ1/VYf5BosduFtjKh2Pok4+WALiNDupatTzFBGEvr/ZdZLZ4sQ+AclLA7Bxpu50JOhblAoReWScwp9Bi2Pavjmh/0G6PXz35vTNcjdtni+CBTvTxetID8Xj3ZWNmmsccfMlj8QKJ0J17oByI9QT4+wdzED1tkUQ18JwXSgUzXaaMrAt88h5K/QOV7LH4+ldgRREaeDGf3kPjIj+bFMwozSid8MWvpxCsCoWibef89cjMGz79o8jT9Pp10ixP8C6efCJyZ+uAD0nsfkq+0zGHImT+cwtkWGN8fqH+ovgkxdn6ijRN9GufObYZ3zOrq1ERqYflDhhJbr0HAShviavCljIi7qgmLf626wPlKbqDdy+h3bZ2vumGJKc5afmhiT1OLooU9gPLApJJIrOuh9eENZdGzWNBASLOndKTikfybsR2SlRjsACvGuGAgo9VofIzWTSD1EVY0F1d+XFNK3tXO7s+uFxHjPjry7Aoq5ATmX/ge4OiEQfTZVySmUm6P4Q4F8pboOZyMwad5c+pIHDmybG+nVd1t7p5B5vAvZ7GSRXDysFHWVlqSZnt81oGQOBagvlx454DZ5kspvigmYbkCu5/JndPEnaB9HzzQEUR/5iVZiJ8I/tzFkZYjOLZ/PAzALzfnPkxRKlhMPKQ+D1qyGU7cPeFLn3iHJFhygwSaL5SRhO0eltaWJc/Rz0z/tqptpv8gn3p/TOHdj0XQGr1vOj0Klr/+yScZtTvEnkLfymLCU3NNNAy6ui6vvoCWhiSRNcKDsabT1N3GtAIWG3pJOauQUBWiP/4aHRtGaWi6SbBERcYojY9hYGGVVJK6ltogSp25YHU4WDhcNT6S64v3Uc+YG5zi+0Y8eqKe+ZZKiFOQ7MvHdY1fcDWisi6VNMXX3HUC+EPl1kjnN2BfR08Mo+U4O6Azx8kddIEHbgssqaIX/xqbkjN8XVkdi8DggvyUXmHhzKS8s5xs88X7Wj8gZhtKLPGvjI6Yh2FeI+Hr3z6gw5ViM1qvAZjqOcLeK1wOOAJFTWIol2IMMJWmBxXShGoLU4lD1f/5atpbNbRvzYr1mjE32CyYoySeHue0yyjH8uaOKO2WoarU59nnsb0WZ6JoZqZ6iDm43Y243tMtzP0xhGkhzJsreZoU5Gup1y7wbvRXRgVtMPisJtWfDZrp6TSXrajwK1pfHCw5Uge6qSyRC24Ux1nDC0nZnwRdG7SHB4hwBinV60rmEJQUKRx6ekJ2fJzBCAtd7KdG5vqpDD5pPaQx7MP7RAYMSeMiZ1LZmJfhSJnvSBwH7QXNCWaJv1SAL1cZeVVSZrAJt/ab6uyoVH9fV2RifHAPTE0OhOKiUnX4Rggdn4Ah38jCKKnRP0svcDqt8hZHB11/2c3WAoDXX1rYItyfG7xK6g+NURM5noLfkjkldb9eg5OfPNynf2T/GgOGvzFhP474PUwJrMsImdf947vOiylVW3ohqjQRAI6Mi1pDfiUOic1gXkmLTjzJyhLUuwPXPzqKyyyZcSFSHGZmwcwkXMmxdynT/YzExgS+oDvrFTnF0nVxkasWuImmKhtrqqDaX84u5vOycvH7LIIPeiWlhHJDZ1g/HO0WUhz5Czu7pIwVGknLCyxuStt0GAZ502dN+o2LrZ1NEX26p/ZvU1icv6rR/CSaedYuA8d8KXSzhpzIJAYUWKJbrL7Eo8auD0C+envxijhzUaKGSEmK/7n+uVi9Y40jjEuHkJMVmgXMaWHBFf3Gn/o221+vzCKEgrtGYz5xtFoecvAx3tL8O2m5HTvxz5uk7hh1EQoZ+kEkxPe1W0++aSnaVjotUO++3RryN0Zgf1bYdjKuM5qukbjEPtZ1w418sLGDMRTjcfAIIAKtID97vwn3L0RmbZDuOVz4PqNp4cpyOO03KvZEJVS0vBlpHjDQIhI3hS/iCfT8m9Y8htQYHRknOQwL96/JY0PE2SpPBazRQiF/29vqYfrQXibWm6w0GBrxGK0UK0uxyEGuiGa+xViUfX6f+7T+0WtvVVbtpPKi7U+CzuHyl4izH7eiOeJRlplDz2lpfol2ht8p8wEdUMmz/kVcXm0q3R80shHm5IcAiZaRgbRCEr4MG9wzFsk/i2qWsvbg/s6IW0HM5oDef63VfeqNxUAs0p7P80L0ikNcIHXLHDT1J5B0+CcDnQRa81DdOejqc1g3oRL7eYYUy9bmSMiwjT7hpduoeIt9qn2gyR7NCUUquZzgXNfLFmLIzdTMf1wdNa0/8cAu9VLoMHc97jeBjwkQOav/J8SK3KJip69Q1LE37OOUbpmM244BBl/h4KjSCLvV++aZ+Rzevp57fF9STUuhAC6Eh5ncX4gAs2bgjF9o8qP3ooZ37wiNtsOz0TPVTxifLMNCIDUGF3D16RJUaOXLDXAahqYnPQzYQ9jU3RCob6wQr8XK7fb9hm36yZrFB5XxAy4udnEmJaXLL8DMv0FttRrcXMmiSHgbfMm0aPlqlW8kkoy78kHSVqLBCvtQLUSvP4FJkV3Wm1Y9ZvIBTksVAPANA+1LHrKHBkz51nE2fgbjgHit0OK+Z9FDAvS3xRTMNDaKFdyoSo9t+4WwiNEushclrHfJRlDU0LlCVyioWF3muRstTuhtdJZV41rTuXEXOjqxYOAxk+z3CORUOs1wf07ESSBLg+nMwytTobNn98eIwF9cmHv5YWoErJYArFUySyiHFJhCOgrIEbV1D0UoTUuNgMIaFD5cgqRAn3sZbGRAgN3EyqS5rNHDTNuCDSqXXTP8nvp2rrS7zlb72RMsc7iy57yeIxpJcuU3bC959pOqVIAdz57scefyHKbgNzJq7iOqgRT8LGHqdItkv4neTSfHQ4jkRiFbGjS7DobZvHhNkrbG0Qc3hK18RoD4M2Mv8lUu5m171+mEHnd52xLbKxNRg62LB376YvUroOTG4A+/acch+MQ0Y1ufD6xTPZsJVsmNXQ7HHT/xMUrosza2kIrSA5Akyeq/XlsrkphtTywd3gV6P1offYgnQAzb35LSLUxJqq/68ECnmNEF0h2zAhx2bp2A86saoEiKzdQczhyMLX7YtJm5T1ZN/pgjvfwmk+HqN6TTX3uN+joOeXgeVwS+wp7MX1A3yxaKSSNKPKhaOEa/gODYzF80CsCYLXHEgMvxEBCp8i4mmbCMv0kJ5KAUY8RGjFl/1GvpUKGrTjZhSr6NcK/DnJgJhqEXLppNU6XJSKMT2tfteExvqJzU5xdMroRyucTMzv+CLg8jh0156NMqfkSl3zU/UDfT3ufGza2b+ogGyG/4qRpIbyEf+f9ohR4V6zj2F0qlvvkuKHDXUvgH/KVwxNvjVOIgc2w29GlHdfBUZBqTUB3ZpCsgcAsFpY7n/w9x/FZe3XXLPUYgDjg8gUmotinY55rIizO1J73VT3lAu3p9C0ceqPbs9qwKyWhMTZFG2JZGw8+z/nxw3Q5U5ruvOae80JCCDzP5hoeRXI4LE8d+j/KTiAK5nCyCgieGZ/unozPgVzg6VyLIvJo87JcfOnZwfFhnGr4tWg5afxWoHzO3xiAU91ICM9GigAAnDvDkkqbEGwzO9nVumG9XQdG6vkNNmln4tFWp2m213D/l+el3t6EmQYvinL84iDO2nbPtmQa02NwRgBJzPQ2TELbNuZP423ep4T/aqZQCnQkG4jn/Hk3RlIWPpW/MVHHCEUJQoYSTBI9l2OwXIko8c24W5MFPvQQYwRDHk7njOq3CnG+kXx9XB4nFgwmreM9MbJFzGYXkME4MEmQzHGmd8/ajHJj6VheFxoPcN1rG1UDmiok4XJ1TnJfLUnut5Uth7hKwePXqDdtJZQQXm+RgcCoV7ZtxFAl5lJjcpw21IEWZL0WHRGcNHYdrOsywaw/p9uz/bGlg0S6XckzVjOr6OlufZBsnToaQ3UJXJia/7uaXXv5JDQL16DEULBGalX+Kj9f7W9a2CcLHv2FKHmEUv9b4Ld/yQbWA7LYSHqE22TR5yFbfwhwXUGZquts3J0uDrI++116HKHoS1WNM8BqYfGQbLeW8Py2dDO87J6jEhOiTnd+233uuGgvJ8jfBedamg4orOZ3E6UnZpgDhJTqiSCLKdeBnGf/+KaV6eJ7G+I8UHu1jGmJlfjlNisnVVnDT0M89ic4GN33MgbMf+bMdLiU94iIpFvHoSjHtpCZhaDDl99h3TO2aKZP23qiSazAAHkLUD2ggv7A0cqgMpURtkYribWNo4pvE6iI64VFnGj1gBqAtBxVf30aGOYrFXxdMYqmhxOOxztJXEMthMFyIFjqTAtlz9uOA5EFxqvTm83otyCO2GMQAc1Ovg5ahw9ZtTGMsC8Cbg7XNd4JVL3ejoyCwvRu5zpGglBQDYoyrgwnqbZ8IfYsBZi66zLcrZJ7yO9vxGj7tCEmtIjd2i8PGlHBhbMFOyIGmJacmAxRpr7ZjdotlHZBnMfXz8yMJKm0TfJnlXGRyP2dxBGBN8CrU3Xvc5oIEsoW4AbznHJL1mNeTNGSwpMizI/6c/AD3pVkfYgsUi37PK/0jWvdciZ3+nA78UFJFtTTTL6m8b7IRffB9c4fcj+97GmCXeUoXu2Rlr0h+rcCS5gVFCrbpxLPp71CEm+r0aye5imYrXYJeTN1bS2wjqwPH0hb7X3W1YOkfKLcQ4GbhjeIoPYvKoikO/wF0dM87WJwZwV5vzraz6Ca9rgnQjs4vgl9awIt3AmurAKBQs1od/agWn9o5zx24pb1KMylJ9iHoWFn66kVXIEuLxosVZCsXThJhC5QabvZb2xNThr21LHZTMrz0c47x+XUniv1mj73KLHLXY5HZ4u9UzFIejbNwRch+qP+9pjd9RVUv1IvmWP2G933bu3NcAGoGq/VRU59sd4betKaI25MqTNI1b8qSftKvo1wsfw28WWujEzgNpGHLpKIadsfXuZwtlCHlijCQtcpflAGlLhtptABcYm3W1xBlGHKvp/TzJvgghESHpXFaWXmf0div9zP6fTQZfVNa1q8QbPC82WsbbFLZsN+JPBC2NGExoKVbQzFHIgECDkwp0W3iO6q6n8KEZYEDfQvgFk7WeLtBQa5lGtmGYqRF0RQU3BawAsJxYWSwfDMwCJLc5Sj5Ua3N3hc7OSUTedsQZrc1bB3AAUIqzhCxySkmlStlCoGKfqf8eF/oR0pSWrZ4GouHPhQSz4wFhLkxTJEpLW5KqdALfa/NOAnavDMGdhc9XvCnCh3uajLyPAeN94Sh2WOnoj0w8I8YRS9oQWwyX6Pwwf94/TdV6SYkSYT+Jgqiykg6Drk5EYxCTAoVFq8hzJH1h4waxalqLh86Z0av9vMMKZetzJLkTIEDGUlbew+zdm69jw2cehTiPSkswsosXi4GAesKEoFiwLwxQe5GHeFlABCyBMscW52f3Pa0/ETeaGrIF4nO3roMJQwJJXuESjMe/vzzr779YreOL6+d7ZuQpFVweTP6HOZSoHTb75+j4pfqLsrpctMaE413ZAQgDs5NSE7joaptjz5DO39bDNbOPsd68z33R7doDofD2j1862p4XnrDpA9lejn7uYvic0V/V2UcqcmlQNg81wVhPm17OuQs58GfdLpTVHLxORgx5TkeQdRDtet7AGt4IJ9QwieS/Ndf0QSCO5SEyg7tU2ufZXpbHSJ4LbGqDYX0oTkqsgxXgrilkZXAmk9pWUZX2t2jlA2a6RxUA6miujMvJreWRvoZTWMx96LwS53HvmQ+aiQsMk26r4clFfi0Pv2Ai95V7/y18tgQDYjRwMKyWNiXqE5FSKNnxMv0OocMrFHgAjZ/MHMQN7ZHhKxE1C+sB8OEOhTRbw/vxcRCltJz8fqvWTGGdG/2iQOvg32W8YBrP6yorojuEvqnnSIFGHaN1T7q16bYNOXV6N+v6nwxS4/XOkxnk+tuPsTU8dEu0OkBDQ6+H333u7kwleNUmNQr3r6WyQwme+QC10GpRgeAnN1nnPcvWq7CTc4OMM+dPjOXytmB10GpoTtHQObeMjX9UqRiQpPpdDpiQaaTUt0Inkfa/BX0VWyhyeB/hYYr32dR5bq2rSw9LabGQgBAk8TSAwlVlyXDP79X27NmkH6ytD4jz3CKSFK+EkeJXC0/WSyvhifKiaNT9Vd5ILgpcRjCiW92demm7s8DyeQ+Q6PcvtqxQdQ/Enw1XA/wdwfucuwlyase+mA+LIDDsYl2T2dphTbyrKlwprO0j8TilAeNAi/E5G1O/oh8OazP63+z3u0O9sb73t6xXzYg/+jWWeItH/GTPmQdjmgmf1DjgJPphCwzwT6CkcMNAK+QjhuxfJn+Wcl0zMsi5u9z+CewTNpAf+UxkZDKwy7jLDaEADNAAymVgLhb32JsuoaWESDHIfBM36+aRzpRgixwokvcISMUQ+6rqpcHd+9+kObXuApW2O5liU+6USEjcJI3bhVC1/AXbYYdKAAA") no-repeat 7px center;background-size:30px 30px;border-color:#9a8050;color:#f3e3bb;padding-left:43px;min-height:42px}
+#panel .session31-card{border-color:#96794f50}
+@media(max-width:480px){#panel header>.kb-brand32{width:32px;height:32px}#panel header strong{font-size:12px}}
+
+
+/* v3.1.3: Bahamut fantasy frame, responsive and optional. Scoped to this Shadow Root. */
+:host([data-visual="bahamut"]) #panel{border:1px solid #af8d51;box-shadow:0 0 0 1px #423657,0 14px 45px #000b,inset 0 0 0 1px #e4bc6530;background:linear-gradient(155deg,#192b46,#0d1422 55%)}
+:host([data-visual="bahamut"]) #panel header{border-bottom:1px solid #9b8051;background:linear-gradient(115deg,#2c4770,#172941 65%,#152138);box-shadow:inset 0 1px 0 #efd4a02b}
+:host([data-visual="bahamut"]) #panel header strong{color:#f3daa1!important;text-shadow:0 1px 2px #0008}
+:host([data-visual="bahamut"]) #panel nav button.active{background:linear-gradient(#f2d9a2,#d7a75b)!important;color:#17253a!important;border:1px solid #e9c985!important}
+:host([data-visual="bahamut"]) #panel main .entry,
+:host([data-visual="bahamut"]) #panel main .session31-card{border-color:#806b4b80;box-shadow:inset 0 1px 0 #dfc38b14}
+:host([data-visual="bahamut"]) #panel main h2,
+:host([data-visual="bahamut"]) #panel main h3{color:#f1d9a7}
+:host([data-visual="bahamut"]) #panel button{border-radius:9px}
+:host([data-visual="bahamut"]) #session31-strip .session31-primary{background:#e8c783;border-color:#e8c783;color:#1a2537}
+:host([data-visual="bahamut"]) #session31-strip .session31-stop{background:#271e2b;border-color:#bd7770;color:#ffd4d1}
+:host([data-visual="bahamut"]) #launch{border-color:#ad8a53;color:#f4e2b9;box-shadow:0 2px 12px #0007}
+:host([data-visual="minimal"]) #panel{border:1px solid #3b506e!important;background:#0d1422!important;box-shadow:0 12px 40px #0008}
+:host([data-visual="minimal"]) #panel header{border:0;border-bottom:1px solid #2b3b55;background:#17253b!important;box-shadow:none}
+:host([data-visual="minimal"]) #panel header>.kb-brand32{display:none}
+:host([data-visual="minimal"]) #panel header strong{color:#edf2fa!important}
+:host([data-visual="minimal"]) #panel nav button.active{background:#243b5d!important;color:#edf2fa!important}
+:host([data-visual="minimal"]) #panel .session31-card{border-color:#2b3b55}
+:host([data-visual="minimal"]) #launch{background:#17253c!important;color:#edf2fa;border-color:#3b506e!important;padding-left:16px!important;box-shadow:none}
+:host([data-visual="minimal"]) #session31-strip .session31-primary{background:#e8c783;color:#182640}
+#panel.mobile #session31-strip button{min-height:44px}
+#panel.mobile nav button{min-height:44px}
+@media(prefers-reduced-motion:reduce){#panel *,#launch{transition:none!important;animation:none!important}}
+
+ </style><button id="launch">Skyfarer · Trợ lý 3.5.0</button><section id="panel" hidden><header><img class="kb-brand32" src="${KENRORI_BAHAMUT_ICON}" alt="" aria-hidden="true" draggable="false"><strong>KENRORI · Skyfarer Assistant 3.5.0</strong><div class="layout-controls"><select id="layout" aria-label="Bố cục"><option value="auto">Tự động</option><option value="desktop">PC</option><option value="mobile">Điện thoại</option><option value="mini">Mini</option></select><button id="close" aria-label="Thu bảng">−</button></div></header><nav></nav><main></main></section>`;
+const polish34=document.createElement('style');
+polish34.textContent=`
+#panel header{gap:7px!important;padding:5px 0 7px!important}
+#panel header>img{width:30px!important;height:30px!important;object-fit:cover;border-radius:6px}
+#panel header strong{font-size:12px!important;line-height:1.3!important;letter-spacing:0!important}
+#panel.desktop{grid-template-columns:118px minmax(0,1fr);gap:10px!important;padding:12px!important}
+#panel.mobile{padding:8px!important}
+#panel nav button{border-radius:8px}
+#panel nav button.active{box-shadow:none!important}
+#panel .subnav{gap:6px!important}
+#panel #session31-strip{padding-top:5px!important;gap:5px!important}
+#panel #session31-strip button{min-height:37px!important;padding:6px 8px!important;font-size:11px!important}
+#panel.mobile #session31-strip button{min-height:44px!important}
+#panel.mobile header{display:grid!important;grid-template-columns:32px minmax(0,1fr) auto!important;grid-template-areas:"brand title tools" "status status status"!important;gap:5px 7px!important;align-items:center!important;padding:0 0 6px!important}
+#panel.mobile header>img{grid-area:brand!important;width:30px!important;height:30px!important}
+#panel.mobile header>strong{grid-area:title!important;min-width:0!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-size:11px!important}
+#panel.mobile header>.layout-controls{grid-area:tools!important;display:flex!important;flex-wrap:nowrap!important;gap:4px!important}
+#panel.mobile header #layout{display:none!important}
+#panel.mobile header #close,#panel.mobile header #session31-expand{min-width:36px!important;width:36px!important;min-height:38px!important;height:38px!important;padding:4px!important}
+#panel.mobile header #session31-expand{font-size:0!important}
+#panel.mobile header #session31-expand::before{content:"⛶";font-size:17px!important}
+#panel.mobile #session31-strip{grid-area:status!important;min-width:0!important;margin-top:2px!important;grid-template-columns:minmax(0,1fr) auto auto!important}
+#panel.mobile #session31-strip .session31-strip-status small{font-size:10px!important}
+`;
+root.appendChild(polish34);
+const skyfarer35=document.createElement('style');skyfarer35.textContent=`
+/* v3.5: one coherent Skyfarer workspace. CSS-only so legacy form/save handlers stay intact. */
+#panel.desktop{width:min(900px,calc(var(--kenrori-vw,100vw) - 24px))!important;max-height:min(850px,calc(var(--kenrori-vh,100dvh) - 24px))!important;grid-template-columns:150px minmax(0,1fr)!important;gap:12px!important;padding:12px!important;background:#111d30!important}
+#panel.mobile{width:min(470px,calc(var(--kenrori-vw,100vw) - 14px))!important;max-height:calc(var(--kenrori-vh,100dvh) - 14px)!important;padding:9px!important;gap:7px!important}
+#panel header{padding:3px 0 8px!important;min-height:0!important;gap:8px!important;border-bottom:1px solid #56647b66!important}
+#panel header>img{width:30px!important;height:30px!important;object-fit:cover!important;border-radius:7px!important}
+#panel header strong{font-size:13px!important;line-height:1.3!important;letter-spacing:0!important;font-weight:700!important;color:#e7d2a5!important}
+#panel .layout-controls{margin-left:auto!important;gap:5px!important}
+#panel #layout,#panel #close{min-height:36px!important;font-size:12px!important}
+#panel #session31-strip{padding:6px 0 0!important;margin:0!important;gap:7px!important}
+#panel #session31-strip button{min-height:39px!important;padding:6px 10px!important;border-radius:7px!important;font-size:12px!important}
+#panel nav{background:#0e192b!important;border-radius:10px!important;padding:6px!important;gap:3px!important;align-self:stretch!important}
+#panel nav button{border:1px solid transparent!important;border-radius:7px!important;box-shadow:none!important;font-size:12px!important;font-weight:600!important;line-height:1.3!important}
+#panel.desktop nav{align-content:start!important;grid-auto-rows:min-content!important}
+#panel.desktop nav button{text-align:left!important;padding:11px 12px!important;min-height:43px!important;height:auto!important}
+#panel nav button.active{background:#e5c786!important;color:#192438!important;border-color:#e5c786!important}
+#panel main{padding:0 5px 5px 0!important;scrollbar-width:thin!important;min-width:0!important}
+#panel .subnav{position:sticky;top:0;z-index:4;padding:6px 8px!important;margin:0 0 10px!important;background:#18263b!important;border:1px solid #465570!important;border-radius:9px!important}
+#panel .subnav select{min-height:38px!important;padding:7px 9px!important}
+#panel main .entry,#panel main .session31-card{background:#19293e!important;border:1px solid #394c68!important;border-radius:10px!important;box-shadow:none!important;padding:13px!important;margin:0 0 10px!important}
+#panel main .session31-card h2{font-size:20px!important;line-height:1.35!important;margin:6px 0 8px!important}
+#panel main h2,#panel main h3{letter-spacing:0!important}
+#panel main button{border-radius:7px!important;min-height:37px}
+#panel main input,#panel main select,#panel main textarea{border-radius:7px!important;border-color:#52647d!important;background:#111d30!important;color:#e7eefa!important}
+#panel main .session31-counters{gap:7px!important}
+#panel main .session31-counter{background:#1d3045!important;border-radius:8px!important}
+#panel.mobile nav{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;background:#101c2e!important;border-top:1px solid #59677f66!important;padding:4px 2px!important}
+#panel.mobile nav button{padding:8px 1px!important;font-size:10px!important;min-height:44px!important;text-align:center!important}
+#panel.mobile header{grid-template-columns:30px minmax(0,1fr) auto!important;gap:6px!important}
+#panel.mobile header strong{font-size:11px!important}
+#panel.mobile #session31-strip{gap:5px!important}
+#panel.mobile main .entry,#panel.mobile main .session31-card{padding:10px!important}
+#panel.mobile main .session31-card h2{font-size:18px!important}
+#panel .recovery-banner{border-radius:8px!important}
+#panel button:focus-visible,#panel input:focus-visible,#panel select:focus-visible{outline:2px solid #e4c584!important;outline-offset:2px!important}
+/* Farm editor shares the exact main rectangle and its lifetime with Assistant. */
+`;root.appendChild(skyfarer35);
+
+const $=q=>root.querySelector(q), panel=$('#panel'), main=$('main');
+const el=(tag,text,parent=main)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;parent.append(n);return n;};
+const btn=(text,fn,parent=main)=>{const b=el('button',text,parent);b.type='button';b.onclick=fn;return b;};
+const field=(label,value,fn,type='text')=>{const l=el('label',label),i=el('input',undefined,l);i.type=type;i.value=value;i.oninput=()=>fn(i.value);return i;};
+const row=()=>{const r=el('div');r.className='row';return r;};
+const open=url=>{try{const u=new URL(url);if(u.protocol==='https:'&&!u.username&&!u.password)window.open(u.href,'_blank','noopener,noreferrer');}catch{}};
+const search=(q,site)=>open('https://www.google.com/search?q='+encodeURIComponent('site:'+site+' '+q));
+const dict=[['Vũ khí','Weapon','武器'],['Đá triệu hồi','Summon','召喚石'],['Nhân vật','Character','キャラクター'],['Đòn tất sát','Charge Attack','奥義'],['Tự động toàn phần','Full Auto','フルオート'],['Đột kích','Raid Battle','マルチバトル'],['Giới hạn sát thương','Damage Cap','ダメージ上限'],['Tinh thể','Crystal','宝晶石'],['Mở giới hạn','Uncap','上限解放'],['Lưới vũ khí','Weapon Grid','武器編成'],['Omega / Magna','Omega / Magna','マグナ']];
+const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').toLowerCase();
+let tab='overview'; let lootRefresh=null;let hasRendered=false;
+const layoutKey='kenrori.gbf.device-layout.v1';
+const savedLayout=GM_getValue(layoutKey,{});const validModes=['auto','desktop','mobile','mini'];
+let pref={mode:validModes.includes(savedLayout?.mode)?savedLayout.mode:'auto',x:Number.isFinite(savedLayout?.x)?savedLayout.x:null,y:Number.isFinite(savedLayout?.y)?savedLayout.y:null};
+const saveLayout=()=>GM_setValue(layoutKey,pref);
+const activeLayout=()=>pref.mode==='mini'?'mini':viewportBox311().width<720?'mobile':pref.mode==='mobile'?'mobile':'desktop';
+
+const context=()=>{const h=location.hash.toLowerCase();return /sandbox|replicard|arcarum/.test(h)?'Sandbox':/raid_multi|assist/.test(h)?'Raid':/raid|battle/.test(h)?'Battle':/gacha/.test(h)?'Gacha':/party|deck/.test(h)?'Party':/weapon|summon|inventory/.test(h)?'Inventory':'Home';};
+const settings=t=>{document.dispatchEvent(new CustomEvent('kenrori:settings',{detail:t}));};
+const tabs={farmcontrol:'Farm & cấu hình',optimizer:'Kiểm tra build',calculator:'Damage Lab · giản lược',academy:'Boss Academy',planner:'Kế hoạch farm & chuẩn bị',progression:'Eternals / Evokers',database:'Database',overview:'Tổng quan',combat:'Thuật ngữ & ghi chú trận',guide:'Hướng dẫn công cụ',materials:'Nguyên liệu',inventory:'Kho đồ nhập tay',party:'Hồ sơ ghi chú cũ',grid:'Weapon Grid',team:'Team Builder',home:'Hằng ngày',wiki:'Wiki',gacha:'Spark',links:'Bookmark',notes:'Ghi chú',settings:'Cài đặt & dữ liệu'};
+function theme(){for(const [k,v] of Object.entries(s.dark?{bg:'#0d1422',fg:'#edf2fa',btn:'#1b2940',link:'#e8c783',border:'#2b3b55',muted:'#aab9d0',card:'#131f31',input:'#0d1625',active:'#20334a',primaryfg:'#142032',success:'#8cceac'}:{bg:'#f8fafc',fg:'#172033',btn:'#e9eff6',link:'#24567f',border:'#ced9e5',muted:'#54657a',card:'#ffffff',input:'#ffffff',active:'#e7eef8',primaryfg:'#ffffff',success:'#246943'}))host.style.setProperty('--'+k,v);}
+// Database Engine v1: local, provenance-aware catalog. No automatic scraping.
+const dbKey='kenrori.gbf.database.v1';
+const dbKinds=['weapon','character','summon','class','boss','material','build','progression','formula'];
+const assetBase='https://prd-game-a1-granbluefantasy.akamaized.net/assets_en/img/sp/assets/';
+const assetKinds={weapon:'weapon',character:'npc',summon:'summon',class:'leader'};
+const assetSeed=[
+ {kind:'weapon',en:'Luminiera Sword Omega',ja:'シュヴァリエソード・マグナ',data:{imageUrl:assetBase+'weapon/m/1040007200.jpg'},sources:[{url:'https://gbf.wiki/Luminiera_Sword_Omega'}]},
+ {kind:'summon',en:'Tiamat Omega',ja:'ティアマト・マグナ',data:{imageUrl:assetBase+'summon/m/2040020000.jpg'},sources:[{url:'https://gbf.wiki/Tiamat_Omega'}]},
+ {kind:'character',en:'Katzelia',ja:'カッツェリーラ',data:{imageUrl:assetBase+'npc/detail/3040166000_01.png'},sources:[{url:'https://gbf.wiki/Katzelia'}]}
+];
+const assetName=v=>typeof v==='string'?v.trim().normalize('NFKC').toLowerCase():'';
+function assetURL(raw,kind){try{const u=new URL(raw);if(!Object.hasOwn(assetKinds,kind)||u.protocol!=='https:'||u.username||u.password||u.port||u.search||u.hash)return '';if(!/^(?:prd-game-a[1-5]?-granbluefantasy\.akamaized\.net|game-a[1-5]?\.granbluefantasy\.jp)$/.test(u.hostname))return '';const path=new RegExp('^/assets(?:_en)?/img/sp/assets/'+assetKinds[kind]+'/[a-zA-Z0-9_/.-]+\\.(?:png|jpg|jpeg|webp)$','i');return path.test(u.pathname)&&!u.pathname.includes('..')?u.href:'';}catch{return '';}}
+let assetIndex=new Map();const failedAssets=new Set();
+function refreshAssetIndex(){assetIndex=new Map();for(const r of [...assetSeed,...loadDB().records]){const url=assetURL(r.data?.imageUrl,r.kind);if(!url)continue;for(const name of new Set([assetName(r.en),assetName(r.ja)])){if(!name)continue;const key=r.kind+'|'+name;const values=assetIndex.get(key)||new Set();values.add(url);assetIndex.set(key,values);}}}
+function findAsset(kind,...names){if(s.showAssets===false)return '';const matched=new Set();for(const n of names){const urls=assetIndex.get(kind+'|'+assetName(n));if(urls)for(const url of urls)matched.add(url);}return matched.size===1?[...matched][0]:'';}
+function assetImage(parent,kind,names,fallback=null,preview=false){const img=el('img',undefined,parent);img.className='asset-thumb'+(preview?' asset-preview':'');img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.alt='';img.hidden=true;let current='';const update=(...values)=>{const url=findAsset(kind,...values);if(url===current)return;current=url;img.hidden=true;if(fallback)fallback.hidden=false;img.removeAttribute('src');if(!url||failedAssets.has(url))return;img.onload=()=>{if(current===url&&img.getAttribute('src')===url){img.hidden=false;if(fallback)fallback.hidden=true;}};img.onerror=()=>{if(current===url&&img.getAttribute('src')===url){failedAssets.add(url);img.hidden=true;if(fallback)fallback.hidden=false;}};img.hidden=false;img.src=url;};update(...names);return update;}
+const dbSources=[['GBF Wiki','https://gbf.wiki/'],['GameWith','https://gbf.gamewith.jp/'],['Kamigame','https://kamigame.jp/グラブル/'],['Official','https://granbluefantasy.jp/']];
+function validateDB(raw){
+ if(!raw||raw.schema!==1||!Array.isArray(raw.records)||raw.records.length>20000)throw Error('Schema 1 hoặc danh sách records không hợp lệ');
+ const ids=new Set();
+ const str=(v,n)=>{if(typeof v!=='string'||v.length>n)throw Error('Trường văn bản không hợp lệ');return v.trim();};
+ const records=raw.records.map(r=>{
+  if(!r||!dbKinds.includes(r.kind))throw Error('Loại dữ liệu không hợp lệ');
+  const id=str(r.id,160),en=str(r.en,300),ja=str(r.ja,300),vi=str(r.vi||'',10000);
+  if(!id||!en||!ja||ids.has(id))throw Error('Thiếu tên EN/JP hoặc ID trùng');ids.add(id);
+  if(!Array.isArray(r.sources)||!r.sources.length||r.sources.length>20)throw Error('Thiếu nguồn');
+  const sources=r.sources.map(s=>{const u=new URL(str(s.url,2000));if(u.protocol!=='https:'||u.username||u.password)throw Error('Nguồn phải là HTTPS');const date=str(s.date,10);if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date||date>new Date(Date.now()+9*3600000).toISOString().slice(0,10))throw Error('Ngày nguồn không hợp lệ');return {url:u.href,date};});
+  const data=r.data??{};if(typeof data!=='object'||Array.isArray(data)||JSON.stringify(data).length>30000)throw Error('Data không hợp lệ');
+  return {id,kind:r.kind,en,ja,vi,sources,data};
+ });return {schema:1,records};
+}
+let dbCache=null;
+function loadDB(){if(dbCache)return dbCache;try{dbCache=validateDB(GM_getValue(dbKey,{schema:1,records:[]}));storageIssues.delete(dbKey);return dbCache;}catch(error){storageIssues.set(dbKey,error.message);return {schema:1,records:[]};}}
+function storeDatabase(next){if(storageIssues.has(dbKey))throw Error('Database hiện tại bị lỗi; xuất bản gốc hoặc nhập gói khôi phục trước.');GM_setValue(dbKey,next);dbCache=null;}
+
+function mergeDB(old,incoming){const map=new Map(old.records.map(r=>[r.id,r]));for(const r of incoming.records){const prior=map.get(r.id);if(prior&&JSON.stringify(prior)!==JSON.stringify(r))throw Error('Xung đột ID: '+r.id+'; không ghi đè dữ liệu cũ');map.set(r.id,r);}return validateDB({schema:1,records:[...map.values()]});}
+const dbSeed = {"schema": 1, "records": [{"id": "formula.raw", "kind": "formula", "en": "Raw Damage", "ja": "基礎ダメージ", "vi": "Mô hình sát thương thô: ATK cơ sở nhân hệ số đòn đánh và các nhóm tăng ATK. Chưa tính phòng thủ, cap và hiệu ứng bổ sung.", "sources": [{"url": "https://gbf.wiki/Damage_Formula", "date": "2026-12-12"}], "data": {"expression": "baseATK * damageModifier * product(attackBoosts)", "scope": "raw-only", "review": "single-source", "dateMeaning": "retrieved"}}, {"id": "formula.might", "kind": "formula", "en": "Might", "ja": "攻刃", "vi": "Các hệ số Normal, Omega và EX cộng trong cùng nhóm, nhân giữa các nhóm.", "sources": [{"url": "https://gbf.wiki/Weapon_Skills", "date": "2026-12-12"}], "data": {"groups": ["normal", "omega", "ex"], "scope": "might-only", "review": "single-source", "dateMeaning": "retrieved"}}, {"id": "formula.enmity", "kind": "formula", "en": "Enmity", "ja": "背水", "vi": "Hệ số tăng khi HP giảm; h là tỷ lệ HP đã mất.", "sources": [{"url": "https://gbf.wiki/Weapon_Skills", "date": "2026-12-12"}], "data": {"expression": "modifier * (1 + 2*h) * h", "scope": "enmity-only", "review": "single-source", "dateMeaning": "retrieved"}}, {"id": "formula.defense", "kind": "formula", "en": "Enemy DEF", "ja": "敵防御力", "vi": "Phòng thủ địch phụ thuộc phòng thủ cơ sở và hiệu ứng tăng giảm DEF.", "sources": [{"url": "https://gbf.wiki/Damage_Formula/Detailed_Damage_Formula", "date": "2026-12-12"}], "data": {"scope": "reference-only", "review": "single-source", "dateMeaning": "retrieved"}}]};
+const collectionSources = [['Official','https://granbluefantasy.jp/','Thông báo và cân bằng'],['GBF Wiki','https://gbf.wiki/','Công thức, dữ liệu game'],['GameWith','https://gbf.gamewith.jp/','Build và chiến thuật JP'],['Kamigame','https://kamigame.jp/グラブル/','Build và farm JP']];
+function collectionUI(){
+ el('h3','Data Collection');
+ el('small','Bộ dữ liệu khởi đầu: 4 bản ghi công thức từ GBF Wiki, chưa đối chiếu độc lập. Không tự động scrape.');
+ const status=el('p','');
+ btn('Nhập dữ liệu khởi đầu',()=>{try{const old=loadDB();const next=mergeDB(old,validateDB(dbSeed));storeDatabase(next);render();}catch(e){status.textContent=e.message;}});
+ const query=field('Tên EN / JP cần thu thập','',()=>{});
+ for(const [name,url,scope] of collectionSources){el('small',name+' · '+scope);btn('Tra cứu '+name,()=>{if(query.value.trim())search(query.value.trim(),new URL(url).hostname);else open(url);});}
+ el('small','Ngày nguồn của bộ khởi đầu là ngày truy cập, không phải ngày cập nhật game. Chưa dùng để tối ưu build.');
+}
+
+function catalogEditor(){
+ el('h3','Data Workbench');
+ const kind=el('select');for(const k of dbKinds){const o=el('option',k,kind);o.value=k;}
+ const id=field('ID duy nhất','',()=>{}),en=field('English name','',()=>{}),ja=field('Japanese name','',()=>{}),vi=field('Mô tả tiếng Việt','',()=>{});
+ const source=field('URL nguồn HTTPS','',()=>{}),second=field('URL nguồn thứ hai (tùy chọn)','',()=>{}),date=field('Ngày truy cập (JST)',new Date(Date.now()+9*3600000).toISOString().slice(0,10),()=>{},'date');
+ const image=field('URL ảnh CDN game (tùy chọn)','',()=>{});image.placeholder='https://…/assets_en/img/sp/assets/…';btn('Tra cứu ID / ảnh GBFAL',()=>open('https://mizagbf.github.io/GBFAL/'));el('label','Thuộc tính JSON (không bắt buộc)');const data=el('textarea');data.value='{}';
+ const status=el('p','');
+ btn('Kiểm tra và lưu bản ghi',()=>{try{
+ const payload=JSON.parse(data.value);if(!payload||typeof payload!=='object'||Array.isArray(payload))throw Error('JSON phải là object');
+ const urls=[...new Set([source.value.trim(),second.value.trim()].filter(Boolean))];if(image.value.trim()){const url=assetURL(image.value.trim(),kind.value);if(!url)throw Error('URL ảnh CDN hoặc loại ảnh không hợp lệ');payload.imageUrl=url;}if(Object.hasOwn(payload,'imageUrl')&&!assetURL(payload.imageUrl,kind.value))throw Error('URL ảnh không hợp lệ');
+ const record={id:id.value,kind:kind.value,en:en.value,ja:ja.value,vi:vi.value,sources:urls.map(url=>({url,date:date.value})),data:{...payload,review:'unverified',dateMeaning:'retrieved'}};
+ const next=mergeDB(loadDB(),validateDB({schema:1,records:[record]}));storeDatabase(next);render();
+ }catch(e){status.textContent=e.message;}});
+ el('small','Bản ghi nhập thủ công chưa được xác minh; nhiều URL không đồng nghĩa với kiểm chứng độc lập. ID đã tồn tại sẽ không bị ghi đè.');
+}
+function catalogAudit(db){
+ el('h3','Kiểm tra độ phủ dữ liệu');
+ for(const k of dbKinds){const rows=db.records.filter(r=>r.kind===k);const multi=rows.filter(r=>new Set(r.sources.map(s=>new URL(s.url).hostname)).size>1).length;el('p',k+': '+rows.length+' bản ghi · '+multi+' có nhiều hostname nguồn');}
+ el('small','Số lượng nguồn chỉ là chỉ báo độ phủ, không phải chứng nhận chính xác.');
+}
+
+function databaseUI(){
+ const assetSection=el('details');el('summary','Game Asset Catalog · ảnh game',assetSection);el('small','3 mẫu ID từ Wiki; đường dẫn ảnh CDN chưa kiểm tra trực tuyến. Thêm ảnh cho bản ghi mới bằng Data Workbench. Tên EN/JP phải khớp chính xác; trùng ảnh khác nhau sẽ không tự chọn.',assetSection);for(const r of assetSeed){const card=el('div',undefined,assetSection);card.className='asset-card';assetImage(card,r.kind,[r.en,r.ja],null,true);el('strong',r.en+' · '+r.ja,card);btn('Nguồn ID',()=>open(r.sources[0].url),card);}btn('GBF Asset Lookup',()=>open('https://mizagbf.github.io/GBFAL/'),assetSection);
+ collectionUI();
+ catalogEditor();
+ el('h3','Multi-Source Database');el('small','Nguồn tham khảo chưa được đồng bộ tự động. Dữ liệu nhập cần được kiểm chứng thủ công.');
+ const db=loadDB();el('p',db.records.length+' bản ghi · Schema 1');catalogAudit(db);
+ const links=row();for(const [name,url] of dbSources)btn(name,()=>open(url),links);
+ const type=el('select');for(const k of ['all',...dbKinds]){const o=el('option',k,type);o.value=k;}
+ const q=field('Tìm tên EN / JP / VI','',()=>show());const results=el('div');
+ function show(){results.replaceChildren();const hits=db.records.filter(r=>(type.value==='all'||r.kind===type.value)&&norm([r.en,r.ja,r.vi].join(' ')).includes(norm(q.value)));el('small',hits.length+' kết quả (hiển thị tối đa 100)',results);for(const r of hits.slice(0,100)){el('h4',r.en+' / '+r.ja,results);if(Object.hasOwn(assetKinds,r.kind))assetImage(results,r.kind,[r.en,r.ja],null,true);el('p',r.vi,results);el('small',r.data.review==='single-source'?'Một nguồn; chưa đối chiếu độc lập.':'Nguồn do người nhập khai báo; chưa xác minh độc lập.',results);for(const src of r.sources)btn(new URL(src.url).hostname+' · '+src.date,()=>open(src.url),results);}}
+ type.onchange=show;show();
+ const status=el('p','');const f=el('input');f.type='file';f.accept='.json,application/json';f.onchange=async()=>{try{const file=f.files[0];if(!file)return;if(file.size>5000000)throw Error('Tối đa 5 MB');const next=mergeDB(loadDB(),validateDB(JSON.parse(await file.text())));storeDatabase(next);render();}catch(e){status.textContent='Không nhập: '+e.message;}};
+ function downloadDB(data,name){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ btn('Xuất Database JSON',()=>downloadDB(loadDB(),'kenrori-database.json'));btn('Tải mẫu JSON trống',()=>downloadDB({schema:1,records:[]},'kenrori-database-template.json'));
+ el('small','Gói dữ liệu v3 trong Cài đặt đã bao gồm Database. Bản xuất riêng này dùng để bổ sung dữ liệu; chưa tự tối ưu build.');
+}
+
+
+function estimateDamage(atk,mod,normal,omega,ex,def){
+ const a=[atk,mod,normal,omega,ex,def];if(!a.every(Number.isFinite)||atk<0||mod<0||normal<0||omega<0||ex<0||def<=0)throw Error('Giá trị không hợp lệ');
+ const value=atk*mod*(1+normal/100)*(1+omega/100)*(1+ex/100)/def;if(!Number.isFinite(value)||value>Number.MAX_SAFE_INTEGER)throw Error('Kết quả vượt giới hạn tính toán');return value;
+}
+function damageLab(){
+ el('h3','Damage Lab · mô hình giản lược');
+ const inputs=[['ATK cơ sở',50000],['Hệ số đòn đánh',1],['Normal ATK %',0],['Omega ATK %',0],['EX ATK %',0],['Enemy DEF',10]].map(([l,v])=>field(l,v,()=>{},'number'));
+ const out=el('p','');btn('Tính sát thương',()=>{try{if(inputs.some(x=>!x.value.trim()))throw Error('Thiếu dữ liệu');out.textContent='Ước tính: '+Math.round(estimateDamage(...inputs.map(x=>Number(x.value)))).toLocaleString('vi-VN');}catch(e){out.textContent=e.message;}});
+ el('small','Không tính cap, aura riêng, critical, elemental advantage, supplemental, buff đặc biệt hoặc RNG. Không dùng để xếp hạng build thực tế.');btn('Damage Formula · Wiki',()=>open('https://gbf.wiki/Damage_Formula'));
+}
+function farmEstimate(target,current,yieldPerRun){if(![target,current,yieldPerRun].every(Number.isFinite)||target<0||current<0||yieldPerRun<=0)throw Error('Giá trị không hợp lệ');const n=Math.ceil(Math.max(0,target-current)/yieldPerRun);if(!Number.isSafeInteger(n))throw Error('Số lượt vượt giới hạn');return n;}
+let selectedFarmGoal=null;
+const jumpFarm=m=>{selectedFarmGoal=m;selectedFarmPlan='';tab='planner';render();};
+const progressionKey='kenrori.gbf.progression.v1';
+const progressionRoster=[['Eternals','十天衆',[['Uno','ウーノ'],['Tweyen','ソーン'],['Threo','サラーサ'],['Feower','カトル'],['Fif','フュンフ'],['Seox','シス'],['Seofon','シエテ'],['Eahta','オクトー'],['Niyon','ニオ'],['Tien','エッセル']]],['Evokers','十賢者',[['Maria Theresa','マリア・テレサ'],['Caim','カイム'],['Lobelia','ロベリア'],['Katzelia','カッツェリーラ'],['Haaselia','ハーゼリーラ'],['Fraux','フラウ'],['Alanaan','アラナン'],['Geisenborger','ガイゼンボーガ'],['Estarriola','エスタリオラ'],['Nier','ニーア']]]];
+const stagesFor=group=>group==='Eternals'?['Recruitment','5★','Transcendence 110','120','130','140','150']:['Recruitment','5★','Skill 4'];
+function cleanProgression(raw){
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('Progression không hợp lệ');const result={};
+ for(const [group,,roster] of progressionRoster)for(const [en] of roster){if(!Object.hasOwn(raw,en))continue;const r=raw[en];if(!r||typeof r!=='object'||Array.isArray(r))throw Error('Progression không hợp lệ');const entry={};for(const stage of stagesFor(group))if(Object.hasOwn(r,stage)){if(typeof r[stage]!=='boolean')throw Error('Mốc không hợp lệ');entry[stage]=r[stage];}if(Object.hasOwn(r,'note')){if(typeof r.note!=='string'||r.note.length>20000)throw Error('Ghi chú không hợp lệ');entry.note=r.note;}result[en]=entry;}
+ return result;
+}
+function progressionUI(){
+ el('h3','Character Progression');el('small','Theo dõi thủ công; các mốc dưới đây không phải danh sách điều kiện mở khóa đầy đủ.');
+ let data;try{data=cleanProgression(GM_getValue(progressionKey,{}));storageIssues.delete(progressionKey);}catch(error){storageIssues.set(progressionKey,error.message);hint('Dữ liệu nâng cấp đang lỗi: '+error.message,main,'error');btn('Khôi phục dữ liệu',()=>go('settings'));return;}
+ const filter=el('select');for(const group of progressionRoster){const o=el('option',group[0]+' · '+group[1],filter);o.value=group[0];}const area=el('div');
+ function draw(){area.replaceChildren();const group=progressionRoster.find(g=>g[0]===filter.value)||progressionRoster[0];const stages=stagesFor(group[0]);
+ const count=group[2].filter(([en])=>data[en]?.Recruitment===true).length;el('p',count+' / 10 đã tuyển',area);
+ for(const [en,ja] of group[2]){const card=el('details',undefined,area);card.className='entry';el('summary',en+' · '+ja,card);assetImage(card,'character',[en,ja],null,true);for(const stage of stages){const label=el('label',undefined,card);const check=el('input',undefined,label);check.type='checkbox';check.checked=data[en]?.[stage]===true;label.append(document.createTextNode(' '+stage));check.onchange=()=>{data[en]={...data[en],[stage]:check.checked};persistSection(progressionKey,data);area.firstChild.textContent=group[2].filter(([name])=>data[name]?.Recruitment===true).length+' / 10 đã tuyển';};}const note=el('textarea',undefined,card);note.maxLength=20000;note.placeholder='Nguyên liệu thiếu / mục tiêu tiếp theo';note.value=typeof data[en]?.note==='string'?data[en].note:'';note.oninput=()=>{data[en]={...data[en],note:note.value};persistSection(progressionKey,data);};btn('Wiki EN',()=>search(en,'gbf.wiki'),card);btn('Wiki JP',()=>search(ja,'gbf.gamewith.jp'),card);
+ const related=el('div',undefined,card);const goals=Array.isArray(s.materials)?s.materials:(s.materials=[]);function drawGoals(){related.replaceChildren();for(const m of goals.filter(m=>m.owner===en)){const b=el('div',undefined,related);b.className='progress-goal';el('strong',m.en,b);el('p',[m.jp,m.stage,m.current+'/'+m.target].filter(Boolean).join(' · '),b);const p=el('progress',undefined,b);p.max=m.target;p.value=m.current;btn('Lập kế hoạch farm',()=>jumpFarm(m),b);}}drawGoals();
+ const form=el('details',undefined,card);el('summary','Thêm mục tiêu nguyên liệu',form);const stage=el('select',undefined,form);stage.setAttribute('aria-label','Mốc nâng cấp');for(const v of stages)el('option',v,stage);stage.value=stages.find(v=>!data[en]?.[v])||stages[stages.length-1];const input=(label,type='text')=>{const l=el('label',label,form),x=el('input',undefined,l);x.type=type;return x;};const mat=input('Tên nguyên liệu EN'),jp=input('Tên JP (nếu biết)'),target=input('Số lượng cần','number'),have=input('Đang có','number');have.value='0';target.min='1';have.min='0';const status=el('small','',form);btn('Lưu mục tiêu',()=>{const n=Number(target.value),c=Number(have.value);if(!mat.value.trim()||!target.value.trim()||!have.value.trim()||!Number.isSafeInteger(n)||n<=0||n>1e12||!Number.isSafeInteger(c)||c<0||c>1e12){status.textContent='Kiểm tra tên và số lượng.';return;}if(goals.some(m=>m.owner===en&&m.stage===stage.value&&norm(m.en)===norm(mat.value.trim()))){status.textContent='Mục tiêu đã có; chỉnh trong Nguyên liệu.';return;}goals.push({id:KenroriDataV3.newId('mat'),en:mat.value.trim(),jp:jp.value.trim(),target:n,current:c,owner:en,stage:stage.value});save();drawGoals();form.open=false;mat.value=jp.value=target.value='';have.value='0';status.textContent='';},form);}
+
+ }filter.onchange=draw;draw();
+}
+
+const slotColors={Fire:'#ef7777',Water:'#60a5fa',Earth:'#d6a85c',Wind:'#5fc5a4',Light:'#f3d674',Dark:'#b99af1',Unknown:'#64748b'};
+function visualSlot(parent,label,glyph,details,getInfo){
+ const tile=btn('',()=>{const was=!details.hidden;for(const e of parent.querySelectorAll('.slot-editor'))e.hidden=true;for(const e of parent.querySelectorAll('.slot-tile'))e.setAttribute('aria-expanded','false');details.hidden=was;tile.setAttribute('aria-expanded',String(!was));if(!was){parent.append(details);details.scrollIntoView({block:'nearest'});}},parent);tile.className='slot-tile';tile.setAttribute('aria-expanded','false');tile.type='button';el('small',label,tile);el('span',glyph,tile).className='glyph';const icon=tile.querySelector('.glyph');const imageUpdate=assetImage(tile,glyph==='⚔'?'weapon':'character',[],icon);const name=el('strong','',tile),meta=el('small','',tile);const update=()=>{const info=getInfo();imageUpdate(info.en,info.jp);name.textContent=info.name||'Trống';meta.textContent=info.meta||'Chạm để sửa';tile.style.setProperty('--slot-color',slotColors[info.element]||slotColors.Unknown);};details.className='entry slot-editor';details.hidden=true;parent.append(details);for(const x of details.querySelectorAll('input,select')){x.addEventListener('input',update);x.addEventListener('change',update);}update();return update;
+}
+
+const bossCatalog={"schema":1,"checkedOn":"2026-12-12","timezone":"Asia/Tokyo","scope":"Bài học nhập môn V2 và các mốc chọn lọc của hai raid Impossible. Không phải toàn bộ bảng hành động; không mô phỏng thứ tự Omen hoặc tự nhận diện trạng thái game.","caveats":["checkedOn là ngày đọc nguồn, không phải ngày game hoặc nguồn cập nhật.","Tên chiêu có thể trùng giữa trigger HP, trigger turn và CT; phải đọc cả ngữ cảnh. Omen đang hiển thị trong game là thông tin để đối chiếu.","Checklist là tự xác nhận kế hoạch của người chơi; có một tag như Dispel hoặc Heal không chứng minh đủ cooldown, damage hay khả năng thắng.","Bảng HP chọn lọc không thể suy ra Omen kế tiếp chỉ bằng phần trăm HP. Beelzebub có trigger giữ lại và ưu tiên riêng; Belial có thứ tự ưu tiên CT/HP/turn.","Không chốt ngưỡng turn tự động cho King's Religion: cách diễn đạt đạt/vượt giới hạn giữa nguồn chưa đồng nhất. Chỉ nhắc đọc giới hạn lượt và trang nguồn.","Không dùng các đoạn nguồn nói về Chaos Returns: Dusk hoặc Fallen Paradise cho raid tương ứng. Hai bài này chỉ nói raid Impossible."],"sources":[{"id":"v2-wiki","title":"GBF Wiki — Battle System 2.0","url":"https://gbf.wiki/Battle_System_2.0","language":"en","readMode":"page"},{"id":"official-auto-guard","title":"Cygames — 7周年特別号: Auto Guard","url":"https://granbluefantasy.com/ja/news/p35260/","language":"ja","readMode":"search_excerpt; open returned only iframe"},{"id":"official-v2-update","title":"Cygames — 生放送特別号: V2 update","url":"https://granbluefantasy.com/ja/news/p31701/","language":"ja","readMode":"search_excerpt; open returned only iframe"},{"id":"bubs-wiki","title":"GBF Wiki — Beelzebub (Raid)","url":"https://gbf.wiki/Beelzebub_(Raid)","language":"en","readMode":"page"},{"id":"bubs-gamewith","title":"GameWith — ベルゼバブHL攻略・行動表","url":"https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/201270","language":"ja","readMode":"page"},{"id":"bubs-kamigame","title":"Kamigame — ベルゼバブHL攻略","url":"https://kamigame.jp/グラブル/クエスト/マルチバトル/バース・オブ・ニューキング.html","language":"ja","readMode":"page+search_excerpt"},{"id":"belial-wiki","title":"GBF Wiki — Belial (Raid)","url":"https://gbf.wiki/Belial_(Raid)","language":"en","readMode":"page"},{"id":"belial-gamewith","title":"GameWith — ベリアルHL攻略・行動表","url":"https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/279265","language":"ja","readMode":"page"},{"id":"belial-kamigame","title":"Kamigame — ベリアルHL攻略","url":"https://kamigame.jp/グラブル/クエスト/マルチバトル/狡知の堕天司.html","language":"ja","readMode":"page+search_excerpt"}],"lessons":[{"id":"v2-basics","en":"Battle System 2.0","ja":"バトルシステムVer.2","scope":"Nhập môn; áp dụng cho trận có biểu tượng V2.","summary":"Đọc Omen, phân biệt hủy chiêu với trì hoãn, chuẩn bị Guard và Fated Chain.","mechanics":[{"id":"v2-omen","en":"Omen","ja":"予兆","trigger":"Omen xuất hiện","hp":[],"cancel":"Theo điều kiện ghi trên Omen","action":"Đọc mục tiêu và điều kiện trước Attack. Số hit/damage còn thiếu thuộc đội của bạn; damage của người khác không cộng trực tiếp.","sourceIds":["v2-wiki"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"v2-guard","en":"Guard","ja":"ガード","trigger":"Cần phòng thủ","hp":[],"cancel":"Guard không phải hủy Omen","action":"Nhân vật Guard không đánh thường hoặc Ougi; auto-skill vẫn có thể xảy ra. Giữ nút Guard để bật cho các thành viên đủ điều kiện.","sourceIds":["v2-wiki","official-v2-update"],"detailLabel":"Cơ chế cần biết"},{"id":"v2-fc","en":"Fated Chain","ja":"フェイタルチェイン","trigger":"Thanh FC đạt 100%","hp":[],"cancel":"Kích hoạt FC khi Omen yêu cầu","action":"FC có nút kích hoạt riêng. Full Chain/Chain Burst không tự đồng nghĩa đã dùng Fated Chain.","sourceIds":["v2-wiki","official-v2-update"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"v2-delay","en":"Delay / Cancel","ja":"スロウ / 予兆解除","trigger":"Omen do CT đầy","hp":[],"cancel":"Delay thường chỉ trì hoãn","action":"Giảm CT có thể làm Omen biến mất, nhưng thường không được tính là hủy Omen nếu Delay không phải điều kiện hủy.","sourceIds":["v2-wiki"],"detailLabel":"Cơ chế cần biết"},{"id":"v2-auto-guard","en":"Auto Guard","ja":"オートガード","trigger":"Auto hoạt động","hp":[],"cancel":"Không bảo vệ mọi loại chiêu","action":"Auto Guard nhắm vào thành viên bị Omen chọn; chiêu mà Guard không có tác dụng có ngoại lệ.","sourceIds":["official-auto-guard"],"detailLabel":"Cơ chế cần biết"}],"preparation":[{"id":"read-omen","label":"Biết tìm điều kiện hủy trên Omen","hint":"Tự kiểm tra trực tiếp trong một trận V2.","kind":"manual"},{"id":"guard-control","label":"Đã thử Guard từng người/cả đội","hint":"Xem ai vẫn có auto-skill.","kind":"manual"},{"id":"fc-control","label":"Biết vị trí thanh và nút FC","hint":"Không nhầm với Chain Burst.","kind":"manual"}],"quiz":[{"id":"v2-q-fc","question":"Omen yêu cầu Fated Chain. Bạn kiểm tra gì?","options":["Thanh và nút FC","Chỉ số Chain Burst","Chỉ HP của boss"],"answer":0,"explanation":"FC là cơ chế riêng.","mechanicId":"v2-fc","sourceIds":["official-v2-update"]},{"id":"v2-q-delay","question":"Delay làm Omen do CT đầy biến mất. Có luôn tính là hủy Omen?","options":["Luôn có","Không; cần xem điều kiện hủy","Chỉ cần người khác đánh"],"answer":1,"explanation":"Trì hoãn và hủy là hai kết quả khác nhau.","mechanicId":"v2-delay","sourceIds":["v2-wiki"]},{"id":"v2-q-auto","question":"Bật Auto Guard có nghĩa mọi chiêu đều an toàn?","options":["Có","Không; vẫn phải đọc cơ chế","Chỉ cần đủ FC"],"answer":1,"explanation":"Auto Guard có ngoại lệ.","mechanicId":"v2-auto-guard","sourceIds":["official-auto-guard"]}]},{"id":"beelzebub-impossible","en":"Beelzebub (Impossible)","ja":"ベルゼバブHL","scope":"Raid 6 người, Lv250 — Long Live the King. Mốc chọn lọc; không áp dụng cho solo unlock Chaos Returns: Dusk.","summary":"Giữ phương án hủy Omen, dành FC cho Karma và xử lý riêng vùng 50%.","mechanics":[{"id":"bubs-opening","en":"Chaoscaliber","ja":"ケイオスキャリバー","trigger":"Omen mở đầu; CT khi OD trên 75%","hp":[100],"cancel":"30 lần gây sát thương","action":"Chuẩn bị đủ hit hoặc phương án chịu chiêu. Bản CT sau 50% yêu cầu 36 hit; không áp ngưỡng mở đầu cho mọi pha.","sourceIds":["bubs-wiki"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"bubs-karma","en":"Karma","ja":"カルマ","trigger":"75% và 60% HP","hp":[75,60],"cancel":"Fated Chain","action":"Dành FC cho Omen đang hiện; kiểm tra lại thanh trước mốc tiếp theo.","sourceIds":["bubs-wiki","bubs-gamewith"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"bubs-field","en":"Langelaan Field","ja":"ランジュラン・フィールド","trigger":"50% HP","hp":[50],"cancel":"5.000.000 damage hoặc hết 4 lượt","action":"Field phản damage, phạt skill gây damage/debuff. Kiểm tra buff boss, auto-skill và kế hoạch Guard trước khi hành động; Dispel không xóa chính Field.","sourceIds":["bubs-wiki","bubs-kamigame"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"bubs-spear","en":"Black Spear","ja":"黒き槍","trigger":"30% và 15% HP","hp":[30,15],"cancel":"Gây thành công 6 debuff","action":"Đếm hiệu ứng áp dụng thành công, không chỉ số lần bấm skill.","sourceIds":["bubs-gamewith"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"bubs-legion","en":"Chaos Legion","ja":"ケイオス・レギオン","trigger":"25% và 10% HP","hp":[25,10],"cancel":"20.000.000 damage","action":"Giữ tài nguyên cho ngưỡng damage; đối chiếu Trance trước khi chọn nhận chiêu.","sourceIds":["bubs-gamewith"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"bubs-trance","en":"Trance","ja":"トランス","trigger":"Suốt trận","hp":[],"cancel":"Hủy Omen để giảm Trance","action":"Special attack tăng 1 cấp; hủy Omen giảm 2. Theo dõi riêng giới hạn lượt của King's Religion trong nguồn.","sourceIds":["bubs-wiki"],"detailLabel":"Cơ chế cần biết"}],"preparation":[{"id":"hits","label":"Có kế hoạch đủ hit cho Chaoscaliber","hint":"Ghi skill, số hit thực đo và cooldown.","kind":"manual"},{"id":"fc","label":"Có lịch FC cho Karma","hint":"Tự thử tích và giữ thanh.","kind":"manual","tags":["Fated Chain"]},{"id":"field","label":"Có cách qua Field 50%","hint":"Xem auto-skill, buff boss, Guard và nguồn chi tiết.","kind":"manual","tags":["Dispel"]},{"id":"debuff6","label":"Có cách đáp ứng Black Spear","hint":"Ghi nguồn debuff và lượt sẵn sàng.","kind":"manual"},{"id":"burst","label":"Đã đo damage cho Chaos Legion","hint":"Damage Lab giản lược không xác nhận điều này.","kind":"manual"}],"quiz":[{"id":"bubs-q-karma","question":"Karma ở 75% yêu cầu gì?","options":["Dispel","Fated Chain","Chỉ Guard"],"answer":1,"explanation":"Xem lại thẻ Karma.","mechanicId":"bubs-karma","sourceIds":["bubs-gamewith"]},{"id":"bubs-q-field","question":"Field 50% đang hoạt động. Nên kiểm tra gì trước?","options":["Skill tự động và phản damage","Chỉ tên class","Số bookmark đã lưu"],"answer":0,"explanation":"Guard không đảm bảo ngừng mọi nguồn damage.","mechanicId":"bubs-field","sourceIds":["bubs-kamigame","v2-wiki"]},{"id":"bubs-q-spear","question":"Black Spear cần 6 debuff. Bấm 6 skill đã chắc đủ chưa?","options":["Đã chắc đủ","Chưa, cần debuff áp dụng thành công","Chỉ cần FC"],"answer":1,"explanation":"Theo dõi bộ đếm hủy trong game.","mechanicId":"bubs-spear","sourceIds":["bubs-gamewith"]}]},{"id":"belial-impossible","en":"Belial (Impossible)","ja":"ベリアルHL","scope":"Raid 6 người, Lv250 — The Fallen Angel of Cunning. Mốc chọn lọc; không áp dụng cho solo unlock Fallen Paradise.","summary":"Phân biệt trigger với CT; chuẩn bị Dispel, kiểm soát CT, FC và lượt kết thúc.","mechanics":[{"id":"belial-join","en":"Lemegeton — Join","ja":"レメゲトン（開幕）","trigger":"Vào trận","hp":[100],"cancel":"19.999 plain damage lên cả đội","action":"Kiểm tra HP thực tế trước khi vào; mức HP sống qua mở đầu chưa chứng minh chịu được phần sau.","sourceIds":["belial-wiki"],"detailLabel":"Cơ chế cần biết"},{"id":"belial-65","en":"Asmodeus — HP trigger","ja":"アスモデウス（HP65%）","trigger":"65% HP","hp":[65],"cancel":"Dùng hiệu ứng gỡ buff (Dispel)","action":"Dành Dispel cho đúng Omen này. Không dùng quy tắc đó cho Asmodeus do CT đầy.","sourceIds":["belial-wiki"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"belial-50","en":"Anagenesis — HP trigger","ja":"アナゲンネーシス（HP50%）","trigger":"50% HP","hp":[50],"cancel":"Dark damage + 10.000 plain damage × Dark Motives","action":"Giảm Dark Motives bằng hủy Omen trước đó; kiểm tra HP cho cả hai phần damage.","sourceIds":["belial-gamewith"],"detailLabel":"Cơ chế cần biết"},{"id":"belial-absorb","en":"Deceitful Fallacy","ja":"虚偽の詐術","trigger":"50% HP — buff hấp thụ thuộc tính","hp":[50],"cancel":"15.000.000 damage một thuộc tính trong một lượt","action":"Xem thuộc tính đang bị hấp thụ. Người có thuộc tính phù hợp xử lý; đừng đánh máy móc qua buff.","sourceIds":["belial-kamigame"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"belial-ct","en":"Anagenesis — Full CT","ja":"アナゲンネーシス（CTMAX）","trigger":"CT đầy sau khi chuyển pha 50%","hp":[],"range":{"min":0,"max":50},"cancel":"KO cả tuyến trước và sau","action":"Giữ kế hoạch kiểm soát CT. Khi không còn cách xử lý, dừng tiến lượt; Guard không biến chiêu này thành an toàn.","sourceIds":["belial-wiki","belial-kamigame"],"detailLabel":"Cơ chế cần biết","severity":"danger"},{"id":"belial-goetia","en":"Goetia","ja":"ゴエティア","trigger":"30% HP; hoặc turn 3,9,15…","hp":[30],"turn":{"first":3,"every":6},"cancel":"Trước pha 50%: 15.000.000 damage. Sau pha 50%/mốc 30%: FC.","action":"Cùng tên chiêu nhưng điều kiện thay đổi theo pha.","sourceIds":["belial-gamewith"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"belial-turn-lemegeton","en":"Lemegeton — Turn trigger","ja":"レメゲトン（ターン数）","trigger":"Turn 6,12,18…","hp":[],"turn":{"first":6,"every":6},"cancel":"Trước pha 50%: 35 hit. Sau pha 50%: Dispel.","action":"Đọc điều kiện Omen thực tế; CT hoặc trigger ưu tiên có thể thay thế lịch này.","sourceIds":["belial-gamewith"],"detailLabel":"Điều kiện / cách xử lý"},{"id":"belial-5","en":"Lemegeton — HP trigger","ja":"レメゲトン（HP5%）","trigger":"5% HP","hp":[5],"cancel":"Qua trigger để bỏ chặn HP ở 5%","action":"Chuẩn bị lượt kết thúc trước khi qua. Sau trigger, CT đầy và không giảm; đừng dựa vào chuỗi Delay thông thường.","sourceIds":["belial-kamigame","belial-wiki"],"detailLabel":"Cơ chế cần biết"}],"preparation":[{"id":"hp","label":"Đã kiểm tra HP để vào trận","hint":"Xem riêng thẻ Join.","kind":"manual"},{"id":"dispel","label":"Có Dispel đúng lượt","hint":"Tên tag chưa chứng minh cooldown phù hợp.","kind":"manual","advisorTag":"Dispel","tags":["Dispel"]},{"id":"delay","label":"Có kế hoạch kiểm soát CT sau 50%","hint":"Ghi rõ loại Delay, hiệu ứng phụ và khi nào phải dừng.","kind":"manual","tags":["Delay"]},{"id":"fc","label":"Đã lên lịch FC","hint":"Giữ cho Omen yêu cầu.","kind":"manual","tags":["Fated Chain"]},{"id":"burst","label":"Đã chuẩn bị lượt kết thúc","hint":"Tự đo damage và xác định tài nguyên còn lại.","kind":"manual"}],"quiz":[{"id":"belial-q-65","question":"Asmodeus ở mốc 65% hủy bằng gì?","options":["Dispel","35 hit","Chỉ hồi HP"],"answer":0,"explanation":"Áp dụng cho trigger HP65%.","mechanicId":"belial-65","sourceIds":["belial-gamewith"]},{"id":"belial-q-ct","question":"Sau pha 50%, Anagenesis do CT đầy có nên chỉ Guard?","options":["Có","Không; cần ngăn chiêu hoặc dừng tiến lượt","Chỉ cần đổi thứ tự nhân vật"],"answer":1,"explanation":"Đừng nhầm với Anagenesis ở trigger HP50%.","mechanicId":"belial-ct","sourceIds":["belial-kamigame"]},{"id":"belial-q-turn","question":"Cùng tên Goetia có luôn cùng điều kiện hủy?","options":["Có","Không, phải xem pha/Omen","Chỉ nhìn level boss"],"answer":1,"explanation":"Dùng thẻ đúng ngữ cảnh.","mechanicId":"belial-goetia","sourceIds":["belial-gamewith"]}]}]};
+// Kenrori 3.0: source-backed lessons, explicit checks, persistent preparation.
+const academyKey = 'kenrori.gbf.academy.v1';
+const rollbackKey = 'kenrori.gbf.restore-point.v3';
+let academy = {selectedGuide:'v2-basics',selectedTeamId:'',completedLessons:[],answers:{},reviewed:{}};
+try { academy = KenroriDataV3.cleanAcademyState(GM_getValue(academyKey, academy)); }
+catch (error) { storageIssues.set(academyKey, error.message); }
+let academyPane = 'learn', focusedMechanic = '', selectedFarmPlan = '';
+let editorTeamId = '', editorGridId = '';
+const groupLastTab = new Map();
+const guideById = id => bossCatalog.lessons.find(g => g.id === id);
+const currentGuide = () => guideById(academy.selectedGuide) || bossCatalog.lessons[0];
+const currentTeam = () => (s.teams || []).find(t => t.id === academy.selectedTeamId);
+const linkedGrid = team => (s.grids || []).find(g => team?.gridId && g.id === team.gridId);
+
+function announce(message, error = false) {
+  let node = $('#notice');
+  if (!node) { node = document.createElement('div'); node.id = 'notice'; node.setAttribute('role','status'); node.setAttribute('aria-live','polite'); root.append(node); }
+  node.textContent = message; node.hidden = false; node.classList.toggle('error', error);
+  clearTimeout(announce.timer); announce.timer = setTimeout(() => { node.hidden = true; }, 5500);
+}
+function persistSection(storageKey, value) {
+  if (storageIssues.has(storageKey)) { announce('Dữ liệu này đang có lỗi. Vào Cài đặt để xuất bản gốc hoặc nhập bản sao lưu.', true); return false; }
+  try {
+    const valid=storageKey===progressionKey?cleanProgression(value):storageKey===academyKey?KenroriDataV3.cleanAcademyState(value):value;
+    GM_setValue(storageKey, valid); return true;
+  }
+  catch (error) { announce('Chưa lưu được: '+error.message, true); return false; }
+}
+function saveAcademy() { return persistSection(academyKey, academy); }
+function go(destination) { document.dispatchEvent(new CustomEvent('kenrori:unified:close')); tab = destination; render(); main.scrollTop = 0; }
+function goAcademy(guideId, teamId, pane = 'prepare') {
+  if (guideById(guideId)) academy.selectedGuide = guideId;
+  if (teamId !== undefined) academy.selectedTeamId = teamId;
+  academyPane = pane; saveAcademy(); go('academy');
+}
+/* 3.1.1: stage Team/Grid edits before touching live state or storage.
+ * A failed save keeps the current editor and its source arrays intact.
+ */
+function commitProfile311(candidate, changedTeamIds = [], deletedTeamId = '') {
+  if(storageIssues.has(key) || storageIssues.has(academyKey)){
+    announce('Dữ liệu cần khôi phục. Vào Cài đặt & dữ liệu trước khi lưu hồ sơ.',true);
+    return false;
+  }
+  const attempted=[],before=new Map();
+  try{
+    const ids=new Set(changedTeamIds.filter(id=>typeof id==='string' && id));
+    const nextAcademy=JSON.parse(JSON.stringify(academy));
+    for(const checked of Object.values(nextAcademy.reviewed || {}))for(const id of ids)delete checked[id];
+    if(deletedTeamId && nextAcademy.selectedTeamId===deletedTeamId)nextAcademy.selectedTeamId='';
+    const staged={...candidate,preparationTasks:(candidate.preparationTasks || []).map(task=>ids.has(task.teamId)?{...task,done:false}:task)};
+    const next=KenroriDataV3.normalizeAssistant(staged,{legacy:false,date:day()});
+    const checkedAcademy=KenroriDataV3.cleanAcademyState(nextAcademy);
+    const writes=[[key,next]];
+    if(JSON.stringify(checkedAcademy)!==JSON.stringify(academy))writes.push([academyKey,checkedAcademy]);
+    for(const [storageKey] of writes)before.set(storageKey,GM_getValue(storageKey,null));
+    for(const [storageKey,value] of writes){attempted.push(storageKey);GM_setValue(storageKey,value);}
+    // Do not replace live objects until every required write succeeded.
+    s=next;academy=checkedAcademy;
+    return true;
+  }catch(error){
+    let rollbackFailed=false;
+    for(const storageKey of attempted.reverse()){
+      let unchanged=false;
+      try{unchanged=JSON.stringify(GM_getValue(storageKey,null))===JSON.stringify(before.get(storageKey));}catch{}
+      if(!unchanged){
+        try{GM_setValue(storageKey,before.get(storageKey));}
+        catch{rollbackFailed=true;storageIssues.set(storageKey,'Lần lưu hồ sơ chưa hoàn tác đủ. Xuất dữ liệu nguyên bản và khôi phục trước khi lưu tiếp.');}
+      }
+    }
+    announce(rollbackFailed
+      ? 'Chưa lưu xong và chưa hoàn tác đủ. Bản nháp còn trên màn hình; vào Cài đặt & dữ liệu để khôi phục.'
+      : 'Chưa lưu: '+String(error?.message || error)+'. Bản nháp được giữ để bạn sửa hoặc thử lại.',true);
+    return false;
+  }
+}
+
+function invalidateReviews(teamId) {
+  if (!teamId) return;
+  for (const checked of Object.values(academy.reviewed)) delete checked[teamId];
+  // A changed team/grid requires a fresh check; old completed tasks remain history.
+  for (const task of s.preparationTasks || []) if (task.teamId === teamId) task.done = false;
+  saveAcademy();
+}
+function choice(label, options, value, parent = main) {
+  const l = el('label', label, parent), select = el('select', undefined, l);
+  for (const item of options) { const [key, text] = Array.isArray(item) ? item : [item,item]; const o = el('option', text, select); o.value = key; }
+  select.value = value; return select;
+}
+function textInput(label, value = '', type = 'text', parent = main) {
+  const l = el('label', label, parent), input = el('input', undefined, l); input.type = type; input.value = value; return input;
+}
+function disclosure(title, parent = main, isOpen = false) {
+  const d = el('details', undefined, parent); d.className = 'entry'; d.open = isOpen; el('summary', title, d); return d;
+}
+function primary(text, fn, parent = main) { const b = btn(text, fn, parent); b.classList.add('primary'); return b; }
+function hint(text, parent = main, kind = '') { const p = el('p', text, parent); p.className = 'hint '+kind; return p; }
+function sourceLinks(ids, parent) {
+  const wrap = el('div', undefined, parent); wrap.className = 'source-links';
+  for (const id of [...new Set(ids)]) {
+    const src = bossCatalog.sources.find(x => x.id === id); if (!src) continue;
+    const a = el('a', src.title, wrap); a.href = src.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+  }
+}
+function teamChecks(team) {
+  if (!team) return [];
+  const g = linkedGrid(team), front = (team.characters || []).slice(0,3), filled = c => !!(c.en || c.jp);
+  const result = [
+    {label:'Class',ok:!!team.cls,detail:team.cls || 'Chưa nhập Class'},
+    {label:'Main Summon',ok:!!team.summon,detail:team.summon || 'Chưa nhập'},
+    {label:'Support Summon',ok:!!team.support,detail:team.support || 'Chưa nhập'},
+    {label:'Frontline',ok:front.filter(filled).length === 3,detail:front.filter(filled).length+'/3 nhân vật, không tính MC'},
+    {label:'Weapon Grid',ok:!!g,detail:g ? g.name : (team.gridId ? 'Grid liên kết đã bị xóa' : 'Chưa chọn một Grid rõ ràng')}
+  ];
+  if (g) {
+    result.push({label:'Main Hand',ok:!!(g.weapons[0]?.en || g.weapons[0]?.jp),detail:g.weapons[0]?.en || g.weapons[0]?.jp || 'Ô Main Hand trống'});
+    const count = g.weapons.filter(filled).length;
+    result.push({label:'Số ô vũ khí',ok:count === g.weapons.length,detail:count+'/'+g.weapons.length+' ô có tên'});
+    result.push({label:'Nguyên tố Grid',ok:g.element === team.element,detail:g.element+' / đội '+team.element});
+  }
+  const unusual = front.filter(filled).filter(c => c.element === 'Unknown' || c.element !== team.element);
+  if (unusual.length) result.push({label:'Nguyên tố nhân vật',ok:false,detail:'Cần kiểm tra: '+unusual.map(c=>c.en||c.jp).join(', ')});
+  return result;
+}
+function renderTeamChecks(team, parent) {
+  const checks = teamChecks(team), list = el('ul',undefined,parent); list.className = 'check-list';
+  for (const c of checks) { const li = el('li',undefined,list); li.className=c.ok?'check-ok':'check-needed'; el('strong',(c.ok?'Đã nhập · ':'Cần xem · ')+c.label,li); el('span',c.detail,li); }
+  return checks;
+}
+function addPreparation(guide, team) {
+  const teamId = team?.id || '', reviewId = teamId || '_general', reviewed = academy.reviewed[guide.id]?.[reviewId] || {};
+  let count = 0;
+  for (const c of guide.preparation.filter(c=>!reviewed[c.id])) {
+    const existing = s.preparationTasks.find(t=>t.guideId===guide.id && t.teamId===teamId && t.checkId===c.id);
+    if (existing) continue;
+    s.preparationTasks.push({id:KenroriDataV3.newId('prep'),guideId:guide.id,teamId,checkId:c.id,title:c.label,note:c.hint,done:false}); count++;
+  }
+  if (save()) announce(count ? 'Đã lưu '+count+' việc vào Kế hoạch farm & chuẩn bị.' : 'Các việc này đã có trong kế hoạch.');
+}
+
+function overviewUI() {
+  const hero = el('section'); hero.className='hero';
+  el('small','BẢN 3.0 · CÙNG MỘT TRỢ LÝ TRÊN PC & ĐIỆN THOẠI',hero);
+  el('h2','Tiếp tục hành trình',hero);
+  const guide=currentGuide(), team=currentTeam();
+  el('p',guide.en+' · '+guide.ja,hero);
+  el('small',team ? 'Đội đang chuẩn bị: '+team.name : 'Chọn bài học và đội hình để biết việc cần chuẩn bị tiếp.',hero);
+  primary('Mở Boss Academy',()=>go('academy'),hero);
+  const summary=el('div'); summary.className='summary v3-summary';
+  for(const [label,value] of [['Team',(s.teams||[]).length],['Weapon Grid',(s.grids||[]).length],['Việc còn lại',(s.preparationTasks||[]).filter(t=>!t.done).length]]){const tile=el('div',undefined,summary);el('strong',String(value),tile);el('small',label,tile);}
+  const quick=el('section');quick.className='entry';el('h3','Điều khiển farm',quick);
+  const task=choice('Bạn muốn mở gì?', [['farm','Quest / Host Raid / Sandbox / Unite and Fight'],['battle','Battle Macro & kế hoạch theo turn'],['finder','Raid Finder']],context()==='Raid'?'finder':'farm',quick);
+  primary('Mở điều khiển',()=>settings(task.value),quick);
+  const pending=(s.preparationTasks||[]).filter(t=>!t.done);
+  if(pending.length){const next=el('section');next.className='entry';el('h3','Việc chuẩn bị tiếp theo',next);for(const t of pending.slice(0,3))el('p','• '+t.title,next);btn('Xem kế hoạch',()=>go('planner'),next);}
+  const more=disclosure('Hằng ngày & công cụ khác');
+  el('p','Checklist hôm nay: '+s.done.length+'/'+s.tasks.length,more);
+  btn('Checklist',()=>go('home'),more);btn('Spark',()=>go('gacha'),more);btn('Sao lưu / chuyển thiết bị',()=>go('settings'),more);
+  hint('Số liệu trên là hồ sơ bạn lưu. Hướng dẫn boss có nguồn; chưa tự đọc đội hình hoặc Omen từ game.');
+}
+
+function academyUI() {
+  el('h3','Boss Academy');
+  const pick=choice('Bài học / boss',bossCatalog.lessons.map(g=>[g.id,g.en+' / '+g.ja]),currentGuide().id);
+  pick.onchange=()=>{academy.selectedGuide=pick.value;focusedMechanic='';saveAcademy();render();};
+  const g=currentGuide();
+  el('p',g.summary).className='lead';
+  hint(g.scope);
+  const steps=el('div');steps.className='step-nav';
+  for(const [id,label] of [['learn','1 · Cơ chế'],['prepare','2 · Chuẩn bị'],['practice','3 · Luyện tập']]){const b=btn(label,()=>{academyPane=id;render();},steps);b.setAttribute('aria-pressed',String(academyPane===id));b.classList.toggle('active',academyPane===id);}
+  if(academyPane==='learn') {
+    const searchInput=textInput('Tìm chiêu, mốc HP hoặc turn',focusedMechanic);
+    searchInput.placeholder='Ví dụ: 50, Karma, CT, レメゲトン';
+    const result=el('div');
+    function show(){
+      result.replaceChildren();const q=norm(searchInput.value.trim());
+      const matches=g.mechanics.filter(m=>!q||m.id===q||norm([m.en,m.ja,m.trigger,m.cancel].join(' ')).includes(q));
+      el('small',matches.length+' thẻ · tra cứu thủ công, không dự đoán Omen tiếp theo',result);
+      for(const m of matches){
+        const d=disclosure(m.trigger+' · '+m.en,result,!!q||matches.length===1);d.classList.add('mechanic-card');d.dataset.mechanicId=m.id;
+        if(m.severity==='danger')d.classList.add('danger-card');
+        el('small',m.ja,d);el('h4',m.detailLabel,d);el('p',m.cancel,d).className='mechanic-key';el('p',m.action,d);sourceLinks(m.sourceIds,d);
+      }
+      if(!matches.length)hint('Chưa có thẻ phù hợp trong bộ hướng dẫn này. Dùng liên kết nguồn đầy đủ bên dưới.',result);
+    }
+    searchInput.oninput=show;show();focusedMechanic='';
+    const done=el('label');done.className='check-row';const cb=el('input',undefined,done);cb.type='checkbox';cb.checked=academy.completedLessons.includes(g.id);done.append(document.createTextNode(' Đã đọc các điểm trong bài này'));
+    cb.onchange=()=>{academy.completedLessons=academy.completedLessons.filter(id=>id!==g.id);if(cb.checked)academy.completedLessons.push(g.id);saveAcademy();};
+    primary('Kiểm tra phần cần chuẩn bị',()=>{academyPane='prepare';render();});
+  } else if(academyPane==='prepare') {
+    const pickTeam=choice('Hồ sơ đội hình',[['','Chưa chọn đội'],...s.teams.map(t=>[t.id,t.name+' · '+t.element])],academy.selectedTeamId);
+    if(!s.teams.some(t=>t.id===academy.selectedTeamId))pickTeam.value='';
+    pickTeam.onchange=()=>{academy.selectedTeamId=pickTeam.value;saveAcademy();render();};
+    const team=currentTeam();
+    if(team){const d=disclosure('Thông tin đã nhập trong đội');renderTeamChecks(team,d);btn('Sửa Team',()=>{editorTeamId=team.id;go('team');},d);}
+    else hint('Bạn có thể học trước. Chọn một Team để lưu checklist riêng cho đội đó.');
+    const reviewId=team?.id||'_general',checked=academy.reviewed[g.id]?.[reviewId]||{};
+    const count=el('p',Object.values(checked).filter(Boolean).length+'/'+g.preparation.length+' mục tự xác nhận');count.className='status-line';
+    for(const c of g.preparation){
+      const label=el('label');label.className='check-card';const input=el('input',undefined,label);input.type='checkbox';input.checked=!!checked[c.id];
+      const body=el('span',undefined,label);el('strong',c.label,body);el('small',c.hint,body);
+      if(team&&(c.tags||[]).some(tag=>(team.advisorTags||[]).some(v=>assetName(v)===assetName(tag))))el('small','Hồ sơ có nhãn liên quan; vẫn cần xác nhận thời điểm và hiệu quả.',body).className='tag-hint';
+      input.onchange=()=>{
+        academy.reviewed[g.id]??={};academy.reviewed[g.id][reviewId]??={};academy.reviewed[g.id][reviewId][c.id]=input.checked;
+        if(saveAcademy()){for(const task of s.preparationTasks)if(task.guideId===g.id&&task.teamId===(team?.id||'')&&task.checkId===c.id)task.done=input.checked;save();}
+        const n=g.preparation.filter(item=>academy.reviewed[g.id][reviewId][item.id]).length;count.textContent=n+'/'+g.preparation.length+' mục tự xác nhận';
+      };
+    }
+    hint('Checklist ghi lại phần bạn đã kiểm tra. Không đánh giá xác suất thắng, cooldown hay sát thương thực tế. Sửa Team hoặc Grid liên kết sẽ yêu cầu kiểm tra lại.');
+    primary('Lưu các việc chưa chuẩn bị',()=>addPreparation(g,team));
+    btn('Luyện tình huống',()=>{academyPane='practice';render();});
+  } else {
+    const total=g.quiz.length;
+    const score=el('p',g.quiz.filter(q=>academy.answers[q.id]?.choice===q.answer).length+'/'+total+' câu có đáp án đúng đã lưu');score.className='status-line';
+    for(const [i,q] of g.quiz.entries()){
+      const card=el('fieldset');card.className='quiz-card';el('legend',(i+1)+'. '+q.question,card);
+      const prior=academy.answers[q.id],radios=[];
+      for(const [index,label]of q.options.entries()){const l=el('label',undefined,card);l.className='check-row';const r=el('input',undefined,l);r.type='radio';r.name='quiz-'+q.id;r.value=index;r.checked=prior?.choice===index;l.append(document.createTextNode(' '+label));radios.push(r);}
+      const feedback=el('p','',card);feedback.setAttribute('role','status');
+      const answer=()=>{const current=academy.answers[q.id];feedback.textContent=current?(current.choice===q.answer?'Đúng. ':'Chưa đúng. ')+q.explanation:'';feedback.className=current?.choice===q.answer?'feedback-ok':'feedback-review';};
+      answer();
+      btn('Kiểm tra đáp án',()=>{const picked=radios.findIndex(r=>r.checked);if(picked<0){feedback.textContent='Chọn một đáp án trước.';return;}academy.answers[q.id]={choice:picked,correct:picked===q.answer};saveAcademy();answer();score.textContent=g.quiz.filter(item=>academy.answers[item.id]?.choice===item.answer).length+'/'+total+' câu có đáp án đúng đã lưu';},card);
+      btn('Xem cơ chế liên quan',()=>{academyPane='learn';focusedMechanic=q.mechanicId;render();},card);
+    }
+  }
+  const sources=disclosure('Nguồn & phạm vi của bài');
+  el('p','Đối chiếu: '+bossCatalog.checkedOn+' (JST). Đây là ngày đọc nguồn, không phải ngày game cập nhật.',sources);
+  el('p','Chỉ các mốc đã chọn lọc. Thứ tự Omen còn phụ thuộc trạng thái trận; đối chiếu Omen hiện trong game.',sources);
+  sourceLinks(g.mechanics.flatMap(m=>m.sourceIds),sources);
+}
+
+function shortageRows(grid) {
+  if(!grid)return[];
+  const groups=new Map();
+  const inventory=s.inventory.map((item,index)=>({item,index})).filter(({item})=>/weapon|vũ khí|武器/i.test(item.kind));
+  for(const w of grid.weapons){
+    if(!w.en&&!w.jp)continue;
+    const names=new Set([w.en,w.jp].map(assetName).filter(Boolean));
+    const matches=inventory.filter(({item})=>[item.en,item.jp].map(assetName).some(v=>names.has(v)));
+    const known=matches.length===1,stock=known?matches[0].item:null;
+    // Count EN-only and JP-only slots against the same unique inventory row.
+    const k=known?'inventory:'+matches[0].index:'unresolved:'+JSON.stringify([...names].sort());
+    const item=groups.get(k)||{en:w.en||stock?.en||'',jp:w.jp||stock?.jp||'',need:0,known,have:known?stock.qty:null};
+    item.need++;groups.set(k,item);
+  }
+  return [...groups.values()];
+}
+function optimizerUI() {
+  el('h3','Kiểm tra build');
+  hint('Đọc hồ sơ Team, Grid và kho bạn nhập; mỗi thiếu sót có bước xử lý cụ thể. Chưa chấm sức mạnh hoặc chọn đội tối ưu.');
+  const guide=choice('Chuẩn bị cho',bossCatalog.lessons.map(g=>[g.id,g.en]),currentGuide().id);
+  const teamPick=choice('Team',[['','Chọn đội'],...s.teams.map(t=>[t.id,t.name+' · '+t.element])],currentTeam()?.id||'');
+  const result=el('div');
+  function draw(){
+    result.replaceChildren();const team=s.teams.find(t=>t.id===teamPick.value);
+    if(!team){hint('Chưa chọn Team. Tạo hoặc chọn hồ sơ đã lưu để kiểm tra.',result);primary('Mở Team Builder',()=>go('team'),result);return;}
+    el('h4',team.name,result);renderTeamChecks(team,result);
+    const tags=textInput('Khả năng bạn đã kiểm tra (cách nhau bằng dấu phẩy)',(team.advisorTags||[]).join(', '),'text',result);
+    tags.placeholder='Dispel, Delay, Multi-hit, Heal';tags.maxLength=2000;
+    btn('Lưu khả năng',()=>{const values=[...new Set(tags.value.split(',').map(x=>x.trim()).filter(Boolean))];if(values.length>50||values.some(x=>x.length>100)){announce('Tối đa 50 nhãn, mỗi nhãn 100 ký tự.',true);return;}team.advisorTags=values;invalidateReviews(team.id);if(save())announce('Đã lưu; kiểm tra lại checklist của đội.');},result);
+    const g=linkedGrid(team),shortages=shortageRows(g).filter(w=>!w.known||w.have<w.need);
+    if(shortages.length){const d=disclosure('Số lượng vũ khí cần đối chiếu',result,true);for(const w of shortages){
+      const card=el('div',undefined,d);card.className='compact-entry';el('strong',w.en||w.jp,card);el('small',w.jp,card);
+      el('p',w.known?'Grid dùng '+w.need+' · kho ghi '+w.have+' · còn thiếu '+(w.need-w.have):'Grid dùng '+w.need+' · chưa có số lượng kho khớp duy nhất',card);
+      if(w.known)btn('Đưa vào mục tiêu farm',()=>{let m=s.materials.find(m=>m.owner===team.id&&m.stage==='Weapon Grid'&&assetName(m.en||m.jp)===assetName(w.en||w.jp));if(!m){m={id:KenroriDataV3.newId('mat'),en:w.en||w.jp,jp:w.jp,target:w.need,current:w.have,owner:team.id,stage:'Weapon Grid'};s.materials.push(m);}else{m.target=w.need;m.current=w.have;}if(save())jumpFarm(m);},card);
+    }hint('Chỉ đối chiếu tên và số lượng. Chưa phân biệt từng bản vũ khí, uncap hoặc quy tắc trang bị.',d);}
+    primary('Mở checklist cho đội này',()=>goAcademy(guide.value,team.id,'prepare'),result);
+    btn('Sửa Team',()=>{editorTeamId=team.id;go('team');},result);
+    if(g)btn('Sửa Grid liên kết',()=>{editorGridId=g.id;go('grid');},result);
+  }
+  teamPick.onchange=draw;draw();
+}
+
+function preparationList(parent=main) {
+  const tasks=s.preparationTasks;
+  if(!tasks.length)return;
+  const d=disclosure('Việc chuẩn bị · '+tasks.filter(t=>!t.done).length+' chưa xong',parent,true);
+  for(const task of tasks){
+    const card=el('div',undefined,d);card.className='compact-entry';const l=el('label',undefined,card);l.className='check-row';const input=el('input',undefined,l);input.type='checkbox';input.checked=task.done;l.append(document.createTextNode(' '+task.title));
+    const g=guideById(task.guideId),team=s.teams.find(t=>t.id===task.teamId);
+    el('small',[g?.en,team?.name||'Chưa gắn đội'].filter(Boolean).join(' · '),card);
+    const note=el('textarea',undefined,card);note.value=task.note;note.maxLength=10000;note.rows=2;note.setAttribute('aria-label','Ghi chú chuẩn bị: '+task.title);note.placeholder='Skill / cooldown / kết quả đã thử';
+    note.onchange=()=>{task.note=note.value;save();};
+    input.onchange=()=>{task.done=input.checked;if(g){const id=task.teamId||'_general';academy.reviewed[g.id]??={};academy.reviewed[g.id][id]??={};academy.reviewed[g.id][id][task.checkId]=task.done;saveAcademy();}save();d.querySelector('summary').textContent='Việc chuẩn bị · '+tasks.filter(t=>!t.done).length+' chưa xong';};
+    if(g)btn('Xem hướng dẫn',()=>goAcademy(g.id,team?.id||'','prepare'),card);
+  }
+}
+function plannerUI() {
+  el('h3','Kế hoạch farm & chuẩn bị');
+  preparationList();
+  const plans=s.farmPlans,goals=s.materials;
+  const incoming=selectedFarmGoal;selectedFarmGoal=null;
+  if(incoming)selectedFarmPlan=plans.find(p=>p.materialId===incoming.id)?.id||'';
+  const existing=plans.find(p=>p.id===selectedFarmPlan);
+  const saved=choice('Kế hoạch đã lưu',[['','Tạo kế hoạch mới'],...plans.map(p=>[p.id,p.en+' · '+(p.quest||'Chưa ghi nơi farm')])],existing?.id||'');
+  saved.onchange=()=>{selectedFarmPlan=saved.value;render();};
+  const material=choice('Mục tiêu nguyên liệu',[['','Tạo mục tiêu mới'],...goals.map(m=>[m.id,m.en+' · '+m.current+'/'+m.target])],incoming?.id||existing?.materialId||'');
+  const en=textInput('Tên EN / tên gốc',existing?.en||''),jp=textInput('Tên JP (nếu biết)',existing?.jp||'');
+  const columns=el('div');columns.className='form-columns';const target=textInput('Mục tiêu',100,'number',columns),current=textInput('Đang có',0,'number',columns);
+  target.min='1';target.step='1';current.min='0';current.step='1';
+  const quest=textInput('Nơi farm / tên quest',existing?.quest||'');quest.placeholder='Ghi tên EN / JP để dễ tra lại';
+  const row2=el('div');row2.className='form-columns';const yieldInput=textInput('Trung bình mỗi lượt',existing?.yieldPerRun??'','number',row2),ap=textInput('AP mỗi lượt',existing?.apPerRun??'','number',row2);yieldInput.min='0.000001';yieldInput.step='any';ap.min='0';ap.step='any';
+  const advanced=disclosure('Nguồn & ghi chú');const source=textInput('URL nguồn (HTTPS)',existing?.sourceUrl||'','url',advanced);const note=el('textarea',undefined,advanced);note.value=existing?.notes||'';note.maxLength=10000;note.setAttribute('aria-label','Ghi chú kế hoạch farm');
+  const result=el('div');result.setAttribute('role','status');result.className='estimate';
+  function fill(){const m=goals.find(m=>m.id===material.value);en.value=m?.en||existing?.en||'';jp.value=m?.jp||existing?.jp||'';target.value=m?.target??100;current.value=m?.current??0;en.readOnly=jp.readOnly=!!m;result.replaceChildren();}
+  material.onchange=fill;fill();
+  if(existing&&!goals.some(m=>m.id===existing.materialId))hint('Mục tiêu của kế hoạch này đã bị xóa. Chọn hoặc tạo mục tiêu trước khi lưu.');
+  function read(){
+    if(!en.value.trim()||[target,current,yieldInput,ap].some(x=>!x.value.trim()))throw Error('Nhập tên, số lượng, trung bình mỗi lượt và AP.');
+    const t=Number(target.value),c=Number(current.value),y=Number(yieldInput.value),a=Number(ap.value);
+    if(!Number.isSafeInteger(t)||t<=0||!Number.isSafeInteger(c)||c<0||!Number.isFinite(y)||y<=0||y>1e9||!Number.isFinite(a)||a<0||a>1e9)throw Error('Kiểm tra số lượng; trung bình mỗi lượt phải lớn hơn 0.');
+    const runs=farmEstimate(t,c,y),cost=runs*a;if(!Number.isSafeInteger(runs)||!Number.isFinite(cost)||cost>Number.MAX_SAFE_INTEGER)throw Error('Ước tính vượt giới hạn tính toán.');
+    const url=source.value.trim();if(url){const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)throw Error('Nguồn phải là URL HTTPS không chứa thông tin đăng nhập.');}
+    return {t,c,y,a,runs,cost,url};
+  }
+  function estimate(){try{const v=read();result.replaceChildren();el('strong',v.runs.toLocaleString('vi-VN')+' lượt · '+v.cost.toLocaleString('vi-VN')+' AP',result);el('small','Còn thiếu '+Math.max(0,v.t-v.c).toLocaleString('vi-VN')+' · theo trung bình bạn nhập',result);return v;}catch(error){result.textContent=error.message;return null;}}
+  primary('Ước tính & lưu kế hoạch',()=>{
+    const v=estimate();if(!v)return;
+    const snapshot=JSON.parse(JSON.stringify(s));
+    let m=s.materials.find(m=>m.id===material.value);
+    if(!m){m={id:KenroriDataV3.newId('mat'),en:en.value.trim(),jp:jp.value.trim(),target:v.t,current:v.c};s.materials.push(m);}else{m.target=v.t;m.current=v.c;}
+    const p={id:existing?.id||KenroriDataV3.newId('farm'),materialId:m.id,en:m.en,jp:m.jp,quest:quest.value.trim(),yieldPerRun:v.y,apPerRun:v.a,notes:note.value,sourceUrl:v.url};
+    const savedIndex=existing?s.farmPlans.findIndex(plan=>plan.id===existing.id):-1;
+    if(savedIndex>=0)s.farmPlans[savedIndex]=p;else s.farmPlans.push(p);
+    try{s=KenroriDataV3.normalizeAssistant(s,{legacy:false,date:day()});if(!save()){s=snapshot;return;}selectedFarmPlan=p.id;announce('Đã lưu kế hoạch. Không bắt đầu farm tự động.');render();}catch(error){s=snapshot;announce(error.message,true);}
+  });
+  if(existing){estimate();const actions=disclosure('Thao tác với kế hoạch');btn('Xóa kế hoạch này',()=>{if(confirm('Xóa kế hoạch? Mục tiêu nguyên liệu vẫn được giữ.')){s.farmPlans=s.farmPlans.filter(p=>p.id!==existing.id);selectedFarmPlan='';save();render();}},actions);}
+  btn('Tra nguồn farm',()=>{if(en.value.trim())search(en.value.trim(),'gbf.wiki');});
+  btn('Mở cài đặt farm',()=>settings('farm'));
+  hint('Tỷ lệ rơi và AP do bạn nhập. Đây là ước tính theo trung bình, số lượt thực tế có thể khác. Kế hoạch không tự cấu hình hoặc khởi chạy macro.');
+}
+
+function downloadJSON(data,name) {
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function readBackupSections(){
+  if(storageIssues.size)throw Error('Có dữ liệu lỗi. Hãy xuất bản gốc hoặc khôi phục trước khi xuất gói chuẩn.');
+  return {assistant:s,progression:cleanProgression(GM_getValue(progressionKey,{})),database:validateDB(GM_getValue(dbKey,{schema:1,records:[]})),academy};
+}
+function applyBackup(decoded) {
+  const keys={assistant:key,progression:progressionKey,database:dbKey,academy:academyKey};
+  const fallbacks={assistant:defaults(),progression:{},database:{schema:1,records:[]},academy:{selectedGuide:'v2-basics',selectedTeamId:'',completedLessons:[],answers:{},reviewed:{}}};
+  const before={};for(const name of decoded.included)before[keys[name]]=GM_getValue(keys[name],fallbacks[name]);
+  GM_setValue(rollbackKey,{createdAt:new Date().toISOString(),values:before});
+  const written=[];
+  try{for(const name of decoded.included){const k=keys[name];written.push(k);GM_setValue(k,decoded.sections[name]);}}
+  catch(error){let failed=false;for(const k of written.reverse()){try{GM_setValue(k,before[k]);}catch{failed=true;}}throw Error('Nhập chưa hoàn tất. '+(failed?'Không khôi phục tự động được mọi mục; dùng bản gốc đã lưu.':'Đã hoàn tác phần vừa ghi.')+' '+error.message);}
+  for(const name of decoded.included)storageIssues.delete(keys[name]);
+  s=KenroriDataV3.normalizeAssistant(GM_getValue(key,defaults()),{legacy:true,date:day()});
+  if(decoded.included.includes('academy'))academy=KenroriDataV3.cleanAcademyState(decoded.sections.academy);
+  dbCache=null;assetIndex=new Map();reset();
+}
+function decodeRestorePoint(point) {
+  if(!point?.values||typeof point.values!=='object')throw Error('Không có điểm khôi phục hợp lệ.');
+  const sections={},included=[];
+  for(const [name,k,validate]of [['assistant',key,value=>KenroriDataV3.normalizeAssistant(value,{legacy:true,date:day()})],['progression',progressionKey,cleanProgression],['database',dbKey,validateDB],['academy',academyKey,KenroriDataV3.cleanAcademyState]]){
+    if(Object.hasOwn(point.values,k)){sections[name]=validate(point.values[k]);included.push(name);}
+  }
+  if(!included.includes('assistant'))throw Error('Điểm khôi phục thiếu hồ sơ Assistant.');
+  return {sections,included};
+}
+function settingsUI() {
+  el('h3','Cài đặt & dữ liệu');
+  const brand32=el('section');brand32.className='entry kb-brand-preview32';
+  const brandImg32=el('img',undefined,brand32);brandImg32.src=KENRORI_BAHAMUT_LOGO;brandImg32.alt='Kenrori Bahamut - logo fantasy';brandImg32.loading='lazy';brandImg32.style.cssText='display:block;max-width:100%;width:min(100%,360px);height:auto;margin:0 auto';
+  el('small','Bộ nhận diện Bahamut · nhúng sẵn trong userscript, không cần tải ảnh ngoài.',brand32);
+  const display=el('section');display.className='entry';el('h4','Giao diện',display);
+  const skinLabel=el('label','Phong cách giao diện',display);
+  const skinSelect=el('select',undefined,skinLabel);
+  for(const [value,title] of [['bahamut','Bahamut · Fantasy xanh vàng'],['minimal','Tối giản · Nhẹ và rõ chữ']]){
+    const option=el('option',title,skinSelect);option.value=value;
+  }
+  skinSelect.value=kenroriVisualTheme();
+  skinSelect.onchange=()=>{
+    if(setKenroriVisualTheme(skinSelect.value)) announce('Đã chọn giao diện '+(skinSelect.value==='bahamut'?'Bahamut':'Tối giản')+'.');
+  };
+  el('small','Đổi ngay không cần tải lại. Không ảnh hưởng macro hoặc tiến độ farm.',display);
+  const densityLabel35=el('label','Mức hiển thị HUD',display);
+  const densitySelect35=el('select',undefined,densityLabel35);
+  for(const [value,title] of [['compact','Gọn · 1 mục tiêu Weapon/Item'],['expanded','Mở rộng · tối đa 3 mục tiêu'],['mini','Mini · 1 mục tiêu trên thanh trạng thái']]){
+    const option=el('option',title,densitySelect35);option.value=value;
+  }
+  densitySelect35.value=GM_getValue('hudDensity35',GM_getValue('hudMin')?'mini':'compact');
+  densitySelect35.onchange=()=>{GM_setValue('hudDensity35',densitySelect35.value);GM_setValue('hudMin',densitySelect35.value==='mini');document.dispatchEvent(new CustomEvent('kenrori:hud-density35',{detail:{mode:densitySelect35.value}}));announce('Đã đổi chế độ HUD.');};
+  el('small','Bạn cũng có thể bấm nút thu gọn trên HUD để lần lượt chuyển Gọn → Mở rộng → Mini.',display);
+
+
+  for(const [k,label]of [['dark','Giao diện tối'],['showAssets','Hiện ảnh game khi có ID khớp']]){const l=el('label',undefined,display);l.className='check-row';const i=el('input',undefined,l);i.type='checkbox';i.checked=k==='dark'?s.dark:s.showAssets!==false;l.append(document.createTextNode(' '+label));i.onchange=()=>{s[k]=i.checked;save();render();};}
+  hint('Bố cục Tự động dùng cùng tính năng trên PC và điện thoại. Dữ liệu nằm trong trình duyệt đang dùng.',display);
+  btn('Đặt lại vị trí bảng',()=>{pref.x=pref.y=null;saveLayout();position();},display);
+  const portable=el('section');portable.className='entry';el('h4','Chuyển dữ liệu giữa thiết bị',portable);
+  el('p','Một gói gồm Team, Grid, kho nhập tay, mục tiêu & kế hoạch farm, Eternals/Evokers, bài học và Database.',portable);
+  primary('Xuất gói dữ liệu v3',()=>{try{downloadJSON(KenroriDataV3.makeBackup(readBackupSections(),{cleanProgression,validateDB}),'kenrori-gbf-backup-v3.json');announce('Đã tạo gói dữ liệu trợ lý.');}catch(error){announce(error.message,true);}},portable);
+  const label=el('label','Nhập gói JSON (hỗ trợ bản Assistant cũ)',portable),file=el('input',undefined,label);file.type='file';file.accept='.json,application/json';
+  const preview=el('div',undefined,portable);preview.className='import-preview';preview.setAttribute('aria-live','polite');
+  let importRead=0;
+  file.onchange=async()=>{
+    const sequence=++importRead;
+    preview.replaceChildren();const f=file.files?.[0];if(!f)return;
+    try{
+      if(f.size>KenroriDataV3.MAX_BYTES)throw Error('Tệp vượt giới hạn 12 MiB.');
+      const contents=await f.text();if(sequence!==importRead)return;
+      const decoded=KenroriDataV3.decodeBackup(JSON.parse(contents),{cleanProgression,validateDB});
+      el('h4','Xem trước dữ liệu sẽ nhập',preview);
+      const sm=decoded.summary;el('p',[sm.teams+' Team',sm.grids+' Grid',sm.materials+' mục tiêu',sm.farmPlans+' kế hoạch',sm.databaseRecords===null?'Giữ Database hiện có':sm.databaseRecords+' bản ghi DB'].join(' · '),preview);
+      el('p','Phần được thay: '+decoded.included.join(', ')+'. Các phần không có trong tệp được giữ lại.',preview);
+      primary('Nhập dữ liệu đã kiểm tra',()=>{if(sequence!==importRead)return;try{applyBackup(decoded);++importRead;render();announce('Đã nhập gói dữ liệu. Vị trí bảng của thiết bị được giữ lại.');}catch(error){el('p',error.message,preview);}},preview);
+      btn('Hủy nhập',()=>{++importRead;file.value='';preview.replaceChildren();},preview);
+    }catch(error){if(sequence===importRead)el('p','Chưa nhập: '+error.message,preview);}
+  };
+  hint('Đây là chuyển tệp thủ công, chưa có đồng bộ đám mây. Cấu hình Battle Macros và token thông báo dùng bản xuất riêng bên dưới.',portable);
+  const core=disclosure('Battle Macros · cấu hình & sao lưu riêng');
+  el('p','Bản xuất của Battle Macros chứa macro, cấu hình farm và có thể chứa webhook/token. Phần này dùng màn hình cài đặt gốc.',core);
+  btn('Mở Dữ liệu Battle Macros',()=>settings('adv'),core);btn('Thông báo',()=>settings('notify'),core);btn('Nâng cao',()=>settings('speed'),core);
+  const restore=disclosure('Khôi phục & chẩn đoán');
+  btn('Xuất dữ liệu trợ lý nguyên bản',()=>downloadJSON({format:'kenrori-raw-recovery',version:'3.1.1',values:{[key]:GM_getValue(key,null),[progressionKey]:GM_getValue(progressionKey,null),[dbKey]:GM_getValue(dbKey,null),[academyKey]:GM_getValue(academyKey,null)}},'kenrori-raw-recovery.json'),restore);
+  const previous=GM_getValue(rollbackKey,null);
+  if(previous?.values){
+    el('p','Có điểm khôi phục trước lần nhập gần nhất: '+previous.createdAt,restore);
+    btn('Tải điểm khôi phục',()=>downloadJSON(previous,'kenrori-before-import.json'),restore);
+    btn('Khôi phục trước lần nhập gần nhất',()=>{try{const decoded=decodeRestorePoint(previous);if(confirm('Khôi phục các phần dữ liệu trước lần nhập gần nhất?')){applyBackup(decoded);render();announce('Đã khôi phục dữ liệu trước lần nhập.');}}catch(error){announce('Chưa khôi phục: '+error.message,true);}},restore);
+  }
+  const original=GM_getValue('kenrori.gbf.before-v3',null);
+  if(original?.assistant)btn('Tải hồ sơ trước khi nâng lên 3.0',()=>downloadJSON(original.assistant,'kenrori-assistant-before-v3.json'),restore);
+  for(const [k,message]of storageIssues)el('p',k+': '+message,restore);
+  hint('Bản gốc phục vụ khôi phục khi cấu trúc dữ liệu lỗi, không phải gói nhập chuẩn. Giữ tệp trước khi chỉnh dữ liệu.',restore);
+}
+
+/* Kenrori 3.1 Assistant session surface.
+ * Reads the core's bounded JSON snapshots; only explicit clicks send commands.
+ * This module must be inserted after v3 helpers and before render().
+ */
+const SESSION31_STATES = new Set(['idle','running','paused','stopped','completed','attention']);
+const SESSION31_PRIMARY = new Set(['start','pause','resume','retry']);
+const SESSION31_AUX = new Set(['pace','macros','log','check','snap','mode']);
+let session31Snapshot = null;
+let session31ReceivedAt = 0;
+let session31BridgeSeen = false;
+let session31Started = false;
+let session31Strip = null;
+let session31UpdateCard = null;
+let session31AuxButtons = [];
+let session31SettingsReturn = false;
+let session31SettingsOpen = false;
+let session31Draft = null;
+let session31Expanded = false;
+let session31HomeDate = null;
+
+function validateSession31(payload) {
+  if (typeof payload !== 'string' || payload.length > 32768) return null;
+  try {
+    const raw = JSON.parse(payload);
+    const object = value => !!value && typeof value === 'object' && !Array.isArray(value);
+    const text = (value, max = 1000) => typeof value === 'string' && value.length <= max;
+    const nonnegative = value => typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= Number.MAX_SAFE_INTEGER;
+    if (!object(raw) || raw.schema !== 1 || !SESSION31_STATES.has(raw.state)) return null;
+    if (!nonnegative(raw.at) || raw.at > Date.now() + 60000 || !text(raw.revision,160) || !raw.revision) return null;
+    for (const key of ['label','task','mode','step','detail','reason']) if (!text(raw[key])) return null;
+    if (!nonnegative(raw.ageSeconds) || !Array.isArray(raw.counters) || raw.counters.length > 40) return null;
+    if (!object(raw.controls) || !object(raw.controls.primary) || typeof raw.controls.stop !== 'boolean') return null;
+    const primary = raw.controls.primary;
+    if (!SESSION31_PRIMARY.has(primary.command) || !text(primary.label,80) || typeof primary.enabled !== 'boolean') return null;
+    const seen = new Set(), counters = [];
+    for (const c of raw.counters) {
+      if (!object(c) || !text(c.id,160) || !c.id || seen.has(c.id)) return null;
+      for (const key of ['label','unit','scope']) if (!text(c[key],300)) return null;
+      if (!nonnegative(c.value) || (c.target !== null && !nonnegative(c.target))) return null;
+      seen.add(c.id);
+      counters.push({id:c.id,label:c.label,value:c.value,target:c.target,unit:c.unit,scope:c.scope});
+    }
+    return {
+      schema:1,revision:raw.revision,at:raw.at,state:raw.state,label:raw.label,
+      task:raw.task,mode:raw.mode,step:raw.step,detail:raw.detail,reason:raw.reason,
+      ageSeconds:raw.ageSeconds,counters,
+      controls:{primary:{command:primary.command,label:primary.label,enabled:primary.enabled},stop:raw.controls.stop}
+    };
+  } catch { return null; }
+}
+
+function isSession31Fresh() {
+  return !!session31Snapshot && Date.now()-session31ReceivedAt <= 10000 && Date.now()-session31Snapshot.at <= 10000;
+}
+function requestSession31() {
+  document.dispatchEvent(new CustomEvent('kenrori:session:request'));
+}
+function commandSession31(command) {
+  if (command === 'stop') {
+    if (!session31BridgeSeen) return;
+    document.dispatchEvent(new CustomEvent('kenrori:session:command',{detail:'stop'}));
+    return;
+  }
+  if (!isSession31Fresh()) {
+    announce('Trạng thái đã cũ. Yêu cầu cập nhật trước khi tiếp tục.',true);
+    requestSession31();
+    return;
+  }
+  if (SESSION31_PRIMARY.has(command)) {
+    const current = session31Snapshot.controls.primary;
+    if (!current.enabled || command !== current.command) return;
+    const detail = JSON.stringify({command,revision:session31Snapshot.revision});
+    document.dispatchEvent(new CustomEvent('kenrori:session:command',{detail}));
+  } else if (SESSION31_AUX.has(command)) {
+    document.dispatchEvent(new CustomEvent('kenrori:session:command',{detail:command}));
+  }
+}
+function session31Text(node, value) { if (node.textContent !== value) node.textContent = value; }
+function refreshSession31() {
+  const current = session31Snapshot, fresh = isSession31Fresh();
+  if (session31Strip) {
+    session31Strip.container.dataset.state = fresh ? current.state : 'unavailable';
+    session31Text(session31Strip.label, fresh ? current.label : current ? 'Trạng thái đã cũ' : 'Chưa nhận trạng thái');
+    session31Text(session31Strip.task, current?.task || 'Chưa chọn tác vụ');
+    session31Text(session31Strip.primary, current?.controls.primary.label || 'Bắt đầu');
+    session31Strip.primary.disabled = !fresh || !current.controls.primary.enabled;
+    // The latest snapshot can be stale; a manual stop must remain reachable.
+    session31Strip.stop.disabled = !session31BridgeSeen;
+  }
+  for (const b of session31AuxButtons) b.disabled = !fresh;
+  if (session31UpdateCard) session31UpdateCard(current,fresh);
+}
+
+function beforeRender31() {
+  session31UpdateCard = null;
+  session31AuxButtons = [];
+  // Deliberate navigation elsewhere replaces the one retained return view.
+  if (tab !== 'overview') session31Draft = null;
+}
+function afterRender31() {
+  if (tab === 'home') session31HomeDate = s.date;
+  refreshSession31();
+}
+function refreshHomeDate31() {
+  if (tab !== 'home' || !hasRendered || session31HomeDate === s.date) return false;
+  render();
+  return true;
+}
+
+function onShow31() {
+  if (refreshHomeDate31()) position();
+  document.dispatchEvent(new CustomEvent('kenrori:surface',{detail:'assistant'}));
+  requestSession31();
+  refreshSession31();
+}
+function onHide31() {
+  const notice=$('#notice');if(notice)notice.hidden=true;
+  if(announce.timer)clearTimeout(announce.timer);
+  document.dispatchEvent(new CustomEvent('kenrori:surface',{detail:'game'}));
+}
+function canToggle31() { return !session31SettingsOpen; }
+function suspendForSettings31() {
+  session31SettingsOpen = true;
+  // Repeated modal-open notifications must not erase the original return view.
+  if (panel.hidden) return;
+  session31SettingsReturn = true;
+  panel.hidden = true;
+  $('#launch').hidden = true;
+  // Core owns visibility while its settings modal is shown.
+  onHide31();
+}
+function returnFromSettings31() {
+  if (!session31SettingsReturn) return;
+  session31SettingsReturn = false;
+  panel.hidden = false;
+  $('#launch').hidden = true;
+  if (!hasRendered) render();
+  position();
+  onShow31();
+}
+function retainView31() {
+  if (tab === 'overview' || !hasRendered) return;
+  session31Draft = {
+    tab,nodes:Array.from(main.childNodes),navNodes:Array.from($('nav').childNodes),
+    scroll:main.scrollTop,lootRefresh
+  };
+}
+function restoreView31() {
+  if (!session31Draft) return;
+  const previous = session31Draft;
+  session31Draft = null;
+  session31UpdateCard = null;
+  session31AuxButtons = [];
+  tab = previous.tab;
+  main.replaceChildren(...previous.nodes);
+  $('nav').replaceChildren(...previous.navNodes);
+  main.scrollTop = previous.scroll;
+  lootRefresh = previous.lootRefresh;
+  refreshHomeDate31();
+  position();
+  refreshSession31();
+}
+function openDetails31() {
+  retainView31();
+  tab = 'overview';
+  // Details should be visible even if the user had selected a Mini shell.
+  if (pref.mode === 'mini') { pref.mode = 'auto'; saveLayout(); }
+  panel.hidden = false;
+  $('#launch').hidden = true;
+  render();
+  main.scrollTop = 0;
+  position();
+  onShow31();
+}
+
+function initSession31() {
+  if (session31Started) return;
+  session31Started = true;
+  host.id = 'kenrori-assistant';
+  const header = $('header');
+  const strip = el('div',undefined,header);
+  strip.id = 'session31-strip';
+  strip.setAttribute('role','group');
+  strip.setAttribute('aria-label','Điều khiển phiên farm');
+  const status = el('div',undefined,strip); status.className = 'session31-strip-status';
+  const label = el('strong','Chưa nhận trạng thái',status);
+  label.setAttribute('role','status'); label.setAttribute('aria-live','polite');
+  const task = el('small','Chưa chọn tác vụ',status);
+  const primaryButton = btn('Bắt đầu',()=>commandSession31(session31Snapshot?.controls.primary.command),strip);
+  primaryButton.className = 'session31-primary'; primaryButton.disabled = true;
+  const stop = btn('Dừng phiên',()=>commandSession31('stop'),strip);
+  stop.className = 'session31-stop'; stop.disabled = true;
+  session31Strip = {container:strip,label,task,primary:primaryButton,stop};
+
+  const controls = header.querySelector('.layout-controls');
+  if (controls) {
+    const expand = btn('Mở rộng',()=>{
+      session31Expanded = !session31Expanded;
+      panel.classList.toggle('session31-expanded',session31Expanded);
+      expand.textContent = session31Expanded ? 'Thu chiều cao' : 'Mở rộng';
+      expand.setAttribute('aria-expanded',String(session31Expanded));
+      position();
+    },controls);
+    expand.id = 'session31-expand';
+    expand.setAttribute('aria-label','Đổi chiều cao bảng trên điện thoại');
+    expand.setAttribute('aria-expanded','false');
+  }
+  $('#close').setAttribute('title','Thu bảng; phiên farm giữ nguyên trạng thái');
+  $('#close').setAttribute('aria-label','Thu bảng, không dừng phiên farm');
+  document.addEventListener('kenrori:session',event=>{
+    const next = validateSession31(event.detail);
+    if (!next || (session31Snapshot && next.at < session31Snapshot.at)) return;
+    session31Snapshot = next;
+    session31ReceivedAt = Date.now();
+    session31BridgeSeen = true;
+    refreshSession31();
+  });
+  document.addEventListener('kenrori:assistant:probe',()=>document.dispatchEvent(new CustomEvent('kenrori:assistant:ready')));
+  document.addEventListener('kenrori:assistant:open',event=>{if(event.detail==='overview')openDetails31();});
+  document.addEventListener('kenrori:assistant:farm',()=>{
+    if(pref.mode==='mini'){pref.mode='auto';saveLayout();}
+    panel.hidden=false;$('#launch').hidden=true;
+    if(tab!=='farmcontrol'){tab='farmcontrol';render();main.scrollTop=0;}
+    position();onShow31();
+  });
+  document.addEventListener('kenrori:notice',event=>{
+    if (!panel.hidden && typeof event.detail === 'string' && event.detail.length > 0 && event.detail.length <= 1000) {
+      announce(event.detail);
+    }
+  });
+  document.addEventListener('kenrori:assistant:close',event=>{
+    if (event.detail !== 'game') return;
+    session31SettingsReturn = false;
+    panel.hidden = true;
+    $('#launch').hidden = false;
+    onHide31();
+  });
+  document.addEventListener('kenrori:settings:opened',()=>{
+    if(document.querySelector('#bm-set-wrap[data-unified34="true"]')){
+      session31SettingsOpen=true;
+      panel.hidden=false;
+      $('#launch').hidden=true;
+      document.dispatchEvent(new CustomEvent('kenrori:surface',{detail:'assistant'}));
+    }else suspendForSettings31();
+  });
+  document.addEventListener('kenrori:settings:closed',event=>{
+    session31SettingsOpen = false;
+    if(event.detail==='assistant')returnFromSettings31();
+    else if(event.detail==='game'){
+      session31SettingsReturn=false;
+      panel.hidden=true;$('#launch').hidden=false;onHide31();
+    }
+  });
+  setInterval(()=>{if(!panel.hidden)refreshSession31();},1000);
+  document.dispatchEvent(new CustomEvent('kenrori:assistant:ready'));
+  requestSession31();
+}
+
+/* v3.3: Single Assistant navigation gateway to existing, unchanged macro configuration. */
+let farmControl33Selection = 'farm';
+function farmControl33UI() {
+  el('h2','Farm · Cấu hình và chiến đấu');
+  el('small','Chỉnh cấu hình trực tiếp trong vùng Farm. Menu bên trái vẫn ở đây; mọi thao tác lưu và macro được giữ nguyên.');
+  const card=el('section');card.className='entry';
+  const choiceItems=[
+    ['battle','Battle Macro & kế hoạch theo turn','Ghi chuỗi thao tác, Full Auto, luật theo trạng thái boss.'],
+    ['farm','Quest / Host Raid / Sandbox / Unite and Fight','Chọn tác vụ và đặt điều kiện dừng theo lượt hoặc vật phẩm.'],
+    ['finder','Raid Finder','Nguồn raid, tìm kiếm, bộ đếm honor và điểm.'],
+    ['speed','Chạy nền & hiệu năng','Thời gian chờ, watchdog, chạy nền và reload.'],
+    ['notify','Thông báo','Âm báo, Discord / Telegram và các trạng thái dừng.'],
+    ['adv','Hồ sơ & dữ liệu','Preset, xuất cấu hình Battle Macros và công cụ quét tùy chọn.']
+  ];
+  const selector=el('select',undefined,card);selector.setAttribute('aria-label','Nhóm cấu hình farm');
+  for(const [key,title] of choiceItems){const option=el('option',title,selector);option.value=key;}
+  selector.value=choiceItems.some(v=>v[0]===farmControl33Selection)?farmControl33Selection:'farm';
+  const description=el('p','',card);
+  const explain=()=>{const item=choiceItems.find(v=>v[0]===selector.value);description.textContent=item?item[2]:'';};
+  selector.addEventListener('change',()=>{farmControl33Selection=selector.value;explain();});explain();
+  primary('Chỉnh cấu hình '+(choiceItems.find(v=>v[0]===selector.value)?.[1]||'farm'),()=>settings(selector.value),card);
+  // Make the selected mode explicit at click time; do not rely on a stale button caption.
+  const launch=card.querySelector('button:last-child');
+  if(launch)launch.textContent='Chỉnh trong bảng này';
+  hint('Sử dụng các tab cấu hình và Lưu ở ngay vùng này. Bấm Về Farm để quay lại danh sách module; không tải lại trang nếu chưa cần.',card);
+  const shortcuts=el('section');shortcuts.className='entry';
+  el('h3','Module liên quan',shortcuts);
+  const links=[['Boss Academy','academy'],['Team Builder','team'],['Weapon Grid','grid'],['Farm Planner','planner'],['Kiểm tra build','optimizer'],['Theo dõi nguyên liệu','materials']];
+  for(const [name,destination] of links)btn(name,()=>go(destination),shortcuts);
+  el('small','Dữ liệu Weapon/Item trên HUD là số Loot Counter đã ghi nhận, không phải toàn bộ kho. Chỉ hiện mục tiêu khi có dữ liệu.',shortcuts);
+}
+
+function overview31UI() {
+  const card = el('section'); card.className = 'session31-card';
+  el('small','PHIÊN FARM · TRẠNG THÁI TỪ BỘ CHẠY',card).className = 'session31-eyebrow';
+  const task = el('h2','Chưa chọn tác vụ',card);
+  const metadata = el('div',undefined,card); metadata.className = 'session31-meta';
+  const badge = el('span','Chưa nhận trạng thái',metadata); badge.className = 'session31-badge';
+  const mode = el('span','',metadata);
+  const step = el('p','Đang chờ trạng thái từ Battle Macros.',card); step.className = 'session31-step';
+  const reason = el('p','',card); reason.className = 'session31-reason';
+  const detail = el('p','',card); detail.className = 'session31-detail';
+  const counters = el('div',undefined,card); counters.className = 'session31-counters';
+  const updated = el('small','',card);
+  const refresh = btn('Yêu cầu cập nhật',requestSession31,card);
+  refresh.className = 'session31-refresh';
+  let counterSignature = '';
+  session31UpdateCard = (current,fresh)=>{
+    card.dataset.state = fresh ? current.state : 'unavailable';
+    session31Text(task,current?.task || 'Chưa chọn tác vụ');
+    session31Text(badge,fresh ? current.label : current ? 'Trạng thái đã cũ' : 'Chưa nhận trạng thái');
+    session31Text(mode,current?.mode || '');
+    mode.hidden = !current?.mode;
+    session31Text(step,current?.step || 'Đang chờ trạng thái từ Battle Macros.');
+    session31Text(reason,current?.reason || ''); reason.hidden = !current?.reason;
+    const extra = current?.detail && current.detail !== current.reason ? current.detail : '';
+    session31Text(detail,extra); detail.hidden = !extra;
+    session31Text(updated,fresh
+      ? 'Đang nhận cập nhật. Bộ đếm không phải tổng kho hoặc AP của tài khoản.'
+      : current ? 'Chưa có cập nhật mới trong hơn 10 giây. Có thể dùng Dừng phiên ở thanh trên.'
+      : 'Chưa kết nối bộ chạy trên trang này. Các hồ sơ nhập tay vẫn dùng được.');
+    refresh.hidden = fresh;
+    const signature = JSON.stringify(current?.counters || []);
+    if (signature !== counterSignature) {
+      counterSignature = signature;
+      counters.replaceChildren();
+      for (const metric of current?.counters || []) {
+        const box = el('div',undefined,counters); box.className = 'session31-counter';
+        el('small',metric.label,box);
+        const number = metric.value.toLocaleString('vi-VN');
+        const target = metric.target === null ? '' : ' / '+metric.target.toLocaleString('vi-VN');
+        el('strong',number+target+(metric.unit?' '+metric.unit:''),box);
+        if(metric.target !== null && metric.target > 0){const progress=el('progress',undefined,box);progress.max=metric.target;progress.value=metric.value;progress.setAttribute('aria-label',metric.label);}
+        el('small',metric.scope,box).className = 'session31-scope';
+      }
+    }
+  };
+  if(session31Draft)btn('Quay lại nội dung đang xem',restoreView31);
+
+  const setup = disclosure('Chọn tác vụ / điều khiển farm',main,!session31Snapshot || ['idle','stopped','completed'].includes(session31Snapshot.state));
+  const initial = session31Snapshot?.mode.toLowerCase().includes('finder') || context()==='Raid' ? 'finder' : 'farm';
+  const target = choice('Tác vụ',[
+    ['farm','Quest / Host Raid / Sandbox / Unite and Fight'],
+    ['finder','Raid Finder'],['battle','Battle Macro & kế hoạch theo turn']
+  ],initial,setup);
+  primary('Mở điều khiển farm',()=>{farmControl33Selection=target.value;go('farmcontrol');},setup);
+  hint('Cấu hình mở trong cùng luồng thao tác. Quay lại để tiếp tục xem phiên và nội dung đang chỉnh.',setup);
+
+  const tools = disclosure('Công cụ phiên & chẩn đoán');
+  const grid = el('div',undefined,tools); grid.className = 'session31-tools';
+  for(const [command,label]of [['pace','Đổi nhịp chạy'],['macros','Danh sách macro'],['log','Copy log'],['check','Tự kiểm tra'],['snap','Chụp cấu trúc trang'],['mode','Đổi vị trí HUD']]){
+    const b=btn(label,()=>commandSession31(command),grid);
+    session31AuxButtons.push(b);
+  }
+  hint('Log và cấu trúc trang dùng khi cần chẩn đoán; không nằm trên HUD thường trực.',tools);
+
+  const preparation = disclosure('Build & chuẩn bị tiếp theo');
+  const guide = currentGuide(), team = currentTeam();
+  el('p',guide.en+' · '+guide.ja,preparation);
+  el('small',team?'Đội đã chọn: '+team.name:'Chọn Team để lưu checklist riêng theo đội.',preparation);
+  btn('Boss Academy',()=>go('academy'),preparation);
+  btn('Team / Grid',()=>go('team'),preparation);
+  const pending = (s.preparationTasks || []).filter(item=>!item.done);
+  if(pending.length){el('p',pending.length+' việc chuẩn bị chưa xong',preparation);btn('Mở kế hoạch',()=>go('planner'),preparation);}
+  const routine = disclosure('Hằng ngày & dữ liệu cá nhân');
+  el('p','Checklist: '+s.done.length+'/'+s.tasks.length+' · '+s.teams.length+' Team · '+s.grids.length+' Grid',routine);
+  btn('Checklist',()=>go('home'),routine);btn('Spark',()=>go('gacha'),routine);btn('Sao lưu',()=>go('settings'),routine);
+  hint('Team, Grid và kho là hồ sơ bạn nhập. Boss Academy là hướng dẫn có nguồn; chưa đọc trực tiếp HP hoặc Omen của trận.');
+  refreshSession31();
+}
+
+function render(){beforeRender31();hasRendered=true;lootRefresh=null;refreshAssetIndex();reset();theme();main.replaceChildren();$('nav').replaceChildren();const groups=[['Tổng quan',['overview','home','gacha']],['Farm',['farmcontrol','academy','combat','guide']],['Build',['team','grid','optimizer','calculator']],['Phát triển',['planner','progression','materials','inventory','party']],['Tiện ích',['settings','database','wiki','links','notes']]];const current=groups.find(g=>g[1].includes(tab))||groups[0];for(const g of groups){const b=btn(g[0],()=>{if(!g[1].includes(tab)){document.dispatchEvent(new CustomEvent('kenrori:unified:close'));groupLastTab.set(current[0],tab);tab=groupLastTab.get(g[0])||g[1][0];render();}},$('nav'));b.classList.toggle('active',g===current);b.setAttribute('aria-pressed',String(g===current));}const sub=el('div');sub.className='subnav';el('small','Chức năng',sub);const picker=el('select',undefined,sub);picker.setAttribute('aria-label','Chọn chức năng');for(const k of current[1]){const o=el('option',tabs[k],picker);o.value=k;}picker.value=tab;picker.onchange=()=>{document.dispatchEvent(new CustomEvent('kenrori:unified:close'));tab=picker.value;groupLastTab.set(current[0],tab);render();};
+if(storageIssues.size){const warn=el('div','Có dữ liệu cần khôi phục. Dữ liệu gốc chưa bị ghi đè.');warn.className='recovery-banner';btn('Mở Cài đặt',()=>go('settings'),warn);}
+if(tab==='farmcontrol')farmControl33UI();
+if(tab==='optimizer')optimizerUI();
+if(tab==='database')databaseUI();
+if(tab==='calculator')damageLab();
+if(tab==='academy')academyUI();
+if(tab==='progression')progressionUI();
+if(tab==='planner')plannerUI();
+if(tab==='overview')overview31UI();
+if(tab==='combat'){
+el('h3','Smart Combat Assistant');el('small','Tra cứu và ghi chú thủ công. Không tự nhận diện boss hoặc đọc Omen trực tiếp.');
+const boss=field('Tên boss EN / JP',s.combatBoss||'',v=>{s.combatBoss=v;save();});
+const r=row();for(const [label,site] of [['GBF Wiki','gbf.wiki'],['GameWith','gbf.gamewith.jp'],['Kamigame','kamigame.jp']])btn(label,()=>{if(boss.value.trim())search(boss.value.trim(),site);},r);
+el('h3','Ghi chú cơ chế boss');const note=el('textarea');note.placeholder='HP trigger, Omen, điều kiện hủy, kỹ năng cần giữ...';note.value=s.combatNote||'';note.oninput=()=>{s.combatNote=note.value;save();};
+el('h3','Từ điển chiến đấu EN / JP / VI');const q=field('Tìm thuật ngữ hoặc dán mô tả kỹ năng','',()=>draw());const list=el('div');
+const terms=[['Omen','予兆','Dự báo hành động đặc biệt của boss trong Battle System V2. Kiểm tra điều kiện hủy hiển thị trong game.'],['Guard','ガード','Phòng thủ trong Battle System V2; kiểm tra ngoại lệ của từng trận.'],['Dispel','ディスペル','Xóa hiệu ứng có lợi có thể bị xóa của đối thủ.'],['Clear','クリア','Xóa hiệu ứng bất lợi có thể được giải trừ.'],['Delay','スロウ','Giảm ô charge của đối thủ nếu hiệu ứng thành công.'],['Gravity','グラビティ','Tăng số ô charge tối đa của đối thủ nếu hiệu ứng thành công.'],['Veil','マウント','Bảo vệ trước hiệu ứng bất lợi theo điều kiện của kỹ năng.'],['Debuff Resistance','弱体耐性','Khả năng kháng hiệu ứng bất lợi.'],['Charge Attack','奥義','Đòn tất sát sử dụng thanh charge.'],['Damage Cap','ダメージ上限','Giới hạn sát thương theo loại đòn đánh và hiệu ứng.'],['Substitute','かばう','Nhận đòn thay đồng đội theo phạm vi của kỹ năng.'],['Unchallenged','無敵','Vô hiệu sát thương theo điều kiện hiệu ứng; có ngoại lệ.'],['Supplemental Damage','与ダメージ上昇','Sát thương bổ sung theo điều kiện hiệu ứng.'],['Special Attack','特殊技','Kỹ năng đặc biệt của đối thủ.'],['Special Action','特殊行動','Hành động đặc biệt theo điều kiện trận đấu.']];
+function draw(){list.replaceChildren();const text=norm(q.value.trim());const matches=terms.filter(t=>!text||norm(t.join(' ')).includes(text)||t.slice(0,2).some(v=>text.includes(norm(v))));for(const t of matches){const b=el('section',undefined,list);b.className='entry';el('h3',t[0],b);el('small',t[1],b);el('p',t[2],b);btn('Wiki',()=>search(t[0],'gbf.wiki'),b);}if(!matches.length)el('p','Không tìm thấy thuật ngữ. Hãy tra cứu tên kỹ năng gốc.',list);}draw();
+el('small','Giải nghĩa tổng quát, không phải bản dịch đầy đủ kỹ năng hoặc hướng dẫn riêng cho từng boss.');
+}
+if(tab==='guide'){el('h3','Hướng dẫn nhanh');for(const [t,d] of [["Battle Macro","Trong trận, mở Chi tiết → Công cụ phiên & chẩn đoán → Danh sách macro để xem chuỗi thao tác đã ghi."],["Quest / Host Raid / Sandbox","Mở Chi tiết → Chọn tác vụ / chỉnh cấu hình. Chọn đúng tác vụ đã lưu, đặt điều kiện dừng rồi dùng nút chạy phù hợp."],["Raid Finder","Dùng cấu hình Finder để chọn nguồn raid và mục tiêu. Nút Dừng Finder chỉ dừng khi Finder đang chạy; nút Dừng phiên dừng phiên hiện tại."],["Unite and Fight","Nằm trong cấu hình Quest · Sandbox. Bộ đếm UnF là số ghi nhận từ lần đặt lại, có thể qua nhiều lần chạy."],["Luật theo trạng thái boss","Điều kiện nâng cao trong cấu hình Chiến đấu. Chỉ thêm luật khi bạn hiểu trạng thái và thao tác muốn áp dụng."],["Kế hoạch chiến đấu và kế hoạch farm","Kế hoạch chiến đấu quy định thao tác theo turn. Phát triển → Kế hoạch farm & chuẩn bị lưu mục tiêu, nơi farm, ước tính và việc cần làm."],["Đếm nguyên liệu","Loot Counter ghi đồ rơi nhận diện được từ kết quả trận. Số đó không phải tổng kho; phần Nguyên liệu còn cho nhập tiến độ thủ công."],["Reload Attack / Ougi","Trong Nâng cao, chọn có tải lại sau Attack và cách chờ khi MC dùng Charge Attack / 奥義. Copy log ghi lý do reload để đối chiếu."],["Chạy nền","Hỗ trợ tab ẩn. Sau khi đổi ứng dụng hoặc khóa màn hình, dùng Tự kiểm tra và quan sát một phiên ngắn trên thiết bị đang dùng."],["Hồ sơ chạy (Preset)","Trong Dữ liệu Battle Macros, lưu cấu hình với một tên dễ nhớ để dùng lại. Dùng Xuất cài đặt khi cần mang cấu hình sang trình duyệt khác."],["Quét Party / kho","Là lựa chọn riêng trong Dữ liệu Battle Macros. Hồ sơ Team/Grid nhập tay vẫn sử dụng được khi bạn không bật quét."],["Discord / Telegram","Tùy chọn trong Thông báo. Có thể để trống khi không dùng."],["Tự kiểm tra / Copy log","Mở Chi tiết → Công cụ phiên & chẩn đoán. Báo cáo có trạng thái, lý do reload, phiên bản và kích thước vùng hiển thị để đối chiếu lỗi."]]){const card=disclosure(t);el('p',d,card);}}
+if(tab==='materials'){el('h3','Mục tiêu nguyên liệu cá nhân');el('small','Loot Counter: số đồ rơi đã ghi nhận, không phải tổng kho.');const live=el('div');function refreshLoot(){live.replaceChildren();const counts=GM_getValue('lootCount',{})?.counts||{};const targets=String(GM_getValue('lootTargets','')||'').split(/\n|;/);let found=false;for(const line of targets){const m=line.match(/^\s*(.+?)\s*[=:x×]\s*(\d+)\s*$/i);if(!m)continue;found=true;const name=m[1].trim(),goal=Number(m[2]),n=Number(counts[name.toLowerCase()])||0;el('p',name+' · '+n+'/'+goal,live);const p=el('progress',undefined,live);p.max=Math.max(1,goal);p.value=Math.max(0,n);}if(!found)el('small','Chưa đặt mục tiêu Loot Counter.',live);}lootRefresh=refreshLoot;refreshLoot();btn('Làm mới số liệu',refreshLoot);btn('Mở cài đặt mục tiêu loot',()=>settings('farm'));el('h3','Mục tiêu cá nhân (nhập tay)');s.materials=Array.isArray(s.materials)?s.materials:[];for(const [i,m] of s.materials.entries()){el('h3',m.en);el('small',[m.jp,m.owner,m.stage].filter(Boolean).join(' · '));const p=el('progress');p.max=m.target;p.value=m.current;const c=el('p',m.current+'/'+m.target);field('Đã có',m.current,v=>{m.current=Math.min(1e12,Math.max(0,Math.floor(Number(v)||0)));p.value=m.current;c.textContent=m.current+'/'+m.target;save();},'number');btn('Farm Planner',()=>jumpFarm(m));btn('Xóa mục tiêu',()=>{if(confirm('Xóa mục tiêu này?')){s.materials.splice(i,1);save();render();}});}const en=field('Tên EN','',()=>{}),jp=field('Tên JP (tùy chọn)','',()=>{}),target=field('Mục tiêu',1,()=>{},'number');btn('Thêm mục tiêu',()=>{const n=Math.floor(Number(target.value));if(en.value.trim()&&Number.isSafeInteger(n)&&n>0&&n<=1e12){s.materials.push({id:KenroriDataV3.newId('mat'),en:en.value.trim(),jp:jp.value.trim(),target:n,current:0});save();render();}});}
+if(tab==='inventory'||tab==='party'){
+const isParty=tab==='party', key=isParty?'parties':'inventory';
+const items=Array.isArray(s[key])?s[key]:(s[key]=[]);
+el('h3',isParty?'Hồ sơ đội hình / Grid':'Kho đồ cá nhân');el('small','Nhập thủ công, lưu cục bộ. Không tự quét tài khoản.');
+const query=field('Tìm EN / JP / ghi chú','',()=>draw());const list=el('div');
+function draw(){list.replaceChildren();items.forEach((m,i)=>{if(!norm([m.en,m.jp,m.kind,m.note].join(' ')).includes(norm(query.value)))return;const box=el('section',undefined,list);box.className='entry';el('h3',m.en,box);el('small',m.jp||'',box);el('p',m.kind+' · '+(isParty?'':m.qty+' · ')+(m.note||''),box);btn('Wiki',()=>search(m.en,'gbf.wiki'),box);btn('Sửa',()=>{en.value=m.en;jp.value=m.jp;kind.value=m.kind;note.value=m.note||'';qty.value=m.qty??1;editing=i;submit.textContent='Lưu thay đổi';},box);btn('Xóa',()=>{if(confirm('Xóa mục này?')){items.splice(i,1);save();render();}},box);});}
+let editing=-1;const en=field('Tên EN / tên hồ sơ','',()=>{}),jp=field('Tên JP','',()=>{});const kind=field(isParty?'Nguyên tố / Class':'Loại (Weapon / Summon / Material)','',()=>{});const qty=field('Số lượng',1,()=>{},'number');if(isParty)qty.parentElement.hidden=true;const note=field(isParty?'Character / Weapon / Summon Grid (ghi chú)':'Ghi chú / mục tiêu nâng cấp','',()=>{});const submit=btn('Thêm',()=>{if(!en.value.trim())return;const n=Number(qty.value);if(!Number.isSafeInteger(n)||n<0)return;const m={en:en.value.trim(),jp:jp.value.trim(),kind:kind.value.trim(),qty:n,note:note.value.trim()};if(editing<0)items.push(m);else items[editing]=m;save();render();});draw();}
+if(tab==='team'){
+const teams=Array.isArray(s.teams)?s.teams:(s.teams=[]), elements=['Fire','Water','Earth','Wind','Light','Dark'], roles=['DPS','Support','Healer','Tank','Debuffer','Unknown'], goals=['Full Auto','Burst / OTK','High Difficulty','Unite and Fight','Beginner'];
+el('h3','Smart Team Builder');el('small','Nhập nhân vật và vai trò thủ công. Phân tích độ phủ vai trò, không xếp hạng sức mạnh.');
+const select=(label,values,value,parent=main)=>{const l=el('label',label,parent),a=el('select',undefined,l);a.style.cssText='width:100%;padding:7px;background:var(--btn);color:inherit';for(const v of values){const o=el('option',v,a);o.value=v;}a.value=value;return a;};
+const picker=select('Hồ sơ',['Tạo mới',...teams.map((t,i)=>`${i+1}. ${t.name}`)],'Tạo mới');let idx=-1;
+const name=field('Tên đội','Wind Magna Full Auto',()=>{}),element=select('Nguyên tố',elements,'Wind'),goal=select('Mục tiêu',goals,'Full Auto'),cls=field('Class EN / JP','',()=>{}),summon=field('Main Summon EN / JP','',()=>{}),support=field('Support Summon EN / JP','',()=>{});
+const grids=Array.isArray(s.grids)?s.grids:[],grid=select('Weapon Grid',['--',...grids.map((g,i)=>`${i+1}. ${g.name} (${g.element})`)],'--');const slots=el('div'),report=el('div');slots.className='visual-slots team-slots';let entries=[];const teamSummary=el('div',undefined,main);teamSummary.className='team-summary';main.insertBefore(teamSummary,slots);function updateTeamSummary(){teamSummary.replaceChildren();for(const [label,v] of [['MC / Class',cls.value],['Main Summon',summon.value],['Support Summon',support.value],['Weapon Grid',grids[grid.selectedIndex-1]?.name]]){const b=el('div',undefined,teamSummary);el('small',label,b);if(label!=='Weapon Grid')assetImage(b,label==='MC / Class'?'class':'summon',[v]);el('strong',v||'Chưa chọn',b);}}for(const x of [cls,summon,support,grid]){x.addEventListener('input',updateTeamSummary);x.addEventListener('change',updateTeamSummary);}
+function draw(data=[]){slots.replaceChildren();entries=[];for(let i=0;i<5;i++){const b=document.createElement('section');const label=i<3?`Frontline ${i+1}`:`Backline ${i-2}`;el('strong',label,b);const c=data[i]||{};const inp=(label,value)=>{const l=el('label',label,b),x=el('input',undefined,l);x.value=value||'';return x;};const en=inp('Tên EN',c.en),jp=inp('Tên JP',c.jp),role=select('Vai trò chính',roles,c.role||'Unknown',b),ele=select('Nguyên tố',['Unknown',...elements],c.element||'Unknown',b),note=inp('Kỹ năng / ghi chú',c.note);btn('Wiki',()=>{if(en.value||jp.value)search(en.value||jp.value,'gbf.wiki');},b);entries.push({en,jp,role,ele,note});visualSlot(slots,label,'♟',b,()=>({name:en.value||jp.value,en:en.value,jp:jp.value,meta:role.value+' · '+ele.value,element:ele.value}));}updateTeamSummary();}
+const read=()=>entries.map(c=>({en:c.en.value.trim(),jp:c.jp.value.trim(),role:c.role.value,element:c.ele.value,note:c.note.value.trim()}));
+function inspect(){report.replaceChildren();const cs=read(),front=cs.slice(0,3).filter(c=>c.en||c.jp),all=cs.filter(c=>c.en||c.jp);el('h3','Kiểm tra đội hình',report);el('p',`Frontline: ${front.length}/3 · Backline: ${all.length-front.length}/2 (không tính MC)`,report);for(const r of roles)el('p',`${r}: ${front.filter(c=>c.role===r).length}`,report);if(all.some(c=>c.element!=='Unknown'&&c.element!==element.value))el('p','Có nhân vật khác nguyên tố; kiểm tra chủ đích build.',report);if(all.some(c=>c.element==='Unknown'||c.role==='Unknown'))el('p','Có nhân vật chưa đủ thông tin.',report);if(new Set(all.map(c=>norm(c.en||c.jp))).size<all.length)el('p','Có tên nhân vật trùng; kiểm tra phiên bản nhân vật.',report);const g=grids[grid.selectedIndex-1];if(g&&g.element!==element.value)el('p','Grid khác nguyên tố đội.',report);if(goal.value==='Full Auto'&&!front.some(c=>['Healer','Support','Tank'].includes(c.role)))el('p','Gợi ý: kiểm tra khả năng duy trì HP và phòng thủ.',report);if(!cls.value.trim())el('p','Chưa khai báo Class.',report);el('small','Vai trò do người dùng khai báo; chưa phân tích kỹ năng, synergy hoặc sát thương.',report);}
+picker.onchange=()=>{idx=picker.selectedIndex-1;const t=teams[idx];name.value=t?.name||'Wind Magna Full Auto';element.value=t?.element||'Wind';goal.value=t?.goal||'Full Auto';cls.value=t?.cls||'';summon.value=t?.summon||'';support.value=t?.support||'';const gi=grids.findIndex(g=>g.id===t?.gridId);grid.selectedIndex=gi+1;draw(t?.characters||[]);report.replaceChildren();};
+btn('Kiểm tra đội',inspect);btn('Lưu đội',()=>{if(!name.value.trim())return alert('Nhập tên đội');const g=grids[grid.selectedIndex-1];const t={id:teams[idx]?.id||KenroriDataV3.newId('team'),advisorTags:teams[idx]?.advisorTags||[],name:name.value.trim(),element:element.value,goal:goal.value,cls:cls.value.trim(),summon:summon.value.trim(),support:support.value.trim(),gridId:g?.id||'',gridName:g?.name||'',gridElement:g?.element||'',characters:read()};const nextTeams=teams.slice();if(idx<0)nextTeams.push(t);else nextTeams[idx]=t;if(commitProfile311({...s,teams:nextTeams},[t.id]))render();});btn('Xóa đội đã chọn',()=>{if(idx>=0&&confirm('Xóa đội này?')){const id=teams[idx].id;const nextTeams=teams.filter((t,i)=>i!==idx);if(commitProfile311({...s,teams:nextTeams},[id],id))render();}});btn('Tra cứu hướng build',()=>search(`${element.value} ${goal.value} team`,'gbf.wiki'));draw();if(editorTeamId){const i=teams.findIndex(t=>t.id===editorTeamId);editorTeamId='';if(i>=0){picker.selectedIndex=i+1;picker.onchange();}}
+}
+if(tab==='grid'){
+const elements=['Fire','Water','Earth','Wind','Light','Dark'], styles=['Magna','Primal','Hybrid'], goals=['Full Auto','Burst / OTK','High Difficulty','Unite and Fight','Beginner'];
+const grids=Array.isArray(s.grids)?s.grids:(s.grids=[]);
+el('h3','Smart Weapon Grid Builder');el('small','Hồ sơ thủ công · kiểm tra cấu trúc, chưa tính sát thương hoặc tự tối ưu.');
+const choose=(label,values,value,parent=main)=>{const l=el('label',label,parent),a=el('select',undefined,l);a.style.cssText='width:100%;padding:7px;background:var(--btn);color:inherit';for(const v of values){const o=el('option',v,a);o.value=v;}a.value=value;return a;};
+const picker=choose('Hồ sơ',['Tạo mới',...grids.map((g,i)=>`${i+1}. ${g.name}`)],'Tạo mới');
+let index=-1;const name=field('Tên hồ sơ','Wind Magna Full Auto',()=>{}),element=choose('Nguyên tố',elements,'Wind'),style=choose('Hướng build',styles,'Magna'),goal=choose('Mục tiêu',goals,'Full Auto');const cls=field('Class EN / JP','',()=>{});const size=choose('Số ô vũ khí',['10','13'],'10');const slots=el('div');slots.className='visual-slots';const report=el('div');let entries=[];let slotUpdates=[];element.addEventListener('change',()=>slotUpdates.forEach(fn=>fn()));
+const blank=()=>({en:'',jp:'',group:'Unknown',sl:0});
+function draw(data=[]){slots.replaceChildren();entries=[];slotUpdates=[];for(let i=0;i<Number(size.value);i++){const b=document.createElement('section');const label=i===0?'Main Hand':`Weapon ${i+1}`;el('strong',label,b);const w=data[i]||blank();const inp=(label,value,type='text')=>{const l=el('label',label,b),x=el('input',undefined,l);x.type=type;x.value=value;return x;};const en=inp('Tên EN',w.en),jp=inp('Tên JP',w.jp),group=choose('Nhóm skill chính (tự chọn)',['Unknown','Omega','Normal','EX','Other'],w.group,b),sl=inp('Skill Level (0 = chưa biết)',w.sl,'number');sl.min=0;sl.max=99;const inv=(s.inventory||[]).filter(m=>/weapon|vũ khí|武器/i.test(m.kind));if(inv.length){const pick=choose('Chọn từ kho',['--',...inv.map((m,j)=>`${j+1}. ${m.en}`)],'--',b);pick.onchange=()=>{const m=inv[pick.selectedIndex-1];if(m){en.value=m.en;jp.value=m.jp;en.dispatchEvent(new Event('input'));}};}btn('Wiki',()=>{if(en.value||jp.value)search(en.value||jp.value,'gbf.wiki');},b);entries.push({en,jp,group,sl});slotUpdates.push(visualSlot(slots,label,'⚔',b,()=>({name:en.value||jp.value,en:en.value,jp:jp.value,meta:group.value+' · SL '+sl.value,element:element.value})));}}
+function read(){return entries.map(x=>({en:x.en.value.trim(),jp:x.jp.value.trim(),group:x.group.value,sl:Math.max(0,Math.min(99,Math.floor(Number(x.sl.value)||0)))}));}
+function inspect(){report.replaceChildren();const ws=read(),filled=ws.filter(w=>w.en||w.jp);el('h3','Kiểm tra cấu hình',report);el('p',`${filled.length}/${ws.length} ô có vũ khí`,report);if(!ws[0].en&&!ws[0].jp)el('p','Chưa có Main Hand.',report);for(const g of ['Omega','Normal','EX','Other','Unknown'])el('p',`${g}: ${filled.filter(w=>w.group===g).length}`,report);if(filled.some(w=>!w.sl))el('p','Có vũ khí chưa khai báo Skill Level.',report);const counts=new Map();for(const w of filled){const k=norm(w.en||w.jp);counts.set(k,(counts.get(k)||0)+1);}for(const [k,n] of counts){const m=(s.inventory||[]).find(x=>norm(x.en)===k||norm(x.jp)===k);if(m&&n>m.qty)el('p',`${m.en}: cần ${n}, kho ghi ${m.qty}`,report);}el('small','Nhóm skill chỉ là nhãn thủ công; vũ khí có thể có nhiều skill. Không suy ra sức mạnh từ số lượng nhóm.',report);}
+size.onchange=()=>{const old=read();if(old.slice(Number(size.value)).some(w=>w.en||w.jp)&&!confirm('Bỏ các ô vượt quá giới hạn?')){size.value=String(old.length);return;}draw(old);};
+picker.onchange=()=>{index=picker.selectedIndex-1;const g=grids[index];name.value=g?.name||'Wind Magna Full Auto';element.value=g?.element||'Wind';style.value=g?.style||'Magna';goal.value=g?.goal||'Full Auto';cls.value=g?.cls||'';size.value=String(g?.weapons.length||10);draw(g?.weapons||[]);report.replaceChildren();};
+btn('Kiểm tra Grid',inspect);btn('Lưu hồ sơ',()=>{if(!name.value.trim())return alert('Nhập tên hồ sơ');const g={id:grids[index]?.id||KenroriDataV3.newId('grid'),name:name.value.trim(),element:element.value,style:style.value,goal:goal.value,cls:cls.value.trim(),weapons:read()};const nextGrids=grids.slice();if(index<0)nextGrids.push(g);else nextGrids[index]=g;const affected=s.teams.filter(t=>t.gridId===g.id).map(t=>t.id);const nextTeams=s.teams.map(t=>t.gridId===g.id?{...t,gridName:g.name,gridElement:g.element}:t);if(commitProfile311({...s,grids:nextGrids,teams:nextTeams},affected))render();});btn('Xóa hồ sơ đã chọn',()=>{if(index>=0&&confirm('Xóa hồ sơ này?')){const id=grids[index].id;const affected=s.teams.filter(t=>t.gridId===id).map(t=>t.id);const nextGrids=grids.filter((g,i)=>i!==index);if(commitProfile311({...s,grids:nextGrids},affected))render();}});btn('Tra cứu hướng build',()=>search(`${element.value} ${style.value} ${goal.value} weapon grid`,'gbf.wiki'));draw();if(editorGridId){const i=grids.findIndex(g=>g.id===editorGridId);editorGridId='';if(i>=0){picker.selectedIndex=i+1;picker.onchange();}}
+}
+if(tab==='home'){el('h3','Checklist · '+s.date);el('small','Reset 05:00 JST • Tự đánh dấu');const p=el('progress');p.max=Math.max(1,s.tasks.length);p.value=s.done.length;const count=el('div',`${s.done.length}/${s.tasks.length}`);s.tasks.forEach((t,i)=>{const l=el('label'),c=el('input',undefined,l);c.type='checkbox';c.checked=s.done.includes(i);l.append(' '+t+' ');c.onchange=()=>{s.done=c.checked?[...new Set([...s.done,i])]:s.done.filter(x=>x!==i);save();p.value=s.done.length;count.textContent=`${s.done.length}/${s.tasks.length}`;};btn('×',()=>{s.tasks.splice(i,1);s.done=s.done.filter(x=>x!==i).map(x=>x>i?x-1:x);save();render();},l);});const i=field('Thêm nhiệm vụ','',()=>{});btn('Thêm',()=>{if(i.value.trim()){s.tasks.push(i.value.trim());save();render();}});}
+if(tab==='wiki'){const q=field('Tên EN / JP hoặc thuật ngữ VI','',()=>filter());const r=row();btn('GBF Wiki',()=>search(q.value,'gbf.wiki'),r);btn('GameWith',()=>search(q.value,'gbf.gamewith.jp'),r);btn('Kamigame',()=>search(q.value,'kamigame.jp'),r);const results=el('div');function filter(){results.replaceChildren();for(const d of dict.filter(d=>norm(d.join(' ')).includes(norm(q.value)))){el('h3',d[0],results);el('div',d[1]+' · '+d[2],results);btn('Copy EN',()=>copyText(d[1]),results);btn('Copy JP',()=>copyText(d[2]),results);}}filter();}
+if(tab==='gacha'){let out,p;const calc=()=>{const available=Math.floor(s.crystal/300)+s.single+10*s.ten;const remaining=Math.max(0,300-s.spark-available);out.textContent=`Có ${available} lượt dự trữ · Spark hiện tại ${s.spark}/300 · Thiếu ${remaining} lượt (${(remaining*300).toLocaleString('vi-VN')} Crystal)`;p.value=Math.min(300,s.spark+available);};for(const [k,l] of [['crystal','Crystal'],['single','Vé đơn'],['ten','Vé 10 lượt'],['spark','Spark hiện tại (cùng banner)']])field(l,s[k],v=>{s[k]=Math.min(k==='spark'?300:1e9,Math.max(0,Math.floor(Number(v)||0)));save();calc();},'number');out=el('p');p=el('progress');p.max=300;calc();el('small','Ước tính thủ công; không đọc tài khoản. Spark không chuyển sang banner khác.');}
+if(tab==='links'){for(const [name,url] of [['GBF Wiki','https://gbf.wiki/'],['GameWith','https://gbf.gamewith.jp/'],['Kamigame','https://kamigame.jp/グラブル/']])btn(name,()=>open(url),row());s.links.forEach((l,i)=>{const r=row();btn(l.name,()=>open(l.url),r);btn('Xóa',()=>{s.links.splice(i,1);save();render();},r);});const n=field('Tên bookmark','',()=>{}),u=field('URL HTTPS','',()=>{});btn('Lưu bookmark',()=>{try{const url=new URL(u.value);if(url.protocol!=='https:'||url.username||url.password)throw Error();s.links.push({name:n.value.trim()||url.hostname,url:url.href});save();render();}catch{alert('URL HTTPS không hợp lệ');}});}
+if(tab==='notes'){const t=el('textarea');t.value=s.notes;t.oninput=()=>{s.notes=t.value;save();};el('small','Tự động lưu trên trình duyệt.');}
+if(tab==='settings')settingsUI();afterRender31();}
+
+function copyText(text){try{if(typeof GM_setClipboard==='function'){GM_setClipboard(text);announce('Đã sao chép');}else if(navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>announce('Đã sao chép')).catch(()=>announce('Không thể sao chép',true));}else announce('Trình duyệt không hỗ trợ sao chép ở đây',true);}catch(error){announce('Không thể sao chép: '+error.message,true);}}
+function viewportBox311(){
+ const positive=(value,fallback)=>Number.isFinite(value)&&value>0?Math.min(value,100000):fallback;
+ const layoutWidth=positive(innerWidth,positive(document.documentElement.clientWidth,320));
+ const layoutHeight=positive(innerHeight,positive(document.documentElement.clientHeight,480));
+ const visual=window.visualViewport;
+ const width=Math.min(layoutWidth,positive(visual?.width,layoutWidth));
+ const height=Math.min(layoutHeight,positive(visual?.height,layoutHeight));
+ const offset=(value,maximum)=>Number.isFinite(value)?Math.max(0,Math.min(maximum,value)):0;
+ return {width,height,left:offset(visual?.offsetLeft,layoutWidth-width),top:offset(visual?.offsetTop,layoutHeight-height),layoutWidth,layoutHeight};
+}
+function focusedField311(){
+ const field=root.activeElement;
+ return field&&main.contains(field)&&field.matches('input,textarea,select,[contenteditable="true"]')?field:null;
+}
+function revealActiveField311(){
+ if(panel.hidden)return;
+ const field=focusedField311();if(!field)return;
+ const area=main.getBoundingClientRect(),rect=field.getBoundingClientRect(),gap=10;
+ if(![area.top,area.bottom,rect.top,rect.bottom].every(Number.isFinite)||area.bottom<=area.top)return;
+ const available=Math.max(0,area.bottom-area.top-gap*2);
+ const delta=rect.bottom-rect.top>available?rect.top-area.top-gap:
+   rect.bottom>area.bottom-gap?rect.bottom-area.bottom+gap:
+   rect.top<area.top+gap?rect.top-area.top-gap:0;
+ if(Math.abs(delta)>1)main.scrollTop=Math.max(0,(Number(main.scrollTop)||0)+delta);
+}
+let positionQueued311=false;
+function queuePosition311(){
+ if(positionQueued311)return;
+ positionQueued311=true;
+ const update=()=>{positionQueued311=false;position();revealActiveField311();};
+ if(typeof window.requestAnimationFrame==='function')window.requestAnimationFrame(update);
+ else setTimeout(update,0);
+}
+function position(){
+ const viewport=viewportBox311(),mode=activeLayout();
+ panel.classList.remove('wide','desktop','mobile','mini');panel.classList.add(mode);$('#layout').value=pref.mode;
+ panel.classList.toggle('viewport-tight311',viewport.height<360);
+ host.style.setProperty('--kenrori-vw',viewport.width+'px');
+ host.style.setProperty('--kenrori-vh',viewport.height+'px');
+ host.style.setProperty('--kenrori-sheet-h',(viewport.height<500?viewport.height:viewport.height*.78)+'px');
+ const desktop=mode==='desktop',margin=desktop?12:8,w=host.offsetWidth,h=host.offsetHeight;
+ const left=viewport.left+margin,top=viewport.top+margin;
+ const x=desktop&&pref.x!==null?Math.max(left,Math.min(Math.max(left,viewport.left+viewport.width-w-margin),pref.x)):null;
+ const y=desktop&&pref.y!==null?Math.max(top,Math.min(Math.max(top,viewport.top+viewport.height-h-margin),pref.y)):null;
+ host.style.left=x===null?'auto':x+'px';host.style.top=y===null?'auto':y+'px';
+ host.style.right=x===null?Math.max(margin,viewport.layoutWidth-viewport.left-viewport.width+margin)+'px':'auto';
+ host.style.bottom=y===null?Math.max(margin,viewport.layoutHeight-viewport.top-viewport.height+margin)+'px':'auto';
+ if(typeof syncUnifiedFarm34==='function')syncUnifiedFarm34();
+}
+function toggle(){if(document.querySelector('#bm-set-wrap[data-unified34]'))document.dispatchEvent(new CustomEvent('kenrori:unified:close'));if(!canToggle31())return;panel.hidden=!panel.hidden;$('#launch').hidden=!panel.hidden;if(!panel.hidden&&!hasRendered)render();position();panel.hidden?onHide31():onShow31();}
+$('#layout').onchange=()=>{pref.mode=$('#layout').value;saveLayout();position();};
+window.addEventListener('hashchange',()=>{if(!panel.hidden&&tab==='overview')render();});$('#launch').onclick=toggle;$('#close').onclick=()=>{toggle();$('#launch').focus();};
+document.addEventListener('keydown',e=>{if(e.altKey&&!e.ctrlKey&&e.code==='KeyG'){e.preventDefault();toggle();}});
+const header=$('header');let drag=null;
+header.onpointerdown=e=>{if(activeLayout()!=='desktop'||e.target.closest('button,select,option')||e.button!==0)return;const r=host.getBoundingClientRect();drag=[e.clientX-r.left,e.clientY-r.top];header.setPointerCapture(e.pointerId);};
+header.onpointermove=e=>{if(!drag)return;pref.x=e.clientX-drag[0];pref.y=e.clientY-drag[1];position();};
+header.onpointerup=header.onpointercancel=()=>{if(drag){drag=null;saveLayout();}};
+window.addEventListener('resize',queuePosition311);
+window.visualViewport?.addEventListener('resize',queuePosition311);
+window.visualViewport?.addEventListener('scroll',queuePosition311);
+root.addEventListener('focusin',queuePosition311);
+if(typeof ResizeObserver==='function')new ResizeObserver(queuePosition311).observe(panel);
+setInterval(()=>{if(s.date!==day()){reset();if(!panel.hidden&&['home','overview'].includes(tab))render();}},30000);setInterval(()=>{if(!panel.hidden&&tab==='materials'&&lootRefresh)lootRefresh();},3000);position();theme();initSession31();
+})();
+
+}catch(e){console.error("[Kenrori Assistant v3.5.0] Không thể khởi tạo:",e);document.dispatchEvent(new CustomEvent('kenrori:assistant:init-error',{detail:String(e?.message||e).slice(0,300)}));}};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();})();
