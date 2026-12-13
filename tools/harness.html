@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Kenrori harness</title><style>
+body{margin:0;background:#2b2f3a;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+#wrapper{width:320px;margin:0;background:#11151d;min-height:200px}
+.contents{width:320px;min-height:120px;background:linear-gradient(#3a4252,#202634);color:#ccc;font:12px sans-serif;padding:8px;box-sizing:border-box}
+</style></head><body>
+<!-- Trang giả lập: không phải game thật. Chỉ dùng để kiểm tra giao diện và lỗi JavaScript. -->
+<div id="wrapper"><div class="contents"><div style="height:90px;display:flex;align-items:center;justify-content:center;opacity:.6">(màn hình game giả lập)</div></div></div>
+<script>
+const store={finderFarm:{active:false,joined:12,honor:15200000,points:0,perRaidHonor:1300000,finderSlot:1,minHp:20,maxHp:100,prefer:"hp",refreshSec:8,claimEvery:3,myName:"Ken"},
+ autoQuests:{"305181":{autoGame:"full",max:0},"enemy:#sandbox":{autoGame:"smart",kind:"SANDBOX"}},
+ paceByMode:{quest:1,sandbox:0.5,finder:0.75}, lootTargets:"Tiamat Edge Aura = 2",
+ questLabels:{"305181":"Long Live the King","enemy:#sandbox":"Sandbox – Hotheaded Pincers"},
+ stats:{battles:57,cycles:57,cycleMs:57*31000,ap:0}};
+window.GM_getValue=(k,d)=>k in store?JSON.parse(JSON.stringify(store[k])):d;
+window.GM_setValue=(k,v)=>{store[k]=v};
+window.GM_registerMenuCommand=()=>{};window.GM_xmlhttpRequest=()=>{};window.GM_setClipboard=()=>{};
+window.GM_info={script:{version:"harness"},scriptHandler:"harness"};
+window.unsafeWindow=window;
+</script>
+<script src="../Kenrori-Skyfarer-Assistant.user.js"></script>
+</body></html>
