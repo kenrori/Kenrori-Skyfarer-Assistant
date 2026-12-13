@@ -4,10 +4,12 @@ Userscript hỗ trợ Granblue Fantasy (GBF) cho Brave + Tampermonkey trên PC v
 
 ## Trạng thái dự án
 
-**v3.5.0 — code snapshot for audit.** Mã nguồn đã được kiểm tra cú pháp và giao diện ngoại tuyến ở giai đoạn phát triển, **chưa xác nhận toàn bộ tính năng chạy ổn định trong GBF thật**. Không nên coi nhánh `main` là một bản phát hành đã được xác minh.
+**v3.6.0 (nhánh `develop`).** Mã nguồn đã được kiểm tra cú pháp và giao diện ngoại tuyến ở giai đoạn phát triển, **chưa xác nhận toàn bộ tính năng chạy ổn định trong GBF thật**. Không nên coi nhánh `main` là một bản phát hành đã được xác minh.
 
 - Mã nguồn: [`Kenrori-Skyfarer-Assistant.user.js`](./Kenrori-Skyfarer-Assistant.user.js)
-- Thông tin đợt phát triển: [`docs/v3.5.0-notes.md`](./docs/v3.5.0-notes.md)
+- Thay đổi mới nhất: [`docs/v3.6.0-notes.md`](./docs/v3.6.0-notes.md) · trước đó: [`docs/v3.5.0-notes.md`](./docs/v3.5.0-notes.md)
+- Đánh giá mã: [`docs/AUDIT-2026-12-13.md`](./docs/AUDIT-2026-12-13.md) · Nguồn ảnh: [`docs/ASSETS.md`](./docs/ASSETS.md)
+- Kiểm tra trước mỗi lần cập nhật: `bash tools/check.sh`
 - Hướng dẫn cho Claude: [`docs/CLAUDE_HANDOFF.md`](./docs/CLAUDE_HANDOFF.md)
 
 ## Trọng tâm
