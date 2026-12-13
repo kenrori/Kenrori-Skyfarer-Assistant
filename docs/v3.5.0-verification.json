@@ -1,0 +1,58 @@
+{
+  "version": "3.5.0",
+  "source_version": "3.4.0",
+  "tests": {
+    "node_check": "passed",
+    "assistant_pc_1280": "passed",
+    "assistant_mobile_390": "passed",
+    "five_navigation_groups": "passed",
+    "hud_compact": "passed",
+    "hud_expanded": "passed",
+    "hud_mini": "passed",
+    "hud_button_height_mobile_px": [
+      44,
+      44,
+      44
+    ],
+    "live_gbf": "not_tested",
+    "fullscreen_background": "not_tested"
+  },
+  "files": {
+    "Kenrori-Skyfarer-Assistant-v3.5.0.user.js": {
+      "size_bytes": 875841,
+      "sha256": "fd864470574eb6436633dd5bd64c224c778b6222f5b8d0c1400ed67159711c3a"
+    },
+    "Kenrori-Skyfarer-v3.5.0-source.txt": {
+      "size_bytes": 875841,
+      "sha256": "fd864470574eb6436633dd5bd64c224c778b6222f5b8d0c1400ed67159711c3a"
+    },
+    "Kenrori-Skyfarer-v3.5.0-README.md": {
+      "size_bytes": 3778,
+      "sha256": "46eb9371536ac50a76b0d18314ff3c3e8863c6e909406f8bb207b4291fb8d091"
+    },
+    "kenrori-v3.5.0-assistant-1280.png": {
+      "size_bytes": 125443,
+      "sha256": "811d8051098293d6af2b1acd5084ef00e3961ac59e0ac4c15b990ed060446808"
+    },
+    "kenrori-v3.5.0-assistant-390.png": {
+      "size_bytes": 91108,
+      "sha256": "c7d6f0289e96904dddfcc18d4b5188f5239850ba0be06480a34ea43591656538"
+    },
+    "kenrori-v3.5.0-hud-compact.png": {
+      "size_bytes": 22170,
+      "sha256": "0972cd827b361505215c3845c8bd382a56f91b8d640bda12de40396642997963"
+    },
+    "kenrori-v3.5.0-hud-expanded.png": {
+      "size_bytes": 30933,
+      "sha256": "730332935b1a31bc5f8744060476328dc208a77f3b1083a09fd87c5cd5a2b142"
+    },
+    "kenrori-v3.5.0-hud-mini.png": {
+      "size_bytes": 17158,
+      "sha256": "f6e84f8fc67995f1070a856babc8a70cc0e3f5583673a4e78044f1952c63c097"
+    },
+    "Kenrori-v3.5.0-HUD-preview.html": {
+      "size_bytes": 61422,
+      "sha256": "6bb0f27faad3b62f56197de79691166acd642c4b83f60f8570b7c5e4d6363d6c"
+    }
+  }
+}
